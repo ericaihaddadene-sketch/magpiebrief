@@ -1,8 +1,8 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29T00:23:35.049Z",
- "headline": "36 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2954 items read · 36 on-topic · 36 distinct developments · 4 with a primary source · 0 independently corroborated",
+ "generated": "2026-11-29T08:33:58.684Z",
+ "headline": "26 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2954 items read · 27 on-topic · 26 distinct developments · 2 with a primary source · 0 independently corroborated",
  "events": [
   {
    "id": "anthropic-claude-anthropic-denies-that-claude",
@@ -23,11 +23,13 @@
      "kind": "model"
     }
    ],
-   "rank": 174.78959516783357,
-   "deltas": [],
-   "sourceCount": 1,
+   "rank": 99.19201864818058,
+   "deltas": [
+    "Now also covered by GitHub Pages."
+   ],
+   "sourceCount": 2,
    "independentCount": 1,
-   "publishedAt": "2026-11-28T20:45:00.000Z",
+   "publishedAt": "2026-11-28T10:37:40.000Z",
    "latestAt": "2026-11-28T20:45:00.000Z",
    "primary": null,
    "sources": [
@@ -40,68 +42,78 @@
      "date": "2026-11-28T20:45:00.000Z",
      "points": null,
      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-    }
-   ]
-  },
-  {
-   "id": "show-pippin-message-your",
-   "title": "Show HN: Pippin – Message your agents from any device",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 102.03272948374918,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-11-28T18:17:58.000Z",
-   "latestAt": "2026-11-28T18:17:58.000Z",
-   "primary": null,
-   "sources": [
+    },
     {
-     "title": "Show HN: Pippin – Message your agents from any device",
-     "link": "https://pippin.chat",
-     "publisher": "pippin.chat",
-     "publisherDomain": "pippin.chat",
+     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+     "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "publisher": "GitHub Pages",
+     "publisherDomain": "xinyadu.github.io",
      "kind": "discussion",
-     "date": "2026-11-28T18:17:58.000Z",
-     "points": 13,
+     "date": "2026-11-28T10:37:40.000Z",
+     "points": 964,
      "summary": ""
     }
    ]
   },
   {
-   "id": "claude-claude-really-saboteur",
-   "title": "Is Claude Really a Saboteur?",
+   "id": "safety-alignment-generalization-also-goldilocks",
+   "title": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "security",
+    "name": "Security"
    },
    "entities": [
     {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
     }
    ],
-   "rank": 88.60065006402775,
+   "rank": 68.70524840437113,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-11-28T21:56:35.000Z",
-   "latestAt": "2026-11-28T21:56:35.000Z",
+   "publishedAt": "2026-11-29T08:17:49.000Z",
+   "latestAt": "2026-11-29T08:17:49.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Is Claude Really a Saboteur?",
-     "link": "https://www.lesswrong.com/posts/D7yWcugFnbw3pzwoF/is-claude-really-a-saboteur",
+     "title": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
+     "link": "https://www.lesswrong.com/posts/BCy4vWPvWgG4ZC8nS/alignment-is-generalization-also-the-goldilocks-problem-for",
      "publisher": "LessWrong",
      "publisherDomain": "lesswrong.com",
      "kind": "coverage",
-     "date": "2026-11-28T21:56:35.000Z",
+     "date": "2026-11-29T08:17:49.000Z",
      "points": null,
-     "summary": "Over the last 24 hours, allegations that Anthropic models sabotage or sandbag on AI R&D have run rampant on twitter. I think there is a lot…"
+     "summary": "A useful way of thinking about machine learning is that, once we assume a sufficiently expressive hypothesis class, there are two fundamental problems: convergence (finding a…"
+    }
+   ]
+  },
+  {
+   "id": "runescape-cyber-attack-outreach",
+   "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [],
+   "rank": 63.80872222764034,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T07:13:49.000Z",
+   "latestAt": "2026-11-29T07:13:49.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
+     "link": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-11-29T07:13:49.000Z",
+     "points": null,
+     "summary": "Disclaimer: This is a hastily written post because the window for this outreach idea is time-sensitive, and I have no way to get this information to…"
     }
    ]
   },
@@ -124,7 +136,7 @@
      "kind": "org"
     }
    ],
-   "rank": 85.35963634704497,
+   "rank": 48.441067857660286,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -152,7 +164,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 80.6593604904876,
+   "rank": 45.773690260226324,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -167,7 +179,7 @@
      "publisherDomain": "twitter.com",
      "kind": "discussion",
      "date": "2026-11-28T15:55:54.000Z",
-     "points": 579,
+     "points": 810,
      "summary": ""
     }
    ]
@@ -180,7 +192,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 75.77741455110707,
+   "rank": 43.003216009779855,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -201,68 +213,36 @@
    ]
   },
   {
-   "id": "stop-emacs-native-apps",
-   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "id": "safety-preventing-warning-shots-what",
+   "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
    "category": {
     "id": "general",
     "name": "Other"
    },
-   "entities": [],
-   "rank": 71.34234482737018,
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 40.72515842371946,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-11-28T14:09:39.000Z",
-   "latestAt": "2026-11-28T14:09:39.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/RiccardoSottini/AffrescoUI",
-    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
-   },
-   "sources": [
-    {
-     "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-     "link": "https://github.com/RiccardoSottini/AffrescoUI",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-11-28T14:09:39.000Z",
-     "points": 94,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "hugging-face-gguf-models-with-hidden",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [
-    {
-     "id": "hugging-face",
-     "name": "Hugging Face",
-     "kind": "org"
-    }
-   ],
-   "rank": 61.210807980524166,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-11-28T11:57:04.000Z",
-   "latestAt": "2026-11-28T11:57:04.000Z",
+   "publishedAt": "2026-11-29T00:45:07.000Z",
+   "latestAt": "2026-11-29T00:45:07.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-     "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "publisher": "malspark.com",
-     "publisherDomain": "malspark.com",
-     "kind": "discussion",
-     "date": "2026-11-28T11:57:04.000Z",
-     "points": 251,
-     "summary": ""
+     "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
+     "link": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-11-29T00:45:07.000Z",
+     "points": null,
+     "summary": "When someone says “prosaic alignment” I find that they loosely mean: Systems to monitor AI misbehavior and stop a system if it is doing something it’s…"
     }
    ]
   },
@@ -274,7 +254,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 57.41426620616407,
+   "rank": 32.58224243110717,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -295,40 +275,6 @@
    ]
   },
   {
-   "id": "openai-openai-somewhat-embeds-good",
-   "title": "OpenAI Somewhat Embeds Good Evaluators",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 52.268910190103995,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-28T15:50:58.000Z",
-   "latestAt": "2026-11-28T15:50:58.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "OpenAI Somewhat Embeds Good Evaluators",
-     "link": "https://www.lesswrong.com/posts/MeWzKaS3NLjgTEAs8/openai-somewhat-embeds-good-evaluators",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-28T15:50:58.000Z",
-     "points": null,
-     "summary": "In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI…"
-    }
-   ]
-  },
-  {
    "id": "poetry-engineers-prompt-engineering",
    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
    "category": {
@@ -336,7 +282,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 48.65709464081395,
+   "rank": 27.612601507221196,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -357,90 +303,6 @@
    ]
   },
   {
-   "id": "compound-agents-agenda-what",
-   "title": "Compound Agents Agenda: What \"Self\" Do Agents Preserve and Improve?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 44.777627112042076,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-28T15:19:01.000Z",
-   "latestAt": "2026-11-28T15:19:01.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Compound Agents Agenda: What \"Self\" Do Agents Preserve and Improve?",
-     "link": "https://www.lesswrong.com/posts/WcSLssu8u5ZTcjuBB/compound-agents-agenda-what-self-do-agents-preserve-and",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-28T15:19:01.000Z",
-     "points": null,
-     "summary": "Back in 2008, Omohundro theorized about future AI and its drives. Among them are two very important ones, self-preservation and self-improvement, on which we base most…"
-    }
-   ]
-  },
-  {
-   "id": "should-split-focus-between",
-   "title": "How should we split focus between aligning AI vs. slowing it down?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 40.309077964804736,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-28T16:25:50.000Z",
-   "latestAt": "2026-11-28T16:25:50.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "How should we split focus between aligning AI vs. slowing it down?",
-     "link": "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-28T16:25:50.000Z",
-     "points": null,
-     "summary": "People who want to reduce AI risk can spend their money and effort on AI alignment, or on slowing AI down. (There are other options, but…"
-    }
-   ]
-  },
-  {
-   "id": "attack-graphs-takeover",
-   "title": "Attack graphs for AI takeover",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [],
-   "rank": 22.410274786104882,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-28T07:57:40.000Z",
-   "latestAt": "2026-11-28T07:57:40.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Attack graphs for AI takeover",
-     "link": "https://www.lesswrong.com/posts/bpxEdN7CeEJvkJyq4/attack-graphs-for-ai-takeover",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-28T07:57:40.000Z",
-     "points": null,
-     "summary": "Lots of people have written up specific scenarios for how AI takeover might happen. But any one particular path is highly contingent, because all the branching…"
-    }
-   ]
-  },
-  {
    "id": "datasette-charts",
    "title": "datasette-charts 0.4a0",
    "category": {
@@ -448,7 +310,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.055355710237606,
+   "rank": 12.516278516472866,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -482,7 +344,7 @@
      "kind": "org"
     }
    ],
-   "rank": 20.12414339261004,
+   "rank": 11.420327421444739,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -510,7 +372,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.218795553168254,
+   "rank": 5.231609693618146,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -544,7 +406,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 8.920725372305572,
+   "rank": 5.062456701930004,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -572,7 +434,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.86610798733321,
+   "rank": 5.031461672371805,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -600,7 +462,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 7.894085451392277,
+   "rank": 4.479844870359504,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -628,7 +490,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.790169048524348,
+   "rank": 3.2858852707214234,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -656,7 +518,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.674725058816514,
+   "rank": 3.2203715176348964,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -690,7 +552,7 @@
      "kind": "org"
     }
    ],
-   "rank": 4.455899149704284,
+   "rank": 2.528695321523454,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -724,7 +586,7 @@
      "kind": "product"
     }
    ],
-   "rank": 4.321075554151795,
+   "rank": 2.452183761487996,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -752,7 +614,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.017183480722452,
+   "rank": 2.2797268816279925,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -790,7 +652,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.659307292340177,
+   "rank": 1.5091405085054683,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -818,7 +680,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.271186237879793,
+   "rank": 1.2888842007154113,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -857,7 +719,7 @@
      "kind": "model"
     }
    ],
-   "rank": 2.0439468071301095,
+   "rank": 1.159927223437209,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -889,7 +751,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7310009180966592,
+   "rank": 0.9823323589884924,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -923,7 +785,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.4047374345044579,
+   "rank": 0.7971798416568788,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -944,34 +806,6 @@
    ]
   },
   {
-   "id": "sqlite3-rsync-database-remote",
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "category": {
-    "id": "tools",
-    "name": "Tools & Products"
-   },
-   "entities": [],
-   "rank": 1.2155528992788833,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T06:08:25.000Z",
-   "latestAt": "2026-11-26T06:08:25.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-     "link": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-11-26T06:08:25.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "nvidia-huawei-advances-home-grown",
    "title": "Huawei advances home-grown chip design ecosystem while eyeing global push to rival Nvidia",
    "category": {
@@ -985,7 +819,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.1736209915111109,
+   "rank": 0.6660226838106997,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1002,134 +836,6 @@
      "date": "2026-11-26T09:00:15.000Z",
      "points": null,
      "summary": "Huawei Technologies and a local software partner claim to have made breakthroughs in domestic chip design tools built around the telecoms equipment giant’s Tau Scaling Law…"
-    }
-   ]
-  },
-  {
-   "id": "york-times-warns-photographers",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "category": {
-    "id": "tools",
-    "name": "Tools & Products"
-   },
-   "entities": [],
-   "rank": 1.1346096286053227,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T05:08:46.000Z",
-   "latestAt": "2026-11-26T05:08:46.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The New York Times warns photographers not to update Photoshop over AI features",
-     "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-11-26T05:08:46.000Z",
-     "points": null,
-     "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my…"
-    }
-   ]
-  },
-  {
-   "id": "building-nemotron-parse-open",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0833637248770782,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T05:05:36.000Z",
-   "latestAt": "2026-11-26T05:05:36.000Z",
-   "primary": {
-    "publisher": "Hugging Face",
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference"
-   },
-   "sources": [
-    {
-     "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-     "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-     "publisher": "Hugging Face",
-     "publisherDomain": "huggingface.co",
-     "kind": "primary",
-     "date": "2026-11-26T05:05:36.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "alibaba-alibaba-sells-million-express",
-   "title": "Alibaba sells US$482 million in ZTO Express shares as AI focus sharpens",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "alibaba",
-     "name": "Alibaba",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.8932999464402945,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T05:04:00.000Z",
-   "latestAt": "2026-11-26T05:04:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Alibaba sells US$482 million in ZTO Express shares as AI focus sharpens",
-     "link": "https://www.scmp.com/tech/big-tech/article/3375870/alibaba-sells-us482-million-zto-express-shares-ai-focus-sharpens",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-11-26T05:04:00.000Z",
-     "points": null,
-     "summary": "Alibaba Group Holding has sharply reduced its stake in Chinese logistics giant ZTO Express, raising roughly US$482 million in its second major sell-off of the courier’s…"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-chinese-chips-capture-home",
-   "title": "Chinese AI chips to capture 88% of home market by 2028, UBS says, as Nvidia woes mount",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.8298114501274066,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T04:00:11.000Z",
-   "latestAt": "2026-11-26T04:00:11.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Chinese AI chips to capture 88% of home market by 2028, UBS says, as Nvidia woes mount",
-     "link": "https://www.scmp.com/tech/tech-war/article/3375758/chinese-ai-chips-capture-88-home-market-2028-ubs-says-nvidia-woes-mount",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-11-26T04:00:11.000Z",
-     "points": null,
-     "summary": "China’s annual domestic artificial intelligence accelerator shipments are set to jump nearly sixfold between 2025 and 2030 to more than 10 million units, with Cambricon Technologies…"
     }
    ]
   }

@@ -4,36 +4,37 @@
   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
   "firstSeen": "2026-11-29T00:23:35.005Z",
   "publishers": [
-   "TechCrunch"
+   "TechCrunch",
+   "GitHub Pages"
   ],
-  "sourceCount": 1,
+  "sourceCount": 2,
   "independentCount": 1,
   "hadPrimary": false,
   "category": "models"
  },
- "show-pippin-message-your": {
-  "id": "show-pippin-message-your",
-  "title": "Show HN: Pippin – Message your agents from any device",
-  "firstSeen": "2026-11-29T00:23:35.005Z",
-  "publishers": [
-   "pippin.chat"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "general"
- },
- "claude-claude-really-saboteur": {
-  "id": "claude-claude-really-saboteur",
-  "title": "Is Claude Really a Saboteur?",
-  "firstSeen": "2026-11-29T00:23:35.005Z",
+ "safety-alignment-generalization-also-goldilocks": {
+  "id": "safety-alignment-generalization-also-goldilocks",
+  "title": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
+  "firstSeen": "2026-11-29T08:33:58.646Z",
   "publishers": [
    "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": false,
-  "category": "models"
+  "category": "security"
+ },
+ "runescape-cyber-attack-outreach": {
+  "id": "runescape-cyber-attack-outreach",
+  "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
+  "firstSeen": "2026-11-29T08:33:58.646Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "security"
  },
  "openai-apple-openai-countersuit-accuses-apple": {
   "id": "openai-apple-openai-countersuit-accuses-apple",
@@ -71,29 +72,17 @@
   "hadPrimary": false,
   "category": "general"
  },
- "stop-emacs-native-apps": {
-  "id": "stop-emacs-native-apps",
-  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-  "firstSeen": "2026-11-29T00:23:35.005Z",
+ "safety-preventing-warning-shots-what": {
+  "id": "safety-preventing-warning-shots-what",
+  "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
+  "firstSeen": "2026-11-29T08:33:58.646Z",
   "publishers": [
-   "GitHub"
+   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "hugging-face-gguf-models-with-hidden": {
-  "id": "hugging-face-gguf-models-with-hidden",
-  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-  "firstSeen": "2026-11-28T18:47:10.470Z",
-  "publishers": [
-   "malspark.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
   "hadPrimary": false,
-  "category": "security"
+  "category": "general"
  },
  "sakana-says-homegrown-models": {
   "id": "sakana-says-homegrown-models",
@@ -101,18 +90,6 @@
   "firstSeen": "2026-11-28T18:47:10.470Z",
   "publishers": [
    "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "openai-openai-somewhat-embeds-good": {
-  "id": "openai-openai-somewhat-embeds-good",
-  "title": "OpenAI Somewhat Embeds Good Evaluators",
-  "firstSeen": "2026-11-28T18:47:10.470Z",
-  "publishers": [
-   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -130,42 +107,6 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "compound-agents-agenda-what": {
-  "id": "compound-agents-agenda-what",
-  "title": "Compound Agents Agenda: What \"Self\" Do Agents Preserve and Improve?",
-  "firstSeen": "2026-11-28T18:47:10.470Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "should-split-focus-between": {
-  "id": "should-split-focus-between",
-  "title": "How should we split focus between aligning AI vs. slowing it down?",
-  "firstSeen": "2026-11-28T18:47:10.470Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "attack-graphs-takeover": {
-  "id": "attack-graphs-takeover",
-  "title": "Attack graphs for AI takeover",
-  "firstSeen": "2026-11-28T10:07:30.334Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "security"
  },
  "datasette-charts": {
   "id": "datasette-charts",
@@ -359,70 +300,10 @@
   "hadPrimary": false,
   "category": "general"
  },
- "sqlite3-rsync-database-remote": {
-  "id": "sqlite3-rsync-database-remote",
-  "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-  "firstSeen": "2026-11-26T14:56:19.742Z",
-  "publishers": [
-   "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "tools"
- },
  "nvidia-huawei-advances-home-grown": {
   "id": "nvidia-huawei-advances-home-grown",
   "title": "Huawei advances home-grown chip design ecosystem while eyeing global push to rival Nvidia",
   "firstSeen": "2026-11-26T14:56:19.742Z",
-  "publishers": [
-   "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "york-times-warns-photographers": {
-  "id": "york-times-warns-photographers",
-  "title": "The New York Times warns photographers not to update Photoshop over AI features",
-  "firstSeen": "2026-11-26T04:52:30.262Z",
-  "publishers": [
-   "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "tools"
- },
- "building-nemotron-parse-open": {
-  "id": "building-nemotron-parse-open",
-  "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-  "firstSeen": "2026-11-26T14:56:19.742Z",
-  "publishers": [
-   "Hugging Face"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "alibaba-alibaba-sells-million-express": {
-  "id": "alibaba-alibaba-sells-million-express",
-  "title": "Alibaba sells US$482 million in ZTO Express shares as AI focus sharpens",
-  "firstSeen": "2026-11-26T14:56:19.742Z",
-  "publishers": [
-   "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "nvidia-chinese-chips-capture-home": {
-  "id": "nvidia-chinese-chips-capture-home",
-  "title": "Chinese AI chips to capture 88% of home market by 2028, UBS says, as Nvidia woes mount",
-  "firstSeen": "2026-11-26T04:52:30.262Z",
   "publishers": [
    "SCMP Tech"
   ],
