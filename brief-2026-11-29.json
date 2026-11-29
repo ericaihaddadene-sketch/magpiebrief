@@ -1,12 +1,50 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29T17:37:56.386Z",
+ "generated": "2026-11-29T23:55:57.098Z",
  "headline": "28 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2954 items read · 28 on-topic · 28 distinct developments · 3 with a primary source · 0 independently corroborated",
+ "stats": "22 sources monitored · 2954 items read · 28 on-topic · 28 distinct developments · 2 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "claude-claude-directly-insert-backdoors",
-   "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+   "id": "anthropic-cryptography-workshop-panel-understanding",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 187.1877339444473,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T21:46:02.000Z",
+   "latestAt": "2026-11-29T21:46:02.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+   },
+   "sources": [
+    {
+     "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+     "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-11-29T21:46:02.000Z",
+     "points": 212,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-claude-found-dwarf-planet",
+   "title": "Claude and I Found a Dwarf Planet Candidate",
    "category": {
     "id": "models",
     "name": "Models"
@@ -18,65 +56,180 @@
      "kind": "model"
     }
    ],
-   "rank": 198.9848795490607,
+   "rank": 170.17316026180362,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-29T17:12:02.000Z",
-   "latestAt": "2026-11-29T17:12:02.000Z",
-   "primary": {
-    "publisher": "arXiv",
-    "link": "https://arxiv.org/abs/2611.27425",
-    "title": "Claude can directly insert backdoors in VLMs using weight-space programming"
-   },
+   "independentCount": 0,
+   "publishedAt": "2026-11-29T23:39:37.000Z",
+   "latestAt": "2026-11-29T23:39:37.000Z",
+   "primary": null,
    "sources": [
     {
-     "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
-     "link": "https://arxiv.org/abs/2611.27425",
-     "publisher": "arXiv",
-     "publisherDomain": "arxiv.org",
-     "kind": "research",
-     "date": "2026-11-29T17:12:02.000Z",
-     "points": 25,
+     "title": "Claude and I Found a Dwarf Planet Candidate",
+     "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+     "publisher": "joshuawolk.com",
+     "publisherDomain": "joshuawolk.com",
+     "kind": "discussion",
+     "date": "2026-11-29T23:39:37.000Z",
+     "points": 3,
      "summary": ""
     }
    ]
   },
   {
-   "id": "google-gemini-google-account-banned-gemini",
-   "title": "Google account banned due to Gemini usage",
+   "id": "sqlite-utils",
+   "title": "sqlite-utils 4.2.2",
    "category": {
-    "id": "policy",
-    "name": "Policy & Regulation"
+    "id": "general",
+    "name": "Other"
    },
-   "entities": [
-    {
-     "id": "google",
-     "name": "Google",
-     "kind": "org"
-    },
-    {
-     "id": "gemini",
-     "name": "Gemini",
-     "kind": "model"
-    }
-   ],
-   "rank": 146.73301590218247,
+   "entities": [],
+   "rank": 108.45228587704364,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-11-29T14:01:07.000Z",
-   "latestAt": "2026-11-29T14:01:07.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T22:28:22.000Z",
+   "latestAt": "2026-11-29T22:28:22.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Google account banned due to Gemini usage",
-     "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-     "publisher": "X",
-     "publisherDomain": "twitter.com",
+     "title": "sqlite-utils 4.2.2",
+     "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-11-29T22:28:22.000Z",
+     "points": null,
+     "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz…"
+    }
+   ]
+  },
+  {
+   "id": "whatever-with-secretly-record",
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 84.43673637441911,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T21:29:31.000Z",
+   "latestAt": "2026-11-29T21:29:31.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+     "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-11-29T21:29:31.000Z",
+     "points": null,
+     "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-stream-observations-assumption-consistent",
+   "title": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 83.25986712725982,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T20:35:08.000Z",
+   "latestAt": "2026-11-29T20:35:08.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
+     "link": "https://www.lesswrong.com/posts/T2wrZFgALd7i5DCzC/stream-of-observations-assumption-soa-a-consistent-anthropic",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-11-29T20:35:08.000Z",
+     "points": null,
+     "summary": "I've worked for years to get a consistent anthropic probability theory, eventually claiming that there wasn't one, that only anthropic decision theory made sense . It…"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-four-federal-cases-trace",
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 99.29365256425078,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-11-29T18:28:11.000Z",
+   "latestAt": "2026-11-29T18:28:11.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+     "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+     "publisher": "ailately.com",
+     "publisherDomain": "ailately.com",
      "kind": "discussion",
-     "date": "2026-11-29T14:01:07.000Z",
-     "points": 473,
+     "date": "2026-11-29T18:28:11.000Z",
+     "points": 186,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "nvidia-nvidia-seeded-pirated-books",
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 86.06813889704064,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-11-29T16:24:27.000Z",
+   "latestAt": "2026-11-29T16:24:27.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+     "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "publisher": "torrentfreak.com",
+     "publisherDomain": "torrentfreak.com",
+     "kind": "discussion",
+     "date": "2026-11-29T16:24:27.000Z",
+     "points": 283,
      "summary": ""
     }
    ]
@@ -95,7 +248,7 @@
      "kind": "org"
     }
    ],
-   "rank": 99.16529530791667,
+   "rank": 64.07740401126374,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -116,6 +269,68 @@
    ]
   },
   {
+   "id": "donkey-sentences-modules",
+   "title": "Donkey Sentences and ML Modules",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 61.69940653032669,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-11-29T18:29:09.000Z",
+   "latestAt": "2026-11-29T18:29:09.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Donkey Sentences and ML Modules",
+     "link": "https://pithlessly.github.io/donkey-sentences-and-modules",
+     "publisher": "GitHub Pages",
+     "publisherDomain": "pithlessly.github.io",
+     "kind": "discussion",
+     "date": "2026-11-29T18:29:09.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "safety-notes-from-seeking-advice",
+   "title": "Notes from seeking advice for entering (technical) AI safety (research)",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 58.0042558016869,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T21:13:14.000Z",
+   "latestAt": "2026-11-29T21:13:14.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Notes from seeking advice for entering (technical) AI safety (research)",
+     "link": "https://www.lesswrong.com/posts/xdKiB7mjKshSDrohB/notes-from-seeking-advice-for-entering-technical-ai-safety",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-11-29T21:13:14.000Z",
+     "points": null,
+     "summary": "Primarily, though not completely, from 1:1s at EAGxOxford (Sep. 2026) (Originally posted on the EA Forum: Preface This is a summary of advice that I gathered…"
+    }
+   ]
+  },
+  {
    "id": "mainland-chinese-chip-packager",
    "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
    "category": {
@@ -123,7 +338,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 68.92373853937154,
+   "rank": 44.53628889664023,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -151,7 +366,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 68.78851086817795,
+   "rank": 44.44890915261115,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -168,112 +383,6 @@
      "date": "2026-11-29T12:58:29.000Z",
      "points": null,
      "summary": "China Telecom says its latest open-weight artificial intelligence model was trained entirely on Huawei Technologies’ Ascend chips, underscoring China’s accelerating efforts to rely on home-grown technology…"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-nvidia-seeded-pirated-books",
-   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 129.48651111867744,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-11-29T16:24:27.000Z",
-   "latestAt": "2026-11-29T16:24:27.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-     "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-     "publisher": "torrentfreak.com",
-     "publisherDomain": "torrentfreak.com",
-     "kind": "discussion",
-     "date": "2026-11-29T16:24:27.000Z",
-     "points": 37,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "perplexity-perplexity-cloudflare-decision-models",
-   "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "perplexity",
-     "name": "Perplexity",
-     "kind": "org"
-    }
-   ],
-   "rank": 126.2435498285311,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-11-29T15:38:02.000Z",
-   "latestAt": "2026-11-29T15:38:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-     "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-     "publisher": "hirundo.io",
-     "publisherDomain": "hirundo.io",
-     "kind": "discussion",
-     "date": "2026-11-29T15:38:02.000Z",
-     "points": 59,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "google-google-antigravity-using-custom",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "google",
-     "name": "Google",
-     "kind": "org"
-    }
-   ],
-   "rank": 108.17618860701842,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-29T10:46:31.000Z",
-   "latestAt": "2026-11-29T10:46:31.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
-   },
-   "sources": [
-    {
-     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-     "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-11-29T10:46:31.000Z",
-     "points": 452,
-     "summary": ""
     }
    ]
   },
@@ -296,7 +405,7 @@
      "kind": "model"
     }
    ],
-   "rank": 52.91295484764506,
+   "rank": 34.19063871765258,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -313,102 +422,6 @@
      "date": "2026-11-28T20:45:00.000Z",
      "points": null,
      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-    }
-   ]
-  },
-  {
-   "id": "safety-support-prosaic-alignment",
-   "title": "Why I support prosaic alignment",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 47.36577641443245,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-29T11:59:50.000Z",
-   "latestAt": "2026-11-29T11:59:50.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Why I support prosaic alignment",
-     "link": "https://www.lesswrong.com/posts/jpDva4kCBJXvRn8id/why-i-support-prosaic-alignment",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-29T11:59:50.000Z",
-     "points": null,
-     "summary": "I don't think prosaic alignment will transfer to true RSI driven superintelligence. Nonetheless I believe that prosaic alignment is one of the most important areas we…"
-    }
-   ]
-  },
-  {
-   "id": "safety-alignment-generalization-also-goldilocks",
-   "title": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 36.650103064349814,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-29T08:17:49.000Z",
-   "latestAt": "2026-11-29T08:17:49.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Alignment is Generalization (also, the Goldilocks Problem for Reward Hackers)",
-     "link": "https://www.lesswrong.com/posts/BCy4vWPvWgG4ZC8nS/alignment-is-generalization-also-the-goldilocks-problem-for",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-29T08:17:49.000Z",
-     "points": null,
-     "summary": "A useful way of thinking about machine learning is that, once we assume a sufficiently expressive hypothesis class, there are two fundamental problems: convergence (finding a…"
-    }
-   ]
-  },
-  {
-   "id": "runescape-cyber-attack-outreach",
-   "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [],
-   "rank": 34.038101897011735,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-29T07:13:49.000Z",
-   "latestAt": "2026-11-29T07:13:49.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
-     "link": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-29T07:13:49.000Z",
-     "points": null,
-     "summary": "Disclaimer: This is a hastily written post because the window for this outreach idea is time-sensitive, and I have no way to get this information to…"
     }
    ]
   },
@@ -431,7 +444,7 @@
      "kind": "org"
     }
    ],
-   "rank": 25.840385862246027,
+   "rank": 16.697220933601145,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -459,7 +472,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.93962012306265,
+   "rank": 14.822840005933545,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -487,7 +500,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.38065971524435,
+   "rank": 11.230819724762089,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -515,7 +528,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.729656243409972,
+   "rank": 9.51782708986361,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -537,29 +550,29 @@
   },
   {
    "id": "datasette-charts",
-   "title": "datasette-charts 0.4a0",
+   "title": "datasette-charts-pie 0.1a0",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.676679122255431,
+   "rank": 6.778398377940026,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-11-27T23:57:17.000Z",
-   "latestAt": "2026-11-27T23:57:17.000Z",
+   "publishedAt": "2026-11-28T06:28:23.000Z",
+   "latestAt": "2026-11-28T06:28:23.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "datasette-charts 0.4a0",
-     "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+     "title": "datasette-charts-pie 0.1a0",
+     "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
      "publisher": "Simon Willison",
      "publisherDomain": "simonwillison.net",
      "kind": "coverage",
-     "date": "2026-11-27T23:57:17.000Z",
+     "date": "2026-11-28T06:28:23.000Z",
      "points": null,
-     "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used…"
+     "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a…"
     }
    ]
   },
@@ -577,7 +590,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.092055363239775,
+   "rank": 3.936488985962182,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -605,7 +618,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.7907479983924754,
+   "rank": 1.8032910246609666,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -639,7 +652,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 2.7005150871813,
+   "rank": 1.7449854381265058,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -667,7 +680,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.6839811097316484,
+   "rank": 1.7343017170760628,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -695,7 +708,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 2.3897268407303938,
+   "rank": 1.544164132971807,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -723,7 +736,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7528214601711194,
+   "rank": 1.1326164916289159,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -751,7 +764,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.717873827224333,
+   "rank": 1.1100344624158223,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -785,7 +798,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.348906325273944,
+   "rank": 0.8716196055237015,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -819,7 +832,7 @@
      "kind": "product"
     }
    ],
-   "rank": 1.3080920261332194,
+   "rank": 0.845246726510372,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -847,7 +860,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.216096690000746,
+   "rank": 0.785802318038551,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -868,40 +881,6 @@
      "date": "2026-11-27T00:00:00.000Z",
      "points": null,
      "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "nvidia-nvidia-hits-pause-chip",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.8050353715305367,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T20:03:54.000Z",
-   "latestAt": "2026-11-26T20:03:54.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-11-26T20:03:54.000Z",
-     "points": null,
-     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out…"
     }
    ]
   }
