@@ -1,9 +1,282 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29T08:33:58.684Z",
- "headline": "26 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2954 items read · 27 on-topic · 26 distinct developments · 2 with a primary source · 0 independently corroborated",
+ "generated": "2026-11-29T17:37:56.386Z",
+ "headline": "28 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2954 items read · 28 on-topic · 28 distinct developments · 3 with a primary source · 0 independently corroborated",
  "events": [
+  {
+   "id": "claude-claude-directly-insert-backdoors",
+   "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 198.9848795490607,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T17:12:02.000Z",
+   "latestAt": "2026-11-29T17:12:02.000Z",
+   "primary": {
+    "publisher": "arXiv",
+    "link": "https://arxiv.org/abs/2611.27425",
+    "title": "Claude can directly insert backdoors in VLMs using weight-space programming"
+   },
+   "sources": [
+    {
+     "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+     "link": "https://arxiv.org/abs/2611.27425",
+     "publisher": "arXiv",
+     "publisherDomain": "arxiv.org",
+     "kind": "research",
+     "date": "2026-11-29T17:12:02.000Z",
+     "points": 25,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "google-gemini-google-account-banned-gemini",
+   "title": "Google account banned due to Gemini usage",
+   "category": {
+    "id": "policy",
+    "name": "Policy & Regulation"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    },
+    {
+     "id": "gemini",
+     "name": "Gemini",
+     "kind": "model"
+    }
+   ],
+   "rank": 146.73301590218247,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-11-29T14:01:07.000Z",
+   "latestAt": "2026-11-29T14:01:07.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Google account banned due to Gemini usage",
+     "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+     "publisher": "X",
+     "publisherDomain": "twitter.com",
+     "kind": "discussion",
+     "date": "2026-11-29T14:01:07.000Z",
+     "points": 473,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "anthropic-comments-anthropic-strategy",
+   "title": "Comments on Anthropic's Strategy",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 99.16529530791667,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T16:48:27.000Z",
+   "latestAt": "2026-11-29T16:48:27.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Comments on Anthropic's Strategy",
+     "link": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-11-29T16:48:27.000Z",
+     "points": null,
+     "summary": "I think Anthropic’s revealed strategy is to race as fast as possible to the most capable AI it thinks it can control, pause to burn its…"
+    }
+   ]
+  },
+  {
+   "id": "mainland-chinese-chip-packager",
+   "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 68.92373853937154,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T13:00:11.000Z",
+   "latestAt": "2026-11-29T13:00:11.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+     "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-11-29T13:00:11.000Z",
+     "points": null,
+     "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence…"
+    }
+   ]
+  },
+  {
+   "id": "china-telecom-trains-model",
+   "title": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 68.78851086817795,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T12:58:29.000Z",
+   "latestAt": "2026-11-29T12:58:29.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "China Telecom trains AI model on Huawei chips as US tightens export curbs",
+     "link": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-11-29T12:58:29.000Z",
+     "points": null,
+     "summary": "China Telecom says its latest open-weight artificial intelligence model was trained entirely on Huawei Technologies’ Ascend chips, underscoring China’s accelerating efforts to rely on home-grown technology…"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-nvidia-seeded-pirated-books",
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 129.48651111867744,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-11-29T16:24:27.000Z",
+   "latestAt": "2026-11-29T16:24:27.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+     "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "publisher": "torrentfreak.com",
+     "publisherDomain": "torrentfreak.com",
+     "kind": "discussion",
+     "date": "2026-11-29T16:24:27.000Z",
+     "points": 37,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "perplexity-perplexity-cloudflare-decision-models",
+   "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "perplexity",
+     "name": "Perplexity",
+     "kind": "org"
+    }
+   ],
+   "rank": 126.2435498285311,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-11-29T15:38:02.000Z",
+   "latestAt": "2026-11-29T15:38:02.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+     "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+     "publisher": "hirundo.io",
+     "publisherDomain": "hirundo.io",
+     "kind": "discussion",
+     "date": "2026-11-29T15:38:02.000Z",
+     "points": 59,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "google-google-antigravity-using-custom",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 108.17618860701842,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T10:46:31.000Z",
+   "latestAt": "2026-11-29T10:46:31.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+   },
+   "sources": [
+    {
+     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-11-29T10:46:31.000Z",
+     "points": 452,
+     "summary": ""
+    }
+   ]
+  },
   {
    "id": "anthropic-claude-anthropic-denies-that-claude",
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -23,13 +296,11 @@
      "kind": "model"
     }
    ],
-   "rank": 99.19201864818058,
-   "deltas": [
-    "Now also covered by GitHub Pages."
-   ],
-   "sourceCount": 2,
+   "rank": 52.91295484764506,
+   "deltas": [],
+   "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-11-28T10:37:40.000Z",
+   "publishedAt": "2026-11-28T20:45:00.000Z",
    "latestAt": "2026-11-28T20:45:00.000Z",
    "primary": null,
    "sources": [
@@ -42,16 +313,40 @@
      "date": "2026-11-28T20:45:00.000Z",
      "points": null,
      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-    },
+    }
+   ]
+  },
+  {
+   "id": "safety-support-prosaic-alignment",
+   "title": "Why I support prosaic alignment",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
     {
-     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-     "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "publisher": "GitHub Pages",
-     "publisherDomain": "xinyadu.github.io",
-     "kind": "discussion",
-     "date": "2026-11-28T10:37:40.000Z",
-     "points": 964,
-     "summary": ""
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 47.36577641443245,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-11-29T11:59:50.000Z",
+   "latestAt": "2026-11-29T11:59:50.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Why I support prosaic alignment",
+     "link": "https://www.lesswrong.com/posts/jpDva4kCBJXvRn8id/why-i-support-prosaic-alignment",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-11-29T11:59:50.000Z",
+     "points": null,
+     "summary": "I don't think prosaic alignment will transfer to true RSI driven superintelligence. Nonetheless I believe that prosaic alignment is one of the most important areas we…"
     }
    ]
   },
@@ -69,7 +364,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 68.70524840437113,
+   "rank": 36.650103064349814,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -97,7 +392,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 63.80872222764034,
+   "rank": 34.038101897011735,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -136,7 +431,7 @@
      "kind": "org"
     }
    ],
-   "rank": 48.441067857660286,
+   "rank": 25.840385862246027,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -157,34 +452,6 @@
    ]
   },
   {
-   "id": "silently-degrading-model-capabilities",
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 45.773690260226324,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-11-28T15:55:54.000Z",
-   "latestAt": "2026-11-28T15:55:54.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Silently degrading the model's capabilities is sabotage",
-     "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "publisher": "X",
-     "publisherDomain": "twitter.com",
-     "kind": "discussion",
-     "date": "2026-11-28T15:55:54.000Z",
-     "points": 810,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "code-driven-illustrations-more",
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
    "category": {
@@ -192,7 +459,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 43.003216009779855,
+   "rank": 22.93962012306265,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -213,40 +480,6 @@
    ]
   },
   {
-   "id": "safety-preventing-warning-shots-what",
-   "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 40.72515842371946,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-29T00:45:07.000Z",
-   "latestAt": "2026-11-29T00:45:07.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
-     "link": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-11-29T00:45:07.000Z",
-     "points": null,
-     "summary": "When someone says “prosaic alignment” I find that they loosely mean: Systems to monitor AI misbehavior and stop a system if it is doing something it’s…"
-    }
-   ]
-  },
-  {
    "id": "sakana-says-homegrown-models",
    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
    "category": {
@@ -254,7 +487,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 32.58224243110717,
+   "rank": 17.38065971524435,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -282,7 +515,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 27.612601507221196,
+   "rank": 14.729656243409972,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -310,7 +543,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.516278516472866,
+   "rank": 6.676679122255431,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -344,7 +577,7 @@
      "kind": "org"
     }
    ],
-   "rank": 11.420327421444739,
+   "rank": 6.092055363239775,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -372,7 +605,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.231609693618146,
+   "rank": 2.7907479983924754,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -406,7 +639,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 5.062456701930004,
+   "rank": 2.7005150871813,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -434,7 +667,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.031461672371805,
+   "rank": 2.6839811097316484,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -462,7 +695,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 4.479844870359504,
+   "rank": 2.3897268407303938,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -490,7 +723,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.2858852707214234,
+   "rank": 1.7528214601711194,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -518,7 +751,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.2203715176348964,
+   "rank": 1.717873827224333,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -552,7 +785,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.528695321523454,
+   "rank": 1.348906325273944,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -586,7 +819,7 @@
      "kind": "product"
     }
    ],
-   "rank": 2.452183761487996,
+   "rank": 1.3080920261332194,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -614,7 +847,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.2797268816279925,
+   "rank": 1.216096690000746,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -652,7 +885,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.5091405085054683,
+   "rank": 0.8050353715305367,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -669,173 +902,6 @@
      "date": "2026-11-26T20:03:54.000Z",
      "points": null,
      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out…"
-    }
-   ]
-  },
-  {
-   "id": "quoting-jack-despain-zhou",
-   "title": "Quoting Jack Despain Zhou",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.2888842007154113,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T15:09:31.000Z",
-   "latestAt": "2026-11-26T15:09:31.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Quoting Jack Despain Zhou",
-     "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-11-26T15:09:31.000Z",
-     "points": null,
-     "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a…"
-    }
-   ]
-  },
-  {
-   "id": "llama-benchmarks-introducing-llama-benchmark-dashboard",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "category": {
-    "id": "models",
-    "name": "New Models"
-   },
-   "entities": [
-    {
-     "id": "benchmarks",
-     "name": "Benchmarks",
-     "kind": "topic"
-    },
-    {
-     "id": "llama",
-     "name": "Llama",
-     "kind": "model"
-    }
-   ],
-   "rank": 1.159927223437209,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T11:37:17.000Z",
-   "latestAt": "2026-11-26T11:37:17.000Z",
-   "primary": {
-    "publisher": "Hugging Face",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
-   },
-   "sources": [
-    {
-     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-     "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-     "publisher": "Hugging Face",
-     "publisherDomain": "huggingface.co",
-     "kind": "primary",
-     "date": "2026-11-26T11:37:17.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "download-better-bionic-hands",
-   "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.9823323589884924,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T13:10:00.000Z",
-   "latestAt": "2026-11-26T13:10:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-     "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-     "publisher": "MIT Tech Review",
-     "publisherDomain": "technologyreview.com",
-     "kind": "coverage",
-     "date": "2026-11-26T13:10:00.000Z",
-     "points": null,
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next…"
-    }
-   ]
-  },
-  {
-   "id": "meta-ai-meta-refused-share-muse",
-   "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "meta-ai",
-     "name": "Meta AI",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.7971798416568788,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T10:51:27.000Z",
-   "latestAt": "2026-11-26T10:51:27.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-     "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-11-26T10:51:27.000Z",
-     "points": null,
-     "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its…"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-huawei-advances-home-grown",
-   "title": "Huawei advances home-grown chip design ecosystem while eyeing global push to rival Nvidia",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.6660226838106997,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-11-26T09:00:15.000Z",
-   "latestAt": "2026-11-26T09:00:15.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Huawei advances home-grown chip design ecosystem while eyeing global push to rival Nvidia",
-     "link": "https://www.scmp.com/tech/big-tech/article/3375902/huawei-advances-home-grown-chip-design-ecosystem-while-eyeing-global-push-rival-nvidia",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-11-26T09:00:15.000Z",
-     "points": null,
-     "summary": "Huawei Technologies and a local software partner claim to have made breakthroughs in domestic chip design tools built around the telecoms equipment giant’s Tau Scaling Law…"
     }
    ]
   }
