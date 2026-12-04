@@ -1,12 +1,56 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T07:43:16.762Z",
- "headline": "88 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2976 items read · 90 on-topic · 88 distinct developments · 20 with a primary source · 1 independently corroborated",
+ "generated": "2026-12-04T16:49:54.819Z",
+ "headline": "90 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2978 items read · 92 on-topic · 90 distinct developments · 23 with a primary source · 1 independently corroborated",
  "events": [
   {
-   "id": "openai-openai-struggling-raise-capital",
-   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "id": "anthropic-claude-security-anthropic-claude-still-falls",
+   "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [
+    {
+     "id": "security",
+     "name": "AI Security",
+     "kind": "topic"
+    },
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    },
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 184.9025453372834,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T14:00:01.000Z",
+   "latestAt": "2026-12-04T14:00:01.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+     "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "publisher": "IEEE Spectrum",
+     "publisherDomain": "spectrum.ieee.org",
+     "kind": "coverage",
+     "date": "2026-12-04T14:00:01.000Z",
+     "points": null,
+     "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in…"
+    }
+   ]
+  },
+  {
+   "id": "openai-fears-over-openai-missing",
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
    "category": {
     "id": "business",
     "name": "Business"
@@ -18,62 +62,595 @@
      "kind": "org"
     }
    ],
-   "rank": 153.74599265552703,
+   "rank": 159.39455984850932,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-04T04:14:12.000Z",
-   "latestAt": "2026-12-04T04:14:12.000Z",
+   "publishedAt": "2026-12-04T13:52:04.000Z",
+   "latestAt": "2026-12-04T13:52:04.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-     "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-     "publisher": "futurism.com",
-     "publisherDomain": "futurism.com",
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "publisher": "theguardian.com",
+     "publisherDomain": "theguardian.com",
      "kind": "discussion",
-     "date": "2026-12-04T04:14:12.000Z",
-     "points": 137,
+     "date": "2026-12-04T13:52:04.000Z",
+     "points": 111,
      "summary": ""
     }
    ]
   },
   {
-   "id": "claude-personal-finance-claude",
-   "title": "Personal Finance in Claude",
+   "id": "rediscover-cryptographic-attack-known",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [],
+   "rank": 136.90458475325457,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-04T16:00:11.000Z",
+   "latestAt": "2026-12-04T16:00:11.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+     "link": "https://an.dywa.ng/ecc.html",
+     "publisher": "an.dywa.ng",
+     "publisherDomain": "an.dywa.ng",
+     "kind": "discussion",
+     "date": "2026-12-04T16:00:11.000Z",
+     "points": 73,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "expanding-access-california-public",
+   "title": "Expanding AI access for California’s public servants",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 122.71604810842679,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T16:00:00.000Z",
+   "latestAt": "2026-12-04T16:00:00.000Z",
+   "primary": {
+    "publisher": "OpenAI",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "title": "Expanding AI access for California’s public servants"
+   },
+   "sources": [
+    {
+     "title": "Expanding AI access for California’s public servants",
+     "link": "https://openai.com/index/expanding-ai-access-california-government",
+     "publisher": "OpenAI",
+     "publisherDomain": "openai.com",
+     "kind": "primary",
+     "date": "2026-12-04T16:00:00.000Z",
+     "points": null,
+     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a…"
+    }
+   ]
+  },
+  {
+   "id": "safety-research-2026-review",
+   "title": "My AGI safety research: 2026 review, ’27 plans",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 110.57218340245389,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T15:11:24.000Z",
+   "latestAt": "2026-12-04T15:11:24.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "My AGI safety research: 2026 review, ’27 plans",
+     "link": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+     "publisher": "Alignment Forum",
+     "publisherDomain": "alignmentforum.org",
+     "kind": "coverage",
+     "date": "2026-12-04T15:11:24.000Z",
+     "points": null,
+     "summary": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to…"
+    }
+   ]
+  },
+  {
+   "id": "google-google-sent-collections-alert",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 115.84968284978436,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-04T13:35:38.000Z",
+   "latestAt": "2026-12-04T13:35:38.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+     "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+     "publisher": "reddit.com",
+     "publisherDomain": "reddit.com",
+     "kind": "discussion",
+     "date": "2026-12-04T13:35:38.000Z",
+     "points": 336,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "leading-physical-model-built",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 104.8707854957675,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T15:30:06.000Z",
+   "latestAt": "2026-12-04T15:30:06.000Z",
+   "primary": {
+    "publisher": "Hugging Face",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge"
+   },
+   "sources": [
+    {
+     "title": "Ash: a leading Physical AI model built for the edge",
+     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "publisher": "Hugging Face",
+     "publisherDomain": "huggingface.co",
+     "kind": "primary",
+     "date": "2026-12-04T15:30:06.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "commitment-tuning-training-reasoning",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 94.96573531943395,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T16:05:12.000Z",
+   "latestAt": "2026-12-04T16:05:12.000Z",
+   "primary": {
+    "publisher": "Google Research",
+    "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "title": "Commitment tuning: Training reasoning models without annotated rationales"
+   },
+   "sources": [
+    {
+     "title": "Commitment tuning: Training reasoning models without annotated rationales",
+     "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "publisher": "Google Research",
+     "publisherDomain": "research.google",
+     "kind": "primary",
+     "date": "2026-12-04T16:05:12.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "with-threads-actor-model",
+   "title": "An OS with no threads: The Actor Model",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 87.65406987507917,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-04T09:34:13.000Z",
+   "latestAt": "2026-12-04T09:34:13.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "An OS with no threads: The Actor Model",
+     "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+     "publisher": "timdbg.com",
+     "publisherDomain": "timdbg.com",
+     "kind": "discussion",
+     "date": "2026-12-04T09:34:13.000Z",
+     "points": 217,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "doordash-systems-were-hacked",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [],
+   "rank": 81.94664273509645,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T13:57:34.000Z",
+   "latestAt": "2026-12-04T13:57:34.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "DoorDash systems were hacked using ‘automated AI tools’",
+     "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-04T13:57:34.000Z",
+     "points": null,
+     "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to…"
+    }
+   ]
+  },
+  {
+   "id": "download-breathing-satellites-drug",
+   "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 81.44332121821928,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T13:10:00.000Z",
+   "latestAt": "2026-12-04T13:10:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+     "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+     "publisher": "MIT Tech Review",
+     "publisherDomain": "technologyreview.com",
+     "kind": "coverage",
+     "date": "2026-12-04T13:10:00.000Z",
+     "points": null,
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines…"
+    }
+   ]
+  },
+  {
+   "id": "biggest-obstacle-runaway-paying",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 76.6741570364898,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T13:00:00.000Z",
+   "latestAt": "2026-12-04T13:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The biggest obstacle to runaway AI is paying for compute",
+     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-04T13:00:00.000Z",
+     "points": null,
+     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    }
+   ]
+  },
+  {
+   "id": "intellectual-debt-after-generative",
+   "title": "Intellectual Debt After Generative AI",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 75.47587216183744,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-04T07:24:44.000Z",
+   "latestAt": "2026-12-04T07:24:44.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Intellectual Debt After Generative AI",
+     "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+     "publisher": "noemamag.com",
+     "publisherDomain": "noemamag.com",
+     "kind": "discussion",
+     "date": "2026-12-04T07:24:44.000Z",
+     "points": 318,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "alibaba-qwen-alibaba-opens-qwen-powered",
+   "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
    "category": {
     "id": "models",
     "name": "Models"
    },
    "entities": [
     {
-     "id": "claude",
-     "name": "Claude",
+     "id": "alibaba",
+     "name": "Alibaba",
+     "kind": "org"
+    },
+    {
+     "id": "qwen",
+     "name": "Qwen",
      "kind": "model"
     }
    ],
-   "rank": 130.79953903788106,
+   "rank": 75.43239661113194,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-04T00:23:05.000Z",
-   "latestAt": "2026-12-04T00:23:05.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T13:30:16.000Z",
+   "latestAt": "2026-12-04T13:30:16.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Personal Finance in Claude",
-     "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-     "publisher": "claude.com",
-     "publisherDomain": "claude.com",
-     "kind": "discussion",
-     "date": "2026-12-04T00:23:05.000Z",
-     "points": 149,
-     "summary": ""
+     "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-04T13:30:16.000Z",
+     "points": null,
+     "summary": "Alibaba Group Holding has made its artificial intelligence research system available to scientists globally as the Chinese tech giant seeks to step up the adoption of…"
     }
    ]
   },
   {
-   "id": "deepseek-deepseek-keep-most-powerful",
+   "id": "video-reframe-reality-making",
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 71.53951811331902,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T12:00:00.000Z",
+   "latestAt": "2026-12-04T12:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-04T12:00:00.000Z",
+     "points": null,
+     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from…"
+    }
+   ]
+  },
+  {
+   "id": "kids-toys-close-extinction",
+   "title": "AI Kids Toys Are Close to Extinction This Christmas",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 66.74873059837168,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T11:00:00.000Z",
+   "latestAt": "2026-12-04T11:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI Kids Toys Are Close to Extinction This Christmas",
+     "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-04T11:00:00.000Z",
+     "points": null,
+     "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left."
+    }
+   ]
+  },
+  {
+   "id": "here-hijacking-drug-industry",
+   "title": "Here’s how AI is hijacking the drug industry from the inside",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 65.39270618105732,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T10:00:00.000Z",
+   "latestAt": "2026-12-04T10:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Here’s how AI is hijacking the drug industry from the inside",
+     "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+     "publisher": "MIT Tech Review",
+     "publisherDomain": "technologyreview.com",
+     "kind": "coverage",
+     "date": "2026-12-04T10:00:00.000Z",
+     "points": null,
+     "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain…"
+    }
+   ]
+  },
+  {
+   "id": "generated-math-littered-with",
+   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 64.47502379458464,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T10:30:00.000Z",
+   "latestAt": "2026-12-04T10:30:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+     "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-04T10:30:00.000Z",
+     "points": null,
+     "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans."
+    }
+   ]
+  },
+  {
+   "id": "adversarial-training-makes-scheming",
+   "title": "Adversarial Training Makes Scheming Monitors Harder to Evade",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 63.338552368061826,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T15:23:21.000Z",
+   "latestAt": "2026-12-04T15:23:21.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Adversarial Training Makes Scheming Monitors Harder to Evade",
+     "link": "https://www.lesswrong.com/posts/YRE7Chpfnmp2rknh2/adversarial-training-makes-scheming-monitors-harder-to-evade",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-04T15:23:21.000Z",
+     "points": null,
+     "summary": "The following work was done as part of Kilian's Constellation Astra Fellowship with Apollo Research, mentored by Marius. TL;DR Scheming monitors are classifiers that receive a…"
+    }
+   ]
+  },
+  {
+   "id": "introspection-where",
+   "title": "LLM Introspection: Where are we now?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 54.29868380319691,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T13:10:03.000Z",
+   "latestAt": "2026-12-04T13:10:03.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "LLM Introspection: Where are we now?",
+     "link": "https://www.lesswrong.com/posts/2fW9SL6d7xiabFumR/llm-introspection-where-are-we-now",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-04T13:10:03.000Z",
+     "points": null,
+     "summary": "Sorting through a year of results on LLM concept injection detection TL;DR: This post explores results from a year of research on the concept injection paradigm…"
+    }
+   ]
+  },
+  {
+   "id": "agents-agents-discovered-something-about",
+   "title": "How our AI agents discovered something new about an asteroid",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    }
+   ],
+   "rank": 45.77156540321686,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T08:04:21.000Z",
+   "latestAt": "2026-12-04T08:04:21.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "How our AI agents discovered something new about an asteroid",
+     "link": "https://www.lesswrong.com/posts/wnWnZNvdMWnJyNpQZ/how-our-ai-agents-discovered-something-new-about-an-asteroid",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-04T08:04:21.000Z",
+     "points": null,
+     "summary": "This is a crosspost from our research blog: 2026 LO4 is an asteroid discovered in June whose whole orbit lies inside Earth’s (an “Atira”). It also…"
+    }
+   ]
+  },
+  {
+   "id": "deepseek-nvidia-deepseek-keep-most-powerful",
    "title": "DeepSeek may keep its most powerful AI models closed-source for safety",
    "category": {
     "id": "general",
@@ -84,13 +661,18 @@
      "id": "deepseek",
      "name": "DeepSeek",
      "kind": "org"
+    },
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
     }
    ],
-   "rank": 78.69486876270857,
+   "rank": 41.84954800945054,
    "deltas": [],
-   "sourceCount": 1,
+   "sourceCount": 2,
    "independentCount": 1,
-   "publishedAt": "2026-12-04T05:00:17.000Z",
+   "publishedAt": "2026-12-02T08:30:12.000Z",
    "latestAt": "2026-12-04T05:00:17.000Z",
    "primary": null,
    "sources": [
@@ -103,6 +685,16 @@
      "date": "2026-12-04T05:00:17.000Z",
      "points": null,
      "summary": "DeepSeek, the Chinese start-up whose freely available models shook up the global artificial intelligence race, has signalled it may keep its most powerful future systems under…"
+    },
+    {
+     "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-02T08:30:12.000Z",
+     "points": null,
+     "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as China’s AI industry steps up efforts to use home-grown semiconductors…"
     }
    ]
   },
@@ -120,7 +712,7 @@
      "kind": "org"
     }
    ],
-   "rank": 73.47723545504697,
+   "rank": 39.074836023296676,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -141,130 +733,8 @@
    ]
   },
   {
-   "id": "openai-openai-slapped-with-human",
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 72.5758035124374,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T20:22:46.000Z",
-   "latestAt": "2026-12-03T20:22:46.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-03T20:22:46.000Z",
-     "points": null,
-     "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with…"
-    }
-   ]
-  },
-  {
-   "id": "quit-tech-build-with",
-   "title": "I quit big tech to build with AI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 106.85908679013053,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-04T00:55:48.000Z",
-   "latestAt": "2026-12-04T00:55:48.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "I quit big tech to build with AI",
-     "link": "https://drawsolve.com/blog/building-with-ai",
-     "publisher": "drawsolve.com",
-     "publisherDomain": "drawsolve.com",
-     "kind": "discussion",
-     "date": "2026-12-04T00:55:48.000Z",
-     "points": 467,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "prelude-open-european-model",
-   "title": "Prelude 9B open European model",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 93.37325609682482,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-03T17:32:51.000Z",
-   "latestAt": "2026-12-03T17:32:51.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Prelude 9B open European model",
-     "link": "https://openeurollm.eu/blog/prelude-announcement",
-     "publisher": "openeurollm.eu",
-     "publisherDomain": "openeurollm.eu",
-     "kind": "discussion",
-     "date": "2026-12-03T17:32:51.000Z",
-     "points": 866,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "honeypots-that-hack-hacking",
-   "title": "Honeypots that hack the hacking agent back",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [],
-   "rank": 84.74704191713529,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T21:20:34.000Z",
-   "latestAt": "2026-12-03T21:20:34.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/NebuSec/ArtexPot",
-    "title": "Honeypots that hack the hacking agent back"
-   },
-   "sources": [
-    {
-     "title": "Honeypots that hack the hacking agent back",
-     "link": "https://github.com/NebuSec/ArtexPot",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-12-03T21:20:34.000Z",
-     "points": 77,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "nvidia-nvidia-jensen-huang-blamed",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "id": "nvidia-nvidia-jensen-huang-credibility",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
    "category": {
     "id": "general",
     "name": "Other"
@@ -276,9 +746,9 @@
      "kind": "org"
     }
    ],
-   "rank": 72.01825111070639,
+   "rank": 38.298955253387426,
    "deltas": [],
-   "sourceCount": 3,
+   "sourceCount": 2,
    "independentCount": 2,
    "publishedAt": "2026-12-02T02:11:04.000Z",
    "latestAt": "2026-12-04T00:35:52.000Z",
@@ -295,16 +765,6 @@
      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a…"
     },
     {
-     "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-03T19:52:11.000Z",
-     "points": null,
-     "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
-    },
-    {
      "title": "US chip curbs could help China’s Huawei, Nvidia’s Jensen Huang warns in 12-hour hearing",
      "link": "https://www.scmp.com/tech/tech-war/article/3376502/nvidias-jensen-huang-warns-us-chip-curbs-could-strengthen-chinese-firm-huawei",
      "publisher": "SCMP Tech",
@@ -317,6 +777,34 @@
    ]
   },
   {
+   "id": "project-idea-modulating-goal",
+   "title": "[Project Idea] Modulating \"goal-directedness\" in LLMs",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 37.70486177881619,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-04T07:54:21.000Z",
+   "latestAt": "2026-12-04T07:54:21.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "[Project Idea] Modulating \"goal-directedness\" in LLMs",
+     "link": "https://www.lesswrong.com/posts/CWkCnPk6v6x2pMTbY/project-idea-modulating-goal-directedness-in-llms",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-04T07:54:21.000Z",
+     "points": null,
+     "summary": "The following is a project proposal I've been mulling over for this round of SPAR . It's a bit out of my usual wheelhouse and I'm…"
+    }
+   ]
+  },
+  {
    "id": "creating-tables-data-entry",
    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
    "category": {
@@ -324,7 +812,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 70.21352703577233,
+   "rank": 37.339211778301355,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -358,7 +846,7 @@
      "kind": "model"
     }
    ],
-   "rank": 67.33850955199436,
+   "rank": 35.810291480102805,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -383,40 +871,6 @@
    ]
   },
   {
-   "id": "deepseek-unmodified-748b-deepseek-flash",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "deepseek",
-     "name": "DeepSeek",
-     "kind": "org"
-    }
-   ],
-   "rank": 66.684470647955,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-03T20:30:54.000Z",
-   "latestAt": "2026-12-03T20:30:54.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-     "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-     "publisher": "axel-labs.com",
-     "publisherDomain": "axel-labs.com",
-     "kind": "discussion",
-     "date": "2026-12-03T20:30:54.000Z",
-     "points": 301,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "robotics-macau-hosts-major-robotics",
    "title": "Macau hosts major AI, robotics expo in bid to rival Las Vegas CES amid US-China tech curbs",
    "category": {
@@ -430,7 +884,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 63.92994227713909,
+   "rank": 33.99763200108867,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -464,7 +918,7 @@
      "kind": "model"
     }
    ],
-   "rank": 60.26598514933903,
+   "rank": 32.049157441879565,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -502,7 +956,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 57.8670609791993,
+   "rank": 30.773421249574373,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -536,7 +990,7 @@
      "kind": "org"
     }
    ],
-   "rank": 54.69724309277549,
+   "rank": 29.087727532756457,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -557,62 +1011,6 @@
    ]
   },
   {
-   "id": "rumors-encryption-apocalypse-keep",
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 54.58559018087944,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T22:59:14.000Z",
-   "latestAt": "2026-12-03T22:59:14.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Rumors of the encryption AI apocalypse keep coming",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-03T22:59:14.000Z",
-     "points": null,
-     "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for…"
-    }
-   ]
-  },
-  {
-   "id": "companies-should-report-misalignment",
-   "title": "AI companies should report misalignment incidents that inform us about how close we are to AI takeover",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 54.247554008624924,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-04T04:02:36.000Z",
-   "latestAt": "2026-12-04T04:02:36.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI companies should report misalignment incidents that inform us about how close we are to AI takeover",
-     "link": "https://www.lesswrong.com/posts/fa38KNcMx7nyrrpBB/ai-companies-should-report-misalignment-incidents-that",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-04T04:02:36.000Z",
-     "points": null,
-     "summary": "Leaders in AI agree that AI might cause human extinction. In order to take responsible actions about this situation, we therefore need the AI companies, the…"
-    }
-   ]
-  },
-  {
    "id": "jensen-huang-story-keeps",
    "title": "Jensen Huang’s Story Keeps Changing",
    "category": {
@@ -620,7 +1018,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 51.7545899782796,
+   "rank": 27.52283893548858,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -654,7 +1052,7 @@
      "kind": "org"
     }
    ],
-   "rank": 51.38221054945659,
+   "rank": 27.32480936851324,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -686,7 +1084,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 49.97069675332239,
+   "rank": 26.57417320498599,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -714,7 +1112,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 48.42652047905185,
+   "rank": 25.752987781575477,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -742,7 +1140,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 47.04791144432809,
+   "rank": 25.019850209939122,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -763,40 +1161,6 @@
    ]
   },
   {
-   "id": "agents-ephyra-agentic-property-based",
-   "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    }
-   ],
-   "rank": 45.83999918317014,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-03T19:21:28.000Z",
-   "latestAt": "2026-12-03T19:21:28.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
-     "link": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
-     "publisher": "datadoghq.com",
-     "publisherDomain": "datadoghq.com",
-     "kind": "discussion",
-     "date": "2026-12-03T19:21:28.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "gemini-gemini-holiday-trends-prompts",
    "title": "3 Gemini holiday trends — and prompts to try",
    "category": {
@@ -810,7 +1174,7 @@
      "kind": "model"
     }
    ],
-   "rank": 45.673076043961416,
+   "rank": 24.288719438678434,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -858,7 +1222,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 44.458772571337,
+   "rank": 23.642958764893322,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -886,7 +1250,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 44.3722908769703,
+   "rank": 23.596968220945012,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -914,7 +1278,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 43.25396339369278,
+   "rank": 23.002247110946936,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -939,6 +1303,38 @@
    ]
   },
   {
+   "id": "molmo-bringing-understanding-grounding",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 20.461753966875744,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-03T15:55:32.000Z",
+   "latestAt": "2026-12-03T15:55:32.000Z",
+   "primary": {
+    "publisher": "Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+   },
+   "sources": [
+    {
+     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+     "link": "https://huggingface.co/blog/allenai/molmo3",
+     "publisher": "Hugging Face",
+     "publisherDomain": "huggingface.co",
+     "kind": "primary",
+     "date": "2026-12-03T15:55:32.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "toward-science-dynamics-introducing",
    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
    "category": {
@@ -946,7 +1342,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 37.73298266941872,
+   "rank": 20.06621644576528,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -967,36 +1363,34 @@
    ]
   },
   {
-   "id": "nvidia-huang-explains-nvidia-banned",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "id": "introducing-medgemma-most-capable",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
    "category": {
-    "id": "policy",
-    "name": "Policy & Regulation"
+    "id": "models",
+    "name": "New Models"
    },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 35.227126965537096,
+   "entities": [],
+   "rank": 19.413681571446077,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-03T16:40:08.000Z",
-   "latestAt": "2026-12-03T16:40:08.000Z",
-   "primary": null,
+   "publishedAt": "2026-12-03T17:11:00.000Z",
+   "latestAt": "2026-12-03T17:11:00.000Z",
+   "primary": {
+    "publisher": "Google Research",
+    "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers"
+   },
    "sources": [
     {
-     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-     "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-03T16:40:08.000Z",
+     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+     "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+     "publisher": "Google Research",
+     "publisherDomain": "research.google",
+     "kind": "primary",
+     "date": "2026-12-03T17:11:00.000Z",
      "points": null,
-     "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about…"
+     "summary": ""
     }
    ]
   },
@@ -1014,7 +1408,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 33.63244081657157,
+   "rank": 17.885568255691588,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1035,40 +1429,6 @@
    ]
   },
   {
-   "id": "nvidia-warren-tears-into-nvidia",
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 33.16941306524023,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T15:48:02.000Z",
-   "latestAt": "2026-12-03T15:48:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-     "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-03T15:48:02.000Z",
-     "points": null,
-     "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a…"
-    }
-   ]
-  },
-  {
    "id": "safety-measure-alignment",
    "title": "How we measure alignment",
    "category": {
@@ -1082,7 +1442,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 33.13393506461443,
+   "rank": 17.620465324235855,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1114,7 +1474,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 30.741493491127876,
+   "rank": 16.34817654526433,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1142,7 +1502,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 30.741493491127876,
+   "rank": 16.34817654526433,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1170,7 +1530,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 29.277612848693213,
+   "rank": 15.56969194787079,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1198,7 +1558,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 25.110827145557938,
+   "rank": 13.35381560078315,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1230,7 +1590,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 24.22305250836441,
+   "rank": 12.881701371673355,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1269,7 +1629,7 @@
      "kind": "org"
     }
    ],
-   "rank": 23.687663831168344,
+   "rank": 12.59698428017411,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1303,7 +1663,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 23.5485349737361,
+   "rank": 12.522996231268818,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1331,7 +1691,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.188281411320997,
+   "rank": 11.799620010425649,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1359,7 +1719,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 19.671065772935783,
+   "rank": 10.460976991318653,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1387,7 +1747,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.973307843478388,
+   "rank": 10.089912722111308,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1415,7 +1775,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.07454797238753,
+   "rank": 9.611956599106657,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1447,7 +1807,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.727874446640456,
+   "rank": 9.427597306214196,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1468,6 +1828,40 @@
    ]
   },
   {
+   "id": "openai-human-rights-complaint-targets",
+   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
+    }
+   ],
+   "rank": 7.964743507037314,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-03T00:00:00.000Z",
+   "latestAt": "2026-12-03T00:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+     "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-03T00:00:00.000Z",
+     "points": null,
+     "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030."
+    }
+   ]
+  },
+  {
    "id": "china-memory-giant-cxmt",
    "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
    "category": {
@@ -1475,7 +1869,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.701506645227271,
+   "rank": 7.818189646085874,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1514,7 +1908,7 @@
      "kind": "model"
     }
    ],
-   "rank": 11.501428638474623,
+   "rank": 6.116403744626391,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1542,7 +1936,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.930122358198531,
+   "rank": 5.812585846707173,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1574,7 +1968,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.930122358198531,
+   "rank": 5.812585846707173,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1606,7 +2000,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.195773455555592,
+   "rank": 5.422062676136663,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1634,7 +2028,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.9470828394965,
+   "rank": 4.7580150869185145,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -1662,7 +2056,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.198843755473678,
+   "rank": 4.360105185527344,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1690,7 +2084,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.89077112645821,
+   "rank": 3.6644785309750985,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1722,7 +2116,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 6.778155289561706,
+   "rank": 3.6045899772876164,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1750,7 +2144,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.372033275859472,
+   "rank": 3.3886162679804066,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1784,7 +2178,7 @@
      "kind": "org"
     }
    ],
-   "rank": 5.497524077508384,
+   "rank": 2.9235565346519885,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1818,7 +2212,7 @@
      "kind": "org"
     }
    ],
-   "rank": 4.917955821099377,
+   "rank": 2.615344958056338,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1846,7 +2240,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.757612087912645,
+   "rank": 2.5300749415290036,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1878,7 +2272,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.505621186842997,
+   "rank": 2.396067407390306,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1917,7 +2311,7 @@
      "kind": "model"
     }
    ],
-   "rank": 3.9765860417080257,
+   "rank": 2.1147290933031226,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1955,7 +2349,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.8164345278911767,
+   "rank": 2.029561298100693,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1989,7 +2383,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.6889162958920045,
+   "rank": 1.961747723263671,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2032,7 +2426,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.6838784023553646,
+   "rank": 1.9590685960125171,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2066,7 +2460,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.4417926009499893,
+   "rank": 1.8303285456431655,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2094,7 +2488,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.027415206670503,
+   "rank": 1.6099646651439072,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2122,7 +2516,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.732530589549633,
+   "rank": 1.4531464616767933,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2160,7 +2554,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.5014205029906718,
+   "rank": 1.3302432430173732,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2188,7 +2582,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.4172385984477516,
+   "rank": 1.2854757160987016,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2220,7 +2614,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.3757310800055036,
+   "rank": 1.2634022199087536,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2248,7 +2642,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.1785130602453044,
+   "rank": 1.1585226373381265,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2276,7 +2670,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0226692520762684,
+   "rank": 1.0756456590231651,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2297,6 +2691,40 @@
    ]
   },
   {
+   "id": "nvidia-short-michael-burry-buying",
+   "title": "Why is Big Short’s Michael Burry buying Chinese tech while staying bearish on Nvidia?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 0.99104950158732,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-01T23:00:13.000Z",
+   "latestAt": "2026-12-01T23:00:13.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Why is Big Short’s Michael Burry buying Chinese tech while staying bearish on Nvidia?",
+     "link": "https://www.scmp.com/business/companies/article/3376450/why-big-shorts-michael-burry-buying-chinese-tech-while-staying-bearish-nvidia",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-01T23:00:13.000Z",
+     "points": null,
+     "summary": "Michael Burry, the investor famed for predicting the 2008 financial crisis portrayed in the film The Big Short, has increased his positions in Chinese tech companies…"
+    }
+   ]
+  },
+  {
    "id": "children-chatbots",
    "title": "Children, AI, and chatbots",
    "category": {
@@ -2304,7 +2732,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.738358262891159,
+   "rank": 0.9244504594048282,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2332,7 +2760,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.6888705775670583,
+   "rank": 0.898133149325915,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2360,7 +2788,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.6855063829982364,
+   "rank": 0.8963440870359012,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2398,7 +2826,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.6791252735039854,
+   "rank": 0.892950644079175,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2430,7 +2858,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.6736246703052546,
+   "rank": 0.8900254500828508,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2447,386 +2875,6 @@
      "date": "2026-12-01T20:42:45.000Z",
      "points": null,
      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization."
-    }
-   ]
-  },
-  {
-   "id": "amazon-agents-bets-formal-logic-keep",
-   "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    },
-    {
-     "id": "amazon",
-     "name": "Amazon",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.4998476717740568,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T16:30:02.000Z",
-   "latestAt": "2026-12-01T16:30:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-     "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
-     "publisher": "IEEE Spectrum",
-     "publisherDomain": "spectrum.ieee.org",
-     "kind": "coverage",
-     "date": "2026-12-01T16:30:02.000Z",
-     "points": null,
-     "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving …"
-    }
-   ]
-  },
-  {
-   "id": "quoting-josh-dunsterville",
-   "title": "Quoting Josh Dunsterville",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.4660426710889793,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T16:10:18.000Z",
-   "latestAt": "2026-12-01T16:10:18.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Quoting Josh Dunsterville",
-     "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-01T16:10:18.000Z",
-     "points": null,
-     "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI…"
-    }
-   ]
-  },
-  {
-   "id": "harness-engineering-through-configuration",
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.3730797676845716,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T15:50:26.000Z",
-   "latestAt": "2026-12-01T15:50:26.000Z",
-   "primary": {
-    "publisher": "Hugging Face",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
-   },
-   "sources": [
-    {
-     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-     "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-     "publisher": "Hugging Face",
-     "publisherDomain": "huggingface.co",
-     "kind": "primary",
-     "date": "2026-12-01T15:50:26.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-anthropic-backs-hotline-draws",
-   "title": "Anthropic CEO backs AI hotline, draws China critics for urging tighter chip controls",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.3500578945557722,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T12:30:12.000Z",
-   "latestAt": "2026-12-01T12:30:12.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Anthropic CEO backs AI hotline, draws China critics for urging tighter chip controls",
-     "link": "https://www.scmp.com/tech/big-tech/article/3376448/anthropic-ceo-backs-ai-hotline-draws-china-critics-urging-tighter-chip-controls",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-01T12:30:12.000Z",
-     "points": null,
-     "summary": "Anthropic CEO Dario Amodei has backed the newly established US-China artificial intelligence incident notification mechanism amid growing calls for the two AI superpowers to work together…"
-    }
-   ]
-  },
-  {
-   "id": "grip-david-fincher-alanis",
-   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.219328735452955,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T16:08:37.000Z",
-   "latestAt": "2026-12-01T16:08:37.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-     "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-01T16:08:37.000Z",
-     "points": null,
-     "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed."
-    }
-   ]
-  },
-  {
-   "id": "openai-funding-crunchbase-predicts-from-openai",
-   "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
-   "category": {
-    "id": "business",
-    "name": "Business"
-   },
-   "entities": [
-    {
-     "id": "funding",
-     "name": "Funding",
-     "kind": "topic"
-    },
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.1743637110860696,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T12:00:43.000Z",
-   "latestAt": "2026-12-01T12:00:43.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Crunchbase Predicts: From OpenAI To Oura, 15 Companies To Watch For A 2027 IPO",
-     "link": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
-     "publisher": "Crunchbase News",
-     "publisherDomain": "news.crunchbase.com",
-     "kind": "coverage",
-     "date": "2026-12-01T12:00:43.000Z",
-     "points": null,
-     "summary": "Anthropic beat OpenAI to the public markets in 2026. Could 2027 be the ChatGPT maker’s turn on Wall Street? OpenAI has already submitted a confidential draft…"
-    }
-   ]
-  },
-  {
-   "id": "download-impacts-cryptography-medicine",
-   "title": "The Download: AI’s impacts on cryptography and medicine",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0415860398836556,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T13:10:00.000Z",
-   "latestAt": "2026-12-01T13:10:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The Download: AI’s impacts on cryptography and medicine",
-     "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-     "publisher": "MIT Tech Review",
-     "publisherDomain": "technologyreview.com",
-     "kind": "coverage",
-     "date": "2026-12-01T13:10:00.000Z",
-     "points": null,
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell…"
-    }
-   ]
-  },
-  {
-   "id": "securing-enterprise-with-detection",
-   "title": "Securing the enterprise with AI detection and response",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.029622403828845,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T13:00:00.000Z",
-   "latestAt": "2026-12-01T13:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Securing the enterprise with AI detection and response",
-     "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-     "publisher": "MIT Tech Review",
-     "publisherDomain": "technologyreview.com",
-     "kind": "coverage",
-     "date": "2026-12-01T13:00:00.000Z",
-     "points": null,
-     "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then…"
-    }
-   ]
-  },
-  {
-   "id": "robotics-china-robotics-export-controls",
-   "title": "China’s new robotics export controls will harm US innovation, analysts warn",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "robotics",
-     "name": "Robotics",
-     "kind": "topic"
-    }
-   ],
-   "rank": 0.9987707260698175,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T14:00:18.000Z",
-   "latestAt": "2026-12-01T14:00:18.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "China’s new robotics export controls will harm US innovation, analysts warn",
-     "link": "https://www.scmp.com/tech/tech-war/article/3376470/chinas-new-robotics-export-controls-will-harm-us-innovation-analysts-warn",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-01T14:00:18.000Z",
-     "points": null,
-     "summary": "Beijing’s sweeping new export controls on high-performance robotics are set to deal a blow to Western innovation, hampering research and development across a sector still heavily…"
-    }
-   ]
-  },
-  {
-   "id": "raising-stakes-enterprise-networks",
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.9606716715977464,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T12:00:00.000Z",
-   "latestAt": "2026-12-01T12:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Raising the stakes for enterprise networks with AI modernization",
-     "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-     "publisher": "MIT Tech Review",
-     "publisherDomain": "technologyreview.com",
-     "kind": "coverage",
-     "date": "2026-12-01T12:00:00.000Z",
-     "points": null,
-     "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network…"
-    }
-   ]
-  },
-  {
-   "id": "gpt-bytedance-capcut-lands-chatgpt",
-   "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "gpt",
-     "name": "GPT",
-     "kind": "model"
-    }
-   ],
-   "rank": 0.8397010308684153,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T11:30:08.000Z",
-   "latestAt": "2026-12-01T11:30:08.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
-     "link": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-01T11:30:08.000Z",
-     "points": null,
-     "summary": "ByteDance’s artificial intelligence-powered tool for video editing, CapCut, has joined Kuaishou Technology’s Kling AI as a China-developed plug-in available inside OpenAI’s ChatGPT, underscoring the growing global…"
-    }
-   ]
-  },
-  {
-   "id": "despite-potential-curbs-china",
-   "title": "Despite potential US curbs, China pours billions into optical chips for AI data centres",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7574515112863837,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-01T10:00:54.000Z",
-   "latestAt": "2026-12-01T10:00:54.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Despite potential US curbs, China pours billions into optical chips for AI data centres",
-     "link": "https://www.scmp.com/tech/tech-war/article/3376429/despite-potential-us-curbs-china-pours-billions-optical-chips-ai-data-centres",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-01T10:00:54.000Z",
-     "points": null,
-     "summary": "China’s optical chipmakers are investing billions of yuan in new factories as they race to capture a slice of a global data-centre optics market projected to…"
     }
    ]
   }
