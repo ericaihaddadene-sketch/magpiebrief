@@ -1,21 +1,21 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T16:59:36.263Z",
- "headline": "76 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2979 items read · 77 on-topic · 76 distinct developments · 19 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-05T22:59:56.494Z",
+ "headline": "75 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2980 items read · 78 on-topic · 75 distinct developments · 17 with a primary source · 1 independently corroborated",
  "events": [
   {
-   "id": "openai-mcp-openai-mcpfs-filesystem-tools",
-   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "id": "anthropic-openai-joint-statement-from-anthropic",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [
     {
-     "id": "mcp",
-     "name": "Model Context Protocol",
-     "kind": "product"
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
     },
     {
      "id": "openai",
@@ -23,26 +23,270 @@
      "kind": "org"
     }
    ],
-   "rank": 147.7765636584706,
+   "rank": 367.7727064200978,
    "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T13:06:08.000Z",
-   "latestAt": "2026-12-05T13:06:08.000Z",
+   "sourceCount": 3,
+   "independentCount": 3,
+   "publishedAt": "2026-12-05T17:22:31.000Z",
+   "latestAt": "2026-12-05T20:22:40.000Z",
    "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/openai/mcpfs",
-    "title": "OpenAI mcpfs: MCP Filesystem Tools"
+    "publisher": "Anthropic",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
    },
    "sources": [
     {
-     "title": "OpenAI mcpfs: MCP Filesystem Tools",
-     "link": "https://github.com/openai/mcpfs",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "publisher": "Anthropic",
+     "publisherDomain": "anthropic.com",
      "kind": "primary",
-     "date": "2026-12-05T13:06:08.000Z",
-     "points": 46,
+     "date": "2026-12-05T17:22:31.000Z",
+     "points": 733,
+     "summary": ""
+    },
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-05T20:22:40.000Z",
+     "points": null,
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-05T19:49:32.000Z",
+     "points": null,
+     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the…"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-anthropic-living-ideals",
+   "title": "Anthropic is not living up to its ideals",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 185.6787059401367,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-05T20:43:01.000Z",
+   "latestAt": "2026-12-05T20:43:01.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Anthropic is not living up to its ideals",
+     "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "discussion",
+     "date": "2026-12-05T20:43:01.000Z",
+     "points": 181,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "agents-pebble-ring-puts-agents",
+   "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    }
+   ],
+   "rank": 75.16499947953189,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-05T16:15:00.000Z",
+   "latestAt": "2026-12-05T16:15:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-05T16:15:00.000Z",
+     "points": null,
+     "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
+    }
+   ]
+  },
+  {
+   "id": "youtube-says-cutting-fully",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 75.01140454468982,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-05T18:51:03.000Z",
+   "latestAt": "2026-12-05T18:51:03.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-05T18:51:03.000Z",
+     "points": null,
+     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    }
+   ]
+  },
+  {
+   "id": "scared-about",
+   "title": "Why I'm Scared About AI",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 67.6970204915587,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-05T22:30:59.000Z",
+   "latestAt": "2026-12-05T22:30:59.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Why I'm Scared About AI",
+     "link": "https://www.lesswrong.com/posts/WbE3nQQ2pYCJSTyD8/why-i-m-scared-about-ai",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-05T22:30:59.000Z",
+     "points": null,
+     "summary": "I'm pretty scared about AI, and I don't think anyone should be confident that it's going to go well. The AI companies are rushing to build…"
+    }
+   ]
+  },
+  {
+   "id": "benchmarks-show-bench-code-graded",
+   "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+   "category": {
+    "id": "research",
+    "name": "Research"
+   },
+   "entities": [
+    {
+     "id": "benchmarks",
+     "name": "Benchmarks",
+     "kind": "topic"
+    }
+   ],
+   "rank": 131.32710230102785,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-05T21:38:56.000Z",
+   "latestAt": "2026-12-05T21:38:56.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+     "link": "https://d20bench.com",
+     "publisher": "d20bench.com",
+     "publisherDomain": "d20bench.com",
+     "kind": "discussion",
+     "date": "2026-12-05T21:38:56.000Z",
+     "points": 5,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "google-brazil-sends-google-bill",
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 129.3285072945591,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-05T21:20:56.000Z",
+   "latestAt": "2026-12-05T21:20:56.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+     "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+     "publisher": "latinamericanpost.com",
+     "publisherDomain": "latinamericanpost.com",
+     "kind": "discussion",
+     "date": "2026-12-05T21:20:56.000Z",
+     "points": 76,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "attention-transformer",
+   "title": "All-Attention Transformer",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 114.85951076286206,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-05T20:52:00.000Z",
+   "latestAt": "2026-12-05T20:52:00.000Z",
+   "primary": {
+    "publisher": "arXiv",
+    "link": "https://arxiv.org/abs/1907.01470",
+    "title": "All-Attention Transformer"
+   },
+   "sources": [
+    {
+     "title": "All-Attention Transformer",
+     "link": "https://arxiv.org/abs/1907.01470",
+     "publisher": "arXiv",
+     "publisherDomain": "arxiv.org",
+     "kind": "research",
+     "date": "2026-12-05T20:52:00.000Z",
+     "points": 18,
      "summary": ""
     }
    ]
@@ -66,7 +310,7 @@
      "kind": "org"
     }
    ],
-   "rank": 129.08423184817542,
+   "rank": 104.50117523754982,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -85,42 +329,98 @@
      "publisherDomain": "mistral.ai",
      "kind": "primary",
      "date": "2026-12-05T15:38:36.000Z",
-     "points": 4,
+     "points": 269,
      "summary": ""
     }
    ]
   },
   {
-   "id": "agents-pebble-ring-puts-agents",
-   "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+   "id": "security-driven-scam-economy-persuasion",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [
+    {
+     "id": "security",
+     "name": "AI Security",
+     "kind": "topic"
+    }
+   ],
+   "rank": 79.87665772065543,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-05T14:23:49.000Z",
+   "latestAt": "2026-12-05T14:23:49.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+     "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+     "publisher": "journals.sagepub.com",
+     "publisherDomain": "journals.sagepub.com",
+     "kind": "discussion",
+     "date": "2026-12-05T14:23:49.000Z",
+     "points": 94,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "just-know-stuff-achieve",
+   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
    "category": {
     "id": "general",
     "name": "Other"
    },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    }
-   ],
-   "rank": 113.97324854850444,
+   "entities": [],
+   "rank": 75.66692704884126,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T16:15:00.000Z",
-   "latestAt": "2026-12-05T16:15:00.000Z",
+   "independentCount": 0,
+   "publishedAt": "2026-12-05T13:36:57.000Z",
+   "latestAt": "2026-12-05T13:36:57.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
+     "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+     "link": "https://kidger.site/thoughts/just-know-stuff/",
+     "publisher": "kidger.site",
+     "publisherDomain": "kidger.site",
+     "kind": "discussion",
+     "date": "2026-12-05T13:36:57.000Z",
+     "points": 79,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "novelty-credulity-kids",
+   "title": "LLM novelty vs the credulity of kids",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 54.99236100450585,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-05T19:31:04.000Z",
+   "latestAt": "2026-12-05T19:31:04.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "LLM novelty vs the credulity of kids",
+     "link": "https://www.lesswrong.com/posts/f9Fj2goSWPzmCedCr/llm-novelty-vs-the-credulity-of-kids",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
      "kind": "coverage",
-     "date": "2026-12-05T16:15:00.000Z",
+     "date": "2026-12-05T19:31:04.000Z",
      "points": null,
-     "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
+     "summary": "It was 2021. An adorable sheepadoodle by the name of Bunny took the whole world by storm when she dazzled humans with her purported ability to…"
     }
    ]
   },
@@ -132,7 +432,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 75.82055033674708,
+   "rank": 50.003414829173956,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -166,7 +466,7 @@
      "kind": "org"
     }
    ],
-   "rank": 59.80454017228852,
+   "rank": 39.44090642472695,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -187,94 +487,6 @@
    ]
   },
   {
-   "id": "cyberattack-government-canada-left",
-   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 125.62722179619503,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-05T15:34:07.000Z",
-   "latestAt": "2026-12-05T15:34:07.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-     "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-     "publisher": "ctvnews.ca",
-     "publisherDomain": "ctvnews.ca",
-     "kind": "discussion",
-     "date": "2026-12-05T15:34:07.000Z",
-     "points": 30,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "just-know-stuff-achieve",
-   "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 101.26724891377617,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-05T13:36:57.000Z",
-   "latestAt": "2026-12-05T13:36:57.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-     "link": "https://kidger.site/thoughts/just-know-stuff/",
-     "publisher": "kidger.site",
-     "publisherDomain": "kidger.site",
-     "kind": "discussion",
-     "date": "2026-12-05T13:36:57.000Z",
-     "points": 11,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "drop-column-attention-transformer",
-   "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 96.56307253765193,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T12:25:26.000Z",
-   "latestAt": "2026-12-05T12:25:26.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/jiaminres/drop-the-ffn",
-    "title": "Drop the FFN – A Column Attention Transformer for TinyStories"
-   },
-   "sources": [
-    {
-     "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-     "link": "https://github.com/jiaminres/drop-the-ffn",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-12-05T12:25:26.000Z",
-     "points": 17,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "quoting-lawrence-lessig",
    "title": "Quoting Lawrence Lessig",
    "category": {
@@ -282,7 +494,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 56.94055943149395,
+   "rank": 37.552120120635614,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -310,7 +522,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 53.744862991574415,
+   "rank": 35.4445683547397,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -344,7 +556,7 @@
      "kind": "org"
     }
    ],
-   "rank": 52.7869906776578,
+   "rank": 34.81285457195357,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -372,7 +584,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 50.945314208367556,
+   "rank": 33.59827472432594,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -406,7 +618,7 @@
      "kind": "org"
     }
    ],
-   "rank": 42.28620891919828,
+   "rank": 27.88762198043554,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -434,7 +646,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 36.72852888346322,
+   "rank": 24.222349451016942,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -462,7 +674,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.86477993564562,
+   "rank": 23.652709732574365,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -506,7 +718,7 @@
      "kind": "model"
     }
    ],
-   "rank": 34.642467836255214,
+   "rank": 22.846598741753525,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -540,7 +752,7 @@
      "kind": "org"
     }
    ],
-   "rank": 34.132462068952165,
+   "rank": 22.510251539913632,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -574,7 +786,7 @@
      "kind": "org"
     }
    ],
-   "rank": 33.87094727461195,
+   "rank": 22.337783354345454,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -602,7 +814,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 29.832698541986595,
+   "rank": 19.674570997484118,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -630,7 +842,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 26.816486541644203,
+   "rank": 17.68538865581024,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -651,34 +863,6 @@
    ]
   },
   {
-   "id": "dario-amodei-disavowed-handoverism",
-   "title": "Dario Amodei disavowed AI handoverism. I don't believe him.",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 26.125528096165404,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T02:46:28.000Z",
-   "latestAt": "2026-12-05T02:46:28.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Dario Amodei disavowed AI handoverism. I don't believe him.",
-     "link": "https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-05T02:46:28.000Z",
-     "points": null,
-     "summary": "Last week, Amodei rejected the idea that he, or Anthropic, supports handover. But this is a reasonable inference from his writing - and the much more…"
-    }
-   ]
-  },
-  {
    "id": "november-sponsors-only-newsletter",
    "title": "November sponsors-only newsletter",
    "category": {
@@ -686,7 +870,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 25.794576826134747,
+   "rank": 17.011442407786006,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -714,7 +898,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 25.335771925757147,
+   "rank": 16.70886201688478,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -742,7 +926,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 24.255588731707185,
+   "rank": 15.996484592773623,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -770,7 +954,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.991499342715223,
+   "rank": 15.16282161066404,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -808,7 +992,7 @@
      "kind": "org"
     }
    ],
-   "rank": 21.57966190028197,
+   "rank": 14.231719251319458,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 1,
@@ -846,7 +1030,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 19.648095199949623,
+   "rank": 12.957857078623963,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -878,7 +1062,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.792331767790206,
+   "rank": 11.733986923224874,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -910,7 +1094,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.5561713485924,
+   "rank": 11.578239868436533,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -938,7 +1122,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 15.258836110846456,
+   "rank": 10.063154494029611,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -966,7 +1150,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.365308028417884,
+   "rank": 9.473875529833833,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1005,7 +1189,7 @@
      "kind": "model"
     }
    ],
-   "rank": 14.132657658368489,
+   "rank": 9.320443341435398,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1033,7 +1217,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.505726996061526,
+   "rank": 8.24748767909421,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1061,7 +1245,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.253997834197264,
+   "rank": 8.081473087411695,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -1089,7 +1273,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.25166866400179,
+   "rank": 8.079937006982645,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1117,7 +1301,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.079736025112004,
+   "rank": 7.966547971597157,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1151,7 +1335,7 @@
      "kind": "org"
     }
    ],
-   "rank": 7.840733713182042,
+   "rank": 5.1709392596602415,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1179,7 +1363,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.584366315810633,
+   "rank": 5.001865766227351,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1217,7 +1401,7 @@
      "kind": "org"
     }
    ],
-   "rank": 7.32087677687071,
+   "rank": 4.828095242797436,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1251,7 +1435,7 @@
      "kind": "model"
     }
    ],
-   "rank": 6.70924712552479,
+   "rank": 4.424727408585734,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1289,7 +1473,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 6.369635804408114,
+   "rank": 4.200754808874193,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1323,7 +1507,7 @@
      "kind": "model"
     }
    ],
-   "rank": 6.004578811146962,
+   "rank": 3.9600008682966674,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1348,40 +1532,6 @@
    ]
   },
   {
-   "id": "funding-inference-startup-baseten-raises",
-   "title": "Inference startup Baseten raises $3B at $30B valuation",
-   "category": {
-    "id": "business",
-    "name": "Business"
-   },
-   "entities": [
-    {
-     "id": "funding",
-     "name": "Funding",
-     "kind": "topic"
-    }
-   ],
-   "rank": 5.76556290182639,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T23:49:46.000Z",
-   "latestAt": "2026-12-03T23:49:46.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Inference startup Baseten raises $3B at $30B valuation",
-     "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-03T23:49:46.000Z",
-     "points": null,
-     "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation."
-    }
-   ]
-  },
-  {
    "id": "amazon-amazon-tightens-safety-rules",
    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
    "category": {
@@ -1395,7 +1545,7 @@
      "kind": "org"
     }
    ],
-   "rank": 5.449739286417955,
+   "rank": 3.594085944236828,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1423,7 +1573,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.156549147800413,
+   "rank": 3.400727968595614,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1457,7 +1607,7 @@
      "kind": "org"
     }
    ],
-   "rank": 5.1194472631721775,
+   "rank": 3.3762593922034623,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1489,7 +1639,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.978811615867873,
+   "rank": 3.283510624478963,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1517,7 +1667,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.824958192345723,
+   "rank": 3.18204477484983,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1545,7 +1695,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.687600998594635,
+   "rank": 3.091458136947543,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1579,7 +1729,7 @@
      "kind": "model"
     }
    ],
-   "rank": 4.55061978948638,
+   "rank": 3.001119459736411,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1627,7 +1777,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 4.429633118747411,
+   "rank": 2.92132913034824,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1655,7 +1805,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.309592408525365,
+   "rank": 2.84216265895015,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1687,7 +1837,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.8336176085507363,
+   "rank": 2.5282587731875386,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1719,7 +1869,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.759511566213101,
+   "rank": 2.4793860709992894,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1747,7 +1897,7 @@
     "name": "New Models"
    },
    "entities": [],
-   "rank": 3.6372557132479453,
+   "rank": 2.3987587199188733,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1785,7 +1935,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 3.3509556177321493,
+   "rank": 2.2099447060647677,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1819,7 +1969,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 3.3012871842365477,
+   "rank": 2.1771885301604104,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1851,7 +2001,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.0629171660004477,
+   "rank": 2.019984251745661,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1879,7 +2029,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.0629171660004477,
+   "rank": 2.019984251745661,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1907,7 +2057,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.917063967619474,
+   "rank": 1.9237945254720583,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1935,7 +2085,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 2.501907837977901,
+   "rank": 1.650000361790278,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1967,7 +2117,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.4134547452033215,
+   "rank": 1.5916658248964322,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2006,7 +2156,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.3601114952945506,
+   "rank": 1.5564861191085173,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2040,7 +2190,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 2.3462494438025407,
+   "rank": 1.547344139683944,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2068,7 +2218,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.2107210906456936,
+   "rank": 1.4579636164100038,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2096,7 +2246,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9599192552839877,
+   "rank": 1.2925605936436082,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2124,7 +2274,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.8903984058670655,
+   "rank": 1.2467118117865605,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2152,7 +2302,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.8008508034361366,
+   "rank": 1.1876554492117084,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2184,7 +2334,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7663101168128572,
+   "rank": 1.1648759748602646,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2218,7 +2368,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.4922367361858433,
+   "rank": 0.984125441076752,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2246,7 +2396,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.4647790967843506,
+   "rank": 0.9660172141234422,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2263,165 +2413,6 @@
      "date": "2026-12-03T04:48:06.000Z",
      "points": null,
      "summary": "Chinese memory chip giant ChangXin Memory Technologies (CXMT) is expanding beyond its core business with a planned 900 million yuan (US$135 million) investment in a domestic…"
-    }
-   ]
-  },
-  {
-   "id": "google-gemini-google-reveals-gemini-live",
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "google",
-     "name": "Google",
-     "kind": "org"
-    },
-    {
-     "id": "gemini",
-     "name": "Gemini",
-     "kind": "model"
-    }
-   ],
-   "rank": 1.1459405256442736,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-02T19:21:36.000Z",
-   "latestAt": "2026-12-02T19:21:36.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-     "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-     "publisher": "Ars Technica AI",
-     "publisherDomain": "arstechnica.com",
-     "kind": "coverage",
-     "date": "2026-12-02T19:21:36.000Z",
-     "points": null,
-     "summary": "Google's voice models are finally getting the Gemini 4 treatment."
-    }
-   ]
-  },
-  {
-   "id": "demand-frontier-intelligence",
-   "title": "The demand for frontier intelligence",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0890186388333247,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-02T20:00:00.000Z",
-   "latestAt": "2026-12-02T20:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "title": "The demand for frontier intelligence"
-   },
-   "sources": [
-    {
-     "title": "The demand for frontier intelligence",
-     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-02T20:00:00.000Z",
-     "points": null,
-     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    }
-   ]
-  },
-  {
-   "id": "leave-nest-caught-outdated",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0890186388333247,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-02T20:00:00.000Z",
-   "latestAt": "2026-12-02T20:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/business/customer-stories/leave-a-nest",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot"
-   },
-   "sources": [
-    {
-     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-     "link": "https://openai.com/business/customer-stories/leave-a-nest",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-02T20:00:00.000Z",
-     "points": null,
-     "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle…"
-    }
-   ]
-  },
-  {
-   "id": "datasette-0a47",
-   "title": "datasette 1.0a47",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0158520615364937,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-02T20:09:05.000Z",
-   "latestAt": "2026-12-02T20:09:05.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "datasette 1.0a47",
-     "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-02T20:09:05.000Z",
-     "points": null,
-     "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as…"
-    }
-   ]
-  },
-  {
-   "id": "panic-still-lazy-improve",
-   "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8168887203623805,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-02T19:38:13.000Z",
-   "latestAt": "2026-12-02T19:38:13.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-     "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-02T19:38:13.000Z",
-     "points": null,
-     "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models"
     }
    ]
   }
