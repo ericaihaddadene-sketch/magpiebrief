@@ -5,24 +5,107 @@
   "firstSeen": "2026-12-05T22:59:56.453Z",
   "publishers": [
    "Anthropic",
-   "TechCrunch",
-   "The Verge"
+   "TechCrunch"
   ],
-  "sourceCount": 3,
-  "independentCount": 3,
+  "sourceCount": 2,
+  "independentCount": 2,
   "hadPrimary": true,
   "category": "general"
  },
- "anthropic-anthropic-living-ideals": {
-  "id": "anthropic-anthropic-living-ideals",
-  "title": "Anthropic is not living up to its ideals",
-  "firstSeen": "2026-12-05T22:59:56.453Z",
+ "claude-claude-coke-would-agents": {
+  "id": "claude-claude-coke-would-agents",
+  "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+  "firstSeen": "2026-12-06T03:47:01.250Z",
   "publishers": [
-   "LessWrong"
+   "GitHub Pages"
   ],
   "sourceCount": 1,
   "independentCount": 0,
   "hadPrimary": false,
+  "category": "models"
+ },
+ "datasette-agent-assistant-analyzing": {
+  "id": "datasette-agent-assistant-analyzing",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "firstSeen": "2026-12-06T03:47:01.250Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "datasette": {
+  "id": "datasette",
+  "title": "datasette-llm 0.2a0",
+  "firstSeen": "2026-12-06T03:47:01.250Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "frontier-models-fold-proteins": {
+  "id": "frontier-models-fold-proteins",
+  "title": "Frontier models fold proteins with recall, not reasoning",
+  "firstSeen": "2026-12-06T03:47:01.250Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "claude-gave-claude-drone-some": {
+  "id": "claude-gave-claude-drone-some",
+  "title": "I gave Claude a $100 drone and some instructions",
+  "firstSeen": "2026-12-06T03:47:01.250Z",
+  "publishers": [
+   "oleksgorpynich.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "models"
+ },
+ "bitter-lesson-agent-memory": {
+  "id": "bitter-lesson-agent-memory",
+  "title": "The bitter lesson for agent memory",
+  "firstSeen": "2026-12-06T03:47:01.250Z",
+  "publishers": [
+   "hatchery.build"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "plato-rotation-global-scale": {
+  "id": "plato-rotation-global-scale",
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "firstSeen": "2026-12-06T03:47:01.250Z",
+  "publishers": [
+   "hazyresearch.stanford.edu"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "attention-transformer": {
+  "id": "attention-transformer",
+  "title": "All-Attention Transformer",
+  "firstSeen": "2026-12-05T22:59:56.453Z",
+  "publishers": [
+   "arXiv"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
   "category": "general"
  },
  "agents-pebble-ring-puts-agents": {
@@ -58,78 +141,6 @@
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "benchmarks-show-bench-code-graded": {
-  "id": "benchmarks-show-bench-code-graded",
-  "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-  "firstSeen": "2026-12-05T22:59:56.453Z",
-  "publishers": [
-   "d20bench.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "research"
- },
- "google-brazil-sends-google-bill": {
-  "id": "google-brazil-sends-google-bill",
-  "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-  "firstSeen": "2026-12-05T22:59:56.453Z",
-  "publishers": [
-   "latinamericanpost.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "general"
- },
- "attention-transformer": {
-  "id": "attention-transformer",
-  "title": "All-Attention Transformer",
-  "firstSeen": "2026-12-05T22:59:56.453Z",
-  "publishers": [
-   "arXiv"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "mistral-coding-agents-mistral-vibe-coding-agent": {
-  "id": "mistral-coding-agents-mistral-vibe-coding-agent",
-  "title": "Mistral Vibe: The coding agent for chonky codebases",
-  "firstSeen": "2026-12-05T16:59:36.210Z",
-  "publishers": [
-   "mistral.ai"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "security-driven-scam-economy-persuasion": {
-  "id": "security-driven-scam-economy-persuasion",
-  "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-  "firstSeen": "2026-12-05T22:59:56.453Z",
-  "publishers": [
-   "journals.sagepub.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "security"
- },
- "just-know-stuff-achieve": {
-  "id": "just-know-stuff-achieve",
-  "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-  "firstSeen": "2026-12-05T16:59:36.210Z",
-  "publishers": [
-   "kidger.site"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
  },
@@ -233,18 +244,6 @@
   "id": "talk-python-hello-python",
   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
   "firstSeen": "2026-12-05T07:19:55.464Z",
-  "publishers": [
-   "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "datasette-webassembly-using-datasette": {
-  "id": "datasette-webassembly-using-datasette",
-  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-  "firstSeen": "2026-12-04T23:45:11.361Z",
   "publishers": [
    "Simon Willison"
   ],
@@ -793,18 +792,6 @@
   "hadPrimary": false,
   "category": "general"
  },
- "anthropic-openai-chinese-experts-reject-anthropic": {
-  "id": "anthropic-openai-chinese-experts-reject-anthropic",
-  "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
-  "firstSeen": "2026-12-03T11:13:53.961Z",
-  "publishers": [
-   "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "agents-china-agents-shopping-merchants": {
   "id": "agents-china-agents-shopping-merchants",
   "title": "In China, AI agents go shopping as merchants play catch-up",
@@ -871,18 +858,6 @@
   "firstSeen": "2026-12-03T11:13:53.961Z",
   "publishers": [
    "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "openai-human-rights-complaint-targets": {
-  "id": "openai-human-rights-complaint-targets",
-  "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-  "firstSeen": "2026-12-04T16:49:54.757Z",
-  "publishers": [
-   "Wired AI"
   ],
   "sourceCount": 1,
   "independentCount": 1,
