@@ -1,8 +1,8 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06T03:47:01.293Z",
- "headline": "73 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2980 items read · 75 on-topic · 73 distinct developments · 16 with a primary source · 1 independently corroborated",
+ "generated": "2026-12-06T13:10:43.144Z",
+ "headline": "65 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2980 items read · 67 on-topic · 65 distinct developments · 14 with a primary source · 1 independently corroborated",
  "events": [
   {
    "id": "anthropic-openai-joint-statement-from-anthropic",
@@ -23,7 +23,7 @@
      "kind": "org"
     }
    ],
-   "rank": 259.3412582705639,
+   "rank": 135.22443335959494,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 2,
@@ -42,7 +42,7 @@
      "publisherDomain": "anthropic.com",
      "kind": "primary",
      "date": "2026-12-05T17:22:31.000Z",
-     "points": 959,
+     "points": 1152,
      "summary": ""
     },
     {
@@ -58,36 +58,92 @@
    ]
   },
   {
-   "id": "claude-claude-coke-would-agents",
-   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "id": "benchmarks-delete-paper-beat-authors",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "research",
+    "name": "Research"
    },
    "entities": [
     {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
+     "id": "benchmarks",
+     "name": "Benchmarks",
+     "kind": "topic"
     }
    ],
-   "rank": 187.3379061699269,
+   "rank": 115.41827998362301,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-06T00:06:27.000Z",
-   "latestAt": "2026-12-06T00:06:27.000Z",
+   "publishedAt": "2026-12-06T09:03:28.000Z",
+   "latestAt": "2026-12-06T09:03:28.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-     "link": "https://ghollbeck.github.io/claude-coke-blog/",
-     "publisher": "GitHub Pages",
-     "publisherDomain": "ghollbeck.github.io",
+     "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+     "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+     "publisher": "bair.berkeley.edu",
+     "publisherDomain": "bair.berkeley.edu",
      "kind": "discussion",
-     "date": "2026-12-06T00:06:27.000Z",
-     "points": 20,
+     "date": "2026-12-06T09:03:28.000Z",
+     "points": 11,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "tidal-building-safe-haven",
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 92.15510903815215,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-06T12:00:00.000Z",
+   "latestAt": "2026-12-06T12:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+     "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-06T12:00:00.000Z",
+     "points": null,
+     "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists…"
+    }
+   ]
+  },
+  {
+   "id": "dismisses-bubble-fears-sees",
+   "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 71.12424075095143,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-06T09:00:10.000Z",
+   "latestAt": "2026-12-06T09:00:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-06T09:00:10.000Z",
+     "points": null,
+     "summary": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered…"
     }
    ]
   },
@@ -99,7 +155,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 110.46927762473673,
+   "rank": 57.60034315428606,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -120,6 +176,218 @@
    ]
   },
   {
+   "id": "claude-claude-coke-would-agents",
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 105.4775424053185,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-06T00:06:27.000Z",
+   "latestAt": "2026-12-06T00:06:27.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+     "link": "https://ghollbeck.github.io/claude-coke-blog/",
+     "publisher": "GitHub Pages",
+     "publisherDomain": "ghollbeck.github.io",
+     "kind": "discussion",
+     "date": "2026-12-06T00:06:27.000Z",
+     "points": 96,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "openssh-adds-support-composite",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 85.87770977939174,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-06T05:37:18.000Z",
+   "latestAt": "2026-12-06T05:37:18.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+   },
+   "sources": [
+    {
+     "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+     "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-12-06T05:37:18.000Z",
+     "points": 249,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-gave-claude-drone-some",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 82.63938692795234,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-05T23:13:03.000Z",
+   "latestAt": "2026-12-05T23:13:03.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "I gave Claude a $100 drone and some instructions",
+     "link": "https://oleksgorpynich.com/blog/claude-drone",
+     "publisher": "oleksgorpynich.com",
+     "publisherDomain": "oleksgorpynich.com",
+     "kind": "discussion",
+     "date": "2026-12-05T23:13:03.000Z",
+     "points": 233,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "bitter-lesson-agent-memory",
+   "title": "The bitter lesson for agent memory",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 70.31971553252681,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-06T00:06:28.000Z",
+   "latestAt": "2026-12-06T00:06:28.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The bitter lesson for agent memory",
+     "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "publisher": "hatchery.build",
+     "publisherDomain": "hatchery.build",
+     "kind": "discussion",
+     "date": "2026-12-06T00:06:28.000Z",
+     "points": 390,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "plato-rotation-global-scale",
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 69.1685901564829,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-06T02:30:00.000Z",
+   "latestAt": "2026-12-06T02:30:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+     "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+     "publisher": "hazyresearch.stanford.edu",
+     "publisherDomain": "hazyresearch.stanford.edu",
+     "kind": "discussion",
+     "date": "2026-12-06T02:30:00.000Z",
+     "points": 83,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "aseprite-model-maker",
+   "title": "Aseprite Model Maker 3D",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 55.589448027690004,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-06T06:13:39.000Z",
+   "latestAt": "2026-12-06T06:13:39.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Aseprite Model Maker 3D",
+     "link": "https://puszke.itch.io/asepritemodelmaker",
+     "publisher": "puszke.itch.io",
+     "publisherDomain": "puszke.itch.io",
+     "kind": "discussion",
+     "date": "2026-12-06T06:13:39.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "accelerationist-must-take-risk",
+   "title": "If you're an accelerationist, you must take AI risk seriously!",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 48.511416671345444,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-06T07:53:18.000Z",
+   "latestAt": "2026-12-06T07:53:18.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "If you're an accelerationist, you must take AI risk seriously!",
+     "link": "https://www.lesswrong.com/posts/Dit947S8Nd8C53jbm/if-you-re-an-accelerationist-you-must-take-ai-risk-seriously",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-06T07:53:18.000Z",
+     "points": null,
+     "summary": "\"AI is moving too fast\" is a luxury belief for the 100 million humans who will die this year of age-related diseases and other causes and…"
+    }
+   ]
+  },
+  {
    "id": "datasette",
    "title": "datasette-llm 0.2a0",
    "category": {
@@ -127,7 +395,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 87.4245757327212,
+   "rank": 45.58448892395942,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -148,6 +416,49 @@
    ]
   },
   {
+   "id": "mistral-coding-agents-mistral-vibe-coding-agent",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "coding-agents",
+     "name": "Coding Agents",
+     "kind": "topic"
+    },
+    {
+     "id": "mistral",
+     "name": "Mistral",
+     "kind": "org"
+    }
+   ],
+   "rank": 39.10857012957072,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-05T15:38:36.000Z",
+   "latestAt": "2026-12-05T15:38:36.000Z",
+   "primary": {
+    "publisher": "mistral.ai",
+    "link": "https://mistral.ai/products/vibe/",
+    "title": "Mistral Vibe: The coding agent for chonky codebases"
+   },
+   "sources": [
+    {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "link": "https://mistral.ai/products/vibe/",
+     "publisher": "mistral.ai",
+     "publisherDomain": "mistral.ai",
+     "kind": "primary",
+     "date": "2026-12-05T15:38:36.000Z",
+     "points": 437,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "frontier-models-fold-proteins",
    "title": "Frontier models fold proteins with recall, not reasoning",
    "category": {
@@ -155,7 +466,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 66.64839807247752,
+   "rank": 34.75147735372286,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -176,128 +487,6 @@
    ]
   },
   {
-   "id": "claude-gave-claude-drone-some",
-   "title": "I gave Claude a $100 drone and some instructions",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
-    }
-   ],
-   "rank": 158.49060747483946,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-05T23:13:03.000Z",
-   "latestAt": "2026-12-05T23:13:03.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "I gave Claude a $100 drone and some instructions",
-     "link": "https://oleksgorpynich.com/blog/claude-drone",
-     "publisher": "oleksgorpynich.com",
-     "publisherDomain": "oleksgorpynich.com",
-     "kind": "discussion",
-     "date": "2026-12-05T23:13:03.000Z",
-     "points": 70,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "bitter-lesson-agent-memory",
-   "title": "The bitter lesson for agent memory",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 134.86322740903992,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-06T00:06:28.000Z",
-   "latestAt": "2026-12-06T00:06:28.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The bitter lesson for agent memory",
-     "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-     "publisher": "hatchery.build",
-     "publisherDomain": "hatchery.build",
-     "kind": "discussion",
-     "date": "2026-12-06T00:06:28.000Z",
-     "points": 155,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "plato-rotation-global-scale",
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 115.20674113300873,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-06T02:30:00.000Z",
-   "latestAt": "2026-12-06T02:30:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-     "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-     "publisher": "hazyresearch.stanford.edu",
-     "publisherDomain": "hazyresearch.stanford.edu",
-     "kind": "discussion",
-     "date": "2026-12-06T02:30:00.000Z",
-     "points": 9,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "attention-transformer",
-   "title": "All-Attention Transformer",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 87.6290900064618,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T20:52:00.000Z",
-   "latestAt": "2026-12-05T20:52:00.000Z",
-   "primary": {
-    "publisher": "arXiv",
-    "link": "https://arxiv.org/abs/1907.01470",
-    "title": "All-Attention Transformer"
-   },
-   "sources": [
-    {
-     "title": "All-Attention Transformer",
-     "link": "https://arxiv.org/abs/1907.01470",
-     "publisher": "arXiv",
-     "publisherDomain": "arxiv.org",
-     "kind": "research",
-     "date": "2026-12-05T20:52:00.000Z",
-     "points": 39,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "agents-pebble-ring-puts-agents",
    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
    "category": {
@@ -311,7 +500,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 53.94893370074631,
+   "rank": 28.12978559094855,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -339,7 +528,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 53.838692457961216,
+   "rank": 28.07230414859001,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -367,7 +556,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 48.588865768989834,
+   "rank": 25.334965539275448,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -388,34 +577,6 @@
    ]
   },
   {
-   "id": "novelty-credulity-kids",
-   "title": "LLM novelty vs the credulity of kids",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 39.47022228992995,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T19:31:04.000Z",
-   "latestAt": "2026-12-05T19:31:04.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "LLM novelty vs the credulity of kids",
-     "link": "https://www.lesswrong.com/posts/f9Fj2goSWPzmCedCr/llm-novelty-vs-the-credulity-of-kids",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-05T19:31:04.000Z",
-     "points": null,
-     "summary": "It was 2021. An adorable sheepadoodle by the name of Bunny took the whole world by storm when she dazzled humans with her purported ability to…"
-    }
-   ]
-  },
-  {
    "id": "vagueposting-fueling-related-encryption",
    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
    "category": {
@@ -423,7 +584,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.88945559913973,
+   "rank": 18.713302038177314,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -457,7 +618,7 @@
      "kind": "org"
     }
    ],
-   "rank": 28.308319836872364,
+   "rank": 14.760383807923153,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -485,7 +646,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 26.952662179719727,
+   "rank": 14.05352351218567,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -506,68 +667,6 @@
    ]
   },
   {
-   "id": "makes-breakthroughs-cryptography",
-   "title": "AI Makes Breakthroughs in Cryptography",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 25.439987779712972,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T13:10:52.000Z",
-   "latestAt": "2026-12-05T13:10:52.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI Makes Breakthroughs in Cryptography",
-     "link": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-05T13:10:52.000Z",
-     "points": null,
-     "summary": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways. Then it turned out these were…"
-    }
-   ]
-  },
-  {
-   "id": "perplexity-hillclimbing-perplexity-chain-thought",
-   "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "perplexity",
-     "name": "Perplexity",
-     "kind": "org"
-    }
-   ],
-   "rank": 24.986581470641454,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-05T12:55:18.000Z",
-   "latestAt": "2026-12-05T12:55:18.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
-     "link": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-05T12:55:18.000Z",
-     "points": null,
-     "summary": "TL;DR: This post collects evidence to show that base-model perplexities are strongly correlated with the subsequent finetuned models' no-chain-of-thought capabilities. All frontier labs should publish the…"
-    }
-   ]
-  },
-  {
    "id": "harvest-decrypt-later-understanding",
    "title": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
    "category": {
@@ -575,7 +674,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 24.114828818108435,
+   "rank": 12.573834507621301,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -609,7 +708,7 @@
      "kind": "org"
     }
    ],
-   "rank": 20.0160643878363,
+   "rank": 10.436677075540922,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -637,7 +736,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.38535134248311,
+   "rank": 9.06498371960583,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -681,7 +780,7 @@
      "kind": "model"
     }
    ],
-   "rank": 16.397919900765103,
+   "rank": 8.550122111860944,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -715,7 +814,7 @@
      "kind": "org"
     }
    ],
-   "rank": 16.156510028908023,
+   "rank": 8.424247373121032,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -749,7 +848,7 @@
      "kind": "org"
     }
    ],
-   "rank": 16.032722697395574,
+   "rank": 8.35970279632483,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -770,34 +869,6 @@
    ]
   },
   {
-   "id": "chamberlain-giving-itself-permanent",
-   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 14.121228413271414,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-04T23:32:35.000Z",
-   "latestAt": "2026-12-04T23:32:35.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-     "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-04T23:32:35.000Z",
-     "points": null,
-     "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be…"
-    }
-   ]
-  },
-  {
    "id": "robo-soldier-startup-imploding",
    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
    "category": {
@@ -805,7 +876,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.693512494788875,
+   "rank": 6.618588364601879,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -833,7 +904,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.20979425219877,
+   "rank": 6.36637039629193,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -861,7 +932,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.992620174357905,
+   "rank": 6.253132565133632,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -889,7 +960,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 11.48131833587726,
+   "rank": 5.986532094983476,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -917,7 +988,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.882964989745151,
+   "rank": 5.674541659219035,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -955,7 +1026,7 @@
      "kind": "org"
     }
    ],
-   "rank": 10.214675495955314,
+   "rank": 5.326085464009165,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 1,
@@ -993,7 +1064,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.30037354192747,
+   "rank": 4.849354671240361,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1025,7 +1096,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.42195286303254,
+   "rank": 4.39133291509158,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1057,7 +1128,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.31016695747751,
+   "rank": 4.333046062328272,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1085,7 +1156,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.222729440271018,
+   "rank": 3.7660397824219642,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1113,7 +1184,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.79978030183193,
+   "rank": 3.545507739172269,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1152,7 +1223,7 @@
      "kind": "model"
     }
    ],
-   "rank": 6.6896558686943814,
+   "rank": 3.488087203121134,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1180,7 +1251,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.9195525720496756,
+   "rank": 3.0865437595071863,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1208,7 +1279,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.800397243611531,
+   "rank": 3.0244143787936317,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -1236,7 +1307,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.799294737101858,
+   "rank": 3.023839515314368,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1264,7 +1335,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.717910880323291,
+   "rank": 2.9814047481242634,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1298,7 +1369,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.711390424022576,
+   "rank": 1.9351747979146896,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1326,7 +1397,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.5900395991582936,
+   "rank": 1.871900652337466,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1364,7 +1435,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.4653175275481263,
+   "rank": 1.8068686879929248,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1398,7 +1469,7 @@
      "kind": "model"
     }
    ],
-   "rank": 3.175804260793875,
+   "rank": 1.6559121155292966,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1436,7 +1507,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 3.0150501462952506,
+   "rank": 1.572092501988973,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1470,7 +1541,7 @@
      "kind": "model"
     }
    ],
-   "rank": 2.842251390646392,
+   "rank": 1.4819926313641365,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1508,7 +1579,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.5796195790996674,
+   "rank": 1.345052454026219,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1536,7 +1607,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.440838807721909,
+   "rank": 1.2726900721363832,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1570,7 +1641,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.4232767294318482,
+   "rank": 1.2635329403277895,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1602,7 +1673,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.3567072202794215,
+   "rank": 1.2288225968437143,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1630,7 +1701,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.2838811119519313,
+   "rank": 1.1908499684310958,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1658,7 +1729,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.2188634500587168,
+   "rank": 1.1569487814525727,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1692,7 +1763,7 @@
      "kind": "model"
     }
    ],
-   "rank": 2.154023759494976,
+   "rank": 1.1231403914024796,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1740,7 +1811,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 2.096755041076435,
+   "rank": 1.0932796201198087,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1768,7 +1839,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.039934090549579,
+   "rank": 1.0636523217516807,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1800,7 +1871,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.8146326864562392,
+   "rank": 0.9461767804251306,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1832,7 +1903,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7795547886529113,
+   "rank": 0.9278866368300371,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1860,7 +1931,7 @@
     "name": "New Models"
    },
    "entities": [],
-   "rank": 1.7216853062073139,
+   "rank": 0.8977126181463043,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1898,7 +1969,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 1.5861659183842518,
+   "rank": 0.8270507707032169,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1919,44 +1990,6 @@
    ]
   },
   {
-   "id": "safety-measure-alignment",
-   "title": "How we measure alignment",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 1.5626554976513216,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T12:00:00.000Z",
-   "latestAt": "2026-12-03T12:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/how-we-measure-alignment",
-    "title": "How we measure alignment"
-   },
-   "sources": [
-    {
-     "title": "How we measure alignment",
-     "link": "https://openai.com/index/how-we-measure-alignment",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-03T12:00:00.000Z",
-     "points": null,
-     "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-    }
-   ]
-  },
-  {
    "id": "rethinking-governance-scale",
    "title": "Rethinking governance for AI at scale",
    "category": {
@@ -1964,7 +1997,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.4498236842754646,
+   "rank": 0.755959878828592,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1992,7 +2025,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.4498236842754646,
+   "rank": 0.755959878828592,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2020,7 +2053,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3807844612147282,
+   "rank": 0.7199617893605638,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2037,272 +2070,6 @@
      "date": "2026-12-03T14:00:00.000Z",
      "points": null,
      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is…"
-    }
-   ]
-  },
-  {
-   "id": "pillsbury-rethinking-access-collective",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "category": {
-    "id": "policy",
-    "name": "Policy & Regulation"
-   },
-   "entities": [],
-   "rank": 1.18427141276933,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T08:00:00.000Z",
-   "latestAt": "2026-12-03T08:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/business/customer-stories/pillsbury",
-    "title": "Pillsbury is rethinking access to its collective legal knowledge"
-   },
-   "sources": [
-    {
-     "title": "Pillsbury is rethinking access to its collective legal knowledge",
-     "link": "https://openai.com/business/customer-stories/pillsbury",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-03T08:00:00.000Z",
-     "points": null,
-     "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-    }
-   ]
-  },
-  {
-   "id": "export-curbs-could-push",
-   "title": "US export curbs could push US$20 billion of China AI chip spending to local firms: Nomura",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.1424023768464757,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T12:00:21.000Z",
-   "latestAt": "2026-12-03T12:00:21.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "US export curbs could push US$20 billion of China AI chip spending to local firms: Nomura",
-     "link": "https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-03T12:00:21.000Z",
-     "points": null,
-     "summary": "Chinese internet companies could shift as much as US$20 billion a year in chip spending to domestic suppliers as tighter US export controls make it harder…"
-    }
-   ]
-  },
-  {
-   "id": "agents-china-agents-shopping-merchants",
-   "title": "In China, AI agents go shopping as merchants play catch-up",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    }
-   ],
-   "rank": 1.1105909263896045,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T08:58:05.000Z",
-   "latestAt": "2026-12-03T08:58:05.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "In China, AI agents go shopping as merchants play catch-up",
-     "link": "https://www.scmp.com/plus/tech/tech-trends/article/3376719/china-ai-agents-go-shopping-merchants-play-catch",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-03T08:58:05.000Z",
-     "points": null,
-     "summary": "Speaking into your smartphone, you say: “I need a bubble tea, now.” Or maybe: “I need a birthday gift for my nephew. He’s nine years old…"
-    }
-   ]
-  },
-  {
-   "id": "jensen-huang-scandal-only",
-   "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0464389413216493,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T10:00:00.000Z",
-   "latestAt": "2026-12-03T10:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-     "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-03T10:00:00.000Z",
-     "points": null,
-     "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements."
-    }
-   ]
-  },
-  {
-   "id": "riches-revived-links-power",
-   "title": "Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.9277225604141065,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T09:00:10.000Z",
-   "latestAt": "2026-12-03T09:00:10.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years",
-     "link": "https://www.scmp.com/business/money/wealth/article/3376673/riches-revived-ai-links-power-sharpest-hong-kong-billionaire-wealth-surge-7-years",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-03T09:00:10.000Z",
-     "points": null,
-     "summary": "The combined wealth of Hong Kong billionaires surged at the fastest pace in seven years, driven by the city’s close links to the Greater Bay Area’s…"
-    }
-   ]
-  },
-  {
-   "id": "quoting-matthew-prince",
-   "title": "Quoting Matthew Prince",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8948150514698751,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T05:06:41.000Z",
-   "latestAt": "2026-12-03T05:06:41.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Quoting Matthew Prince",
-     "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-03T05:06:41.000Z",
-     "points": null,
-     "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the…"
-    }
-   ]
-  },
-  {
-   "id": "visionpsy2-pushing-frontier-device",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8524279323157602,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T05:01:31.000Z",
-   "latestAt": "2026-12-03T05:01:31.000Z",
-   "primary": {
-    "publisher": "Hugging Face",
-    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
-   },
-   "sources": [
-    {
-     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-     "publisher": "Hugging Face",
-     "publisherDomain": "huggingface.co",
-     "kind": "primary",
-     "date": "2026-12-03T05:01:31.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "hunger-memory-chips-making",
-   "title": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8360781902811238,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T07:30:08.000Z",
-   "latestAt": "2026-12-03T07:30:08.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI’s hunger for memory chips is making smartphones even pricier in 2027",
-     "link": "https://www.scmp.com/tech/tech-trends/article/3376695/ais-hunger-memory-chips-making-smartphones-even-pricier-2027",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-03T07:30:08.000Z",
-     "points": null,
-     "summary": "Buying a new smartphone is set to get a lot pricier over the next two years, with a deepening memory chip squeeze potentially driving global shipments…"
-    }
-   ]
-  },
-  {
-   "id": "china-memory-giant-cxmt",
-   "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.6933492848984425,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-03T04:48:06.000Z",
-   "latestAt": "2026-12-03T04:48:06.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-     "link": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-03T04:48:06.000Z",
-     "points": null,
-     "summary": "Chinese memory chip giant ChangXin Memory Technologies (CXMT) is expanding beyond its core business with a planned 900 million yuan (US$135 million) investment in a domestic…"
     }
    ]
   }
