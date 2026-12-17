@@ -11,17 +11,29 @@
   "hadPrimary": true,
   "category": "models"
  },
- "google-gemini-google-suspended-whole-project": {
-  "id": "google-gemini-google-suspended-whole-project",
-  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
+ "openai-openai-reportedly-delays-smart": {
+  "id": "openai-openai-reportedly-delays-smart",
+  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
-   "canarics.com"
+   "Ars Technica AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "companies-said-quiet-part": {
+  "id": "companies-said-quiet-part",
+  "title": "AI companies said the quiet part out loud",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "coryalthoff.com"
   ],
   "sourceCount": 1,
   "independentCount": 0,
   "hadPrimary": false,
-  "category": "models"
+  "category": "general"
  },
  "claude-claude-dictate-text-other": {
   "id": "claude-claude-dictate-text-other",
@@ -35,6 +47,30 @@
   "hadPrimary": false,
   "category": "models"
  },
+ "datasette-paper-collaborative-markdown": {
+  "id": "datasette-paper-collaborative-markdown",
+  "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "research"
+ },
+ "mistral-mistral-nano-flash": {
+  "id": "mistral-mistral-nano-flash",
+  "title": "Mistral 5 Nano and Flash",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "mistral.ai"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
  "claude-claude-will-trigger-tasks": {
   "id": "claude-claude-will-trigger-tasks",
   "title": "Claude will now let you trigger tasks and write emails by voice",
@@ -47,6 +83,18 @@
   "hadPrimary": false,
   "category": "models"
  },
+ "nvidia-lutnick-stands-embattled-nvidia": {
+  "id": "nvidia-lutnick-stands-embattled-nvidia",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "anthropic-anthropic-wants-solve-biology": {
   "id": "anthropic-anthropic-wants-solve-biology",
   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
@@ -57,18 +105,6 @@
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": false,
-  "category": "general"
- },
- "mistral-mistral-flash": {
-  "id": "mistral-mistral-flash",
-  "title": "Mistral 5 Flash",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
-  "publishers": [
-   "docs.mistral.ai"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
   "category": "general"
  },
  "granite-switch-augmenting-frontier": {
@@ -83,29 +119,54 @@
   "hadPrimary": true,
   "category": "general"
  },
- "shrinking-half-life-inference": {
-  "id": "shrinking-half-life-inference",
-  "title": "The Shrinking Half-Life of an Inference Advantage",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
+ "adding-segmentation-text-free": {
+  "id": "adding-segmentation-text-free",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
-   "edwingao.com"
+   "Hugging Face"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
+  "independentCount": 1,
+  "hadPrimary": true,
   "category": "general"
  },
- "mistral-open-source-mistral-thinks-open-weight": {
-  "id": "mistral-open-source-mistral-thinks-open-weight",
-  "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
+ "feds-care-about-researchers": {
+  "id": "feds-care-about-researchers",
+  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
    "Wired AI"
   ],
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": false,
+  "category": "research"
+ },
+ "mistral-openai-open-source-mistral-thinks-open-weight": {
+  "id": "mistral-openai-open-source-mistral-thinks-open-weight",
+  "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "Wired AI",
+   "TechCrunch"
+  ],
+  "sourceCount": 2,
+  "independentCount": 2,
+  "hadPrimary": false,
   "category": "opensource"
+ },
+ "sprites-hiring-harness-engineer": {
+  "id": "sprites-hiring-harness-engineer",
+  "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "workatastartup.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
  },
  "global-post-election-report": {
   "id": "global-post-election-report",
@@ -117,6 +178,30 @@
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": true,
+  "category": "general"
+ },
+ "announces-sidekick-software-2027": {
+  "id": "announces-sidekick-software-2027",
+  "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "Ars Technica AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "adapt-model-small-device": {
+  "id": "adapt-model-small-device",
+  "title": "To adapt an AI model to a small device, keep its training notes concise",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "MIT News AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
   "category": "general"
  },
  "pocket-says-sold-600k": {
@@ -167,6 +252,18 @@
   "hadPrimary": false,
   "category": "general"
  },
+ "gpt-people-going-viral-turning": {
+  "id": "gpt-people-going-viral-turning",
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "The Verge"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "models"
+ },
  "insiders-want-audit-frontier": {
   "id": "insiders-want-audit-frontier",
   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
@@ -203,6 +300,18 @@
   "hadPrimary": false,
   "category": "tools"
  },
+ "safety-safety-needs-structured-evidence": {
+  "id": "safety-safety-needs-structured-evidence",
+  "title": "AI safety needs structured evidence",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "what-artists-taught-about": {
   "id": "what-artists-taught-about",
   "title": "What artists taught us about creative tools in 2026",
@@ -215,12 +324,36 @@
   "hadPrimary": true,
   "category": "general"
  },
- "agents-responsible-what-agent-does": {
-  "id": "agents-responsible-what-agent-does",
-  "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-  "firstSeen": "2026-12-17T14:07:19.444Z",
+ "safety-where-help-with-safety": {
+  "id": "safety-where-help-with-safety",
+  "title": "Where you can help with AI safety communications work",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
-   "The Verge"
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "training-friendly-update-aware": {
+  "id": "training-friendly-update-aware",
+  "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "tools"
+ },
+ "soon-more-estimation-problems": {
+  "id": "soon-more-estimation-problems",
+  "title": "RSI-too-soon & more web estimation problems with AI trials",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -239,18 +372,6 @@
   "hadPrimary": false,
   "category": "general"
  },
- "signal-meredith-whittaker-warns": {
-  "id": "signal-meredith-whittaker-warns",
-  "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
-  "publishers": [
-   "The Verge"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "funding-crux-raises-100m-series": {
   "id": "funding-crux-raises-100m-series",
   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
@@ -262,6 +383,30 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "business"
+ },
+ "like-input-controls-pacing": {
+  "id": "like-input-controls-pacing",
+  "title": "Why I like input controls for pacing AI development",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "tell-opus5-safeguards-trigger": {
+  "id": "tell-opus5-safeguards-trigger",
+  "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
+  "publishers": [
+   "Hacker News"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
  },
  "could-hardwired-hardware-pause": {
   "id": "could-hardwired-hardware-pause",
@@ -311,10 +456,10 @@
   "hadPrimary": false,
   "category": "general"
  },
- "meet-nigerian-creators-posting": {
-  "id": "meet-nigerian-creators-posting",
-  "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-  "firstSeen": "2026-12-17T14:07:19.444Z",
+ "these-slop-grifters-posting": {
+  "id": "these-slop-grifters-posting",
+  "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
    "Wired AI"
   ],
@@ -347,18 +492,6 @@
   "hadPrimary": false,
   "category": "general"
  },
- "anthropic-openai-former-researchers-allege-openai": {
-  "id": "anthropic-openai-former-researchers-allege-openai",
-  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-  "firstSeen": "2026-12-17T00:50:42.886Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "research"
- },
  "these-charts-show-what": {
   "id": "these-charts-show-what",
   "title": "These 10 charts show what changed in AI in 2026",
@@ -389,18 +522,6 @@
   "firstSeen": "2026-12-17T18:57:38.871Z",
   "publishers": [
    "Wired AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "lighting-fire": {
-  "id": "lighting-fire",
-  "title": "AI #199: Lighting a Fire",
-  "firstSeen": "2026-12-17T14:07:19.444Z",
-  "publishers": [
-   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -467,12 +588,12 @@
   "hadPrimary": false,
   "category": "business"
  },
- "higgsfield-built-fast-growing": {
-  "id": "higgsfield-built-fast-growing",
-  "title": "How Higgsfield built a fast-growing business around AI video",
-  "firstSeen": "2026-12-17T07:01:34.695Z",
+ "datasette-enrichments": {
+  "id": "datasette-enrichments",
+  "title": "datasette-enrichments-re2 0.2a0",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
-   "TechCrunch"
+   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -491,10 +612,10 @@
   "hadPrimary": true,
   "category": "models"
  },
- "datasette-enrichments-datasette-advent": {
-  "id": "datasette-enrichments-datasette-advent",
-  "title": "Datasette Enrichments (Datasette Advent Day 16)",
-  "firstSeen": "2026-12-17T00:50:42.886Z",
+ "pyodide-20261208": {
+  "id": "pyodide-20261208",
+  "title": "re2-pyodide v1.1.20261208",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
    "Simon Willison"
   ],
@@ -538,18 +659,6 @@
   "independentCount": 1,
   "hadPrimary": true,
   "category": "models"
- },
- "meta-ai-meta-muse-make-images": {
-  "id": "meta-ai-meta-muse-make-images",
-  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
  },
  "xkcd-3338-internet-friends": {
   "id": "xkcd-3338-internet-friends",
@@ -792,24 +901,24 @@
   "hadPrimary": false,
   "category": "business"
  },
- "current-research-threads-agent": {
-  "id": "current-research-threads-agent",
-  "title": "Current Research Threads in Agent Foundations at Resolution",
-  "firstSeen": "2026-12-16T07:56:48.366Z",
+ "using-sprites-sandboxed-code": {
+  "id": "using-sprites-sandboxed-code",
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
-   "Alignment Forum"
+   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
- "datasette-agent-sandbox-sprites": {
-  "id": "datasette-agent-sandbox-sprites",
-  "title": "datasette-agent-sandbox-sprites 0.1a0",
-  "firstSeen": "2026-12-17T00:50:42.886Z",
+ "current-research-threads-agent": {
+  "id": "current-research-threads-agent",
+  "title": "Current Research Threads in Agent Foundations at Resolution",
+  "firstSeen": "2026-12-16T07:56:48.366Z",
   "publishers": [
-   "Simon Willison"
+   "Alignment Forum"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -1129,18 +1238,6 @@
   "hadPrimary": true,
   "category": "general"
  },
- "taught-robots-think-they": {
-  "id": "taught-robots-think-they",
-  "title": "AI taught robots to think. Now they need to learn to move.",
-  "firstSeen": "2026-12-17T14:07:19.444Z",
-  "publishers": [
-   "MIT Tech Review"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "tarsbot-moving-embodied-from": {
   "id": "tarsbot-moving-embodied-from",
   "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
@@ -1165,16 +1262,16 @@
   "hadPrimary": false,
   "category": "general"
  },
- "openai-openai-norad-bring-more": {
-  "id": "openai-openai-norad-bring-more",
-  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-  "firstSeen": "2026-12-14T22:14:25.510Z",
+ "refactoring-tables-datasette-with": {
+  "id": "refactoring-tables-datasette-with",
+  "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+  "firstSeen": "2026-12-17T22:43:24.815Z",
   "publishers": [
-   "OpenAI"
+   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": true,
+  "hadPrimary": false,
   "category": "general"
  },
  "introducing-diffusers-local-image": {
@@ -1204,18 +1301,6 @@
  "quoting-sarah-drasner": {
   "id": "quoting-sarah-drasner",
   "title": "Quoting Sarah Drasner",
-  "firstSeen": "2026-12-15T16:37:14.997Z",
-  "publishers": [
-   "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "sqlite-utils": {
-  "id": "sqlite-utils",
-  "title": "sqlite-utils 4.4",
   "firstSeen": "2026-12-15T16:37:14.997Z",
   "publishers": [
    "Simon Willison"

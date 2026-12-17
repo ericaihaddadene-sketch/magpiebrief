@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17T18:57:38.915Z",
- "headline": "103 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 3023 items read · 106 on-topic · 103 distinct developments · 33 with a primary source · 2 independently corroborated",
+ "generated": "2026-12-17T22:43:24.878Z",
+ "headline": "110 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 3023 items read · 114 on-topic · 110 distinct developments · 33 with a primary source · 3 independently corroborated",
  "events": [
   {
    "id": "claude-claude-conjectures",
@@ -18,7 +18,7 @@
      "kind": "model"
     }
    ],
-   "rank": 191.08485380665655,
+   "rank": 147.2162784703365,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -37,46 +37,69 @@
      "publisherDomain": "anthropic.com",
      "kind": "primary",
      "date": "2026-12-17T17:05:34.000Z",
-     "points": 159,
+     "points": 402,
      "summary": ""
     }
    ]
   },
   {
-   "id": "google-gemini-google-suspended-whole-project",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "id": "openai-openai-reportedly-delays-smart",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "general",
+    "name": "Other"
    },
    "entities": [
     {
-     "id": "google",
-     "name": "Google",
+     "id": "openai",
+     "name": "OpenAI",
      "kind": "org"
-    },
-    {
-     "id": "gemini",
-     "name": "Gemini",
-     "kind": "model"
     }
    ],
-   "rank": 161.85245154812162,
+   "rank": 138.9298840492341,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-17T16:45:43.000Z",
-   "latestAt": "2026-12-17T16:45:43.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T21:45:45.000Z",
+   "latestAt": "2026-12-17T21:45:45.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-     "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-     "publisher": "canarics.com",
-     "publisherDomain": "canarics.com",
+     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+     "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+     "publisher": "Ars Technica AI",
+     "publisherDomain": "arstechnica.com",
+     "kind": "coverage",
+     "date": "2026-12-17T21:45:45.000Z",
+     "points": null,
+     "summary": "OpenAI canceled plans to unveil the gadget this year."
+    }
+   ]
+  },
+  {
+   "id": "companies-said-quiet-part",
+   "title": "AI companies said the quiet part out loud",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 133.68998299146207,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-17T21:33:07.000Z",
+   "latestAt": "2026-12-17T21:33:07.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI companies said the quiet part out loud",
+     "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+     "publisher": "coryalthoff.com",
+     "publisherDomain": "coryalthoff.com",
      "kind": "discussion",
-     "date": "2026-12-17T16:45:43.000Z",
-     "points": 223,
+     "date": "2026-12-17T21:33:07.000Z",
+     "points": 86,
      "summary": ""
     }
    ]
@@ -95,7 +118,7 @@
      "kind": "model"
     }
    ],
-   "rank": 142.36329160807105,
+   "rank": 109.68003776235147,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -116,6 +139,72 @@
    ]
   },
   {
+   "id": "datasette-paper-collaborative-markdown",
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "category": {
+    "id": "research",
+    "name": "Research"
+   },
+   "entities": [],
+   "rank": 108.26711457031435,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T21:14:21.000Z",
+   "latestAt": "2026-12-17T21:14:21.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+     "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-17T21:14:21.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "mistral-mistral-nano-flash",
+   "title": "Mistral 5 Nano and Flash",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "mistral",
+     "name": "Mistral",
+     "kind": "org"
+    }
+   ],
+   "rank": 108.69459947179661,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T18:33:57.000Z",
+   "latestAt": "2026-12-17T18:33:57.000Z",
+   "primary": {
+    "publisher": "mistral.ai",
+    "link": "https://mistral.ai/news/mistral-5/",
+    "title": "Mistral 5 Nano and Flash"
+   },
+   "sources": [
+    {
+     "title": "Mistral 5 Nano and Flash",
+     "link": "https://mistral.ai/news/mistral-5/",
+     "publisher": "mistral.ai",
+     "publisherDomain": "mistral.ai",
+     "kind": "primary",
+     "date": "2026-12-17T18:33:57.000Z",
+     "points": 696,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "claude-claude-will-trigger-tasks",
    "title": "Claude will now let you trigger tasks and write emails by voice",
    "category": {
@@ -129,7 +218,7 @@
      "kind": "model"
     }
    ],
-   "rank": 140.35738487426613,
+   "rank": 108.13463990152397,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -150,6 +239,40 @@
    ]
   },
   {
+   "id": "nvidia-lutnick-stands-embattled-nvidia",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 103.80695521603472,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T20:52:29.000Z",
+   "latestAt": "2026-12-17T20:52:29.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+     "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-17T20:52:29.000Z",
+     "points": null,
+     "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen…"
+    }
+   ]
+  },
+  {
    "id": "anthropic-anthropic-wants-solve-biology",
    "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
    "category": {
@@ -163,7 +286,7 @@
      "kind": "org"
     }
    ],
-   "rank": 130.93790042089526,
+   "rank": 100.87764690229052,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -184,44 +307,6 @@
    ]
   },
   {
-   "id": "mistral-mistral-flash",
-   "title": "Mistral 5 Flash",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "mistral",
-     "name": "Mistral",
-     "kind": "org"
-    }
-   ],
-   "rank": 135.09749535541192,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T17:56:25.000Z",
-   "latestAt": "2026-12-17T17:56:25.000Z",
-   "primary": {
-    "publisher": "docs.mistral.ai",
-    "link": "https://docs.mistral.ai/models/mistral-5-flash",
-    "title": "Mistral 5 Flash"
-   },
-   "sources": [
-    {
-     "title": "Mistral 5 Flash",
-     "link": "https://docs.mistral.ai/models/mistral-5-flash",
-     "publisher": "docs.mistral.ai",
-     "publisherDomain": "docs.mistral.ai",
-     "kind": "primary",
-     "date": "2026-12-17T17:56:25.000Z",
-     "points": 72,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "granite-switch-augmenting-frontier",
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "category": {
@@ -229,7 +314,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 125.89335030892167,
+   "rank": 96.99120651077057,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -254,35 +339,67 @@
    ]
   },
   {
-   "id": "shrinking-half-life-inference",
-   "title": "The Shrinking Half-Life of an Inference Advantage",
+   "id": "adding-segmentation-text-free",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 121.04422689759772,
+   "rank": 91.36907715440339,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-17T17:02:18.000Z",
-   "latestAt": "2026-12-17T17:02:18.000Z",
-   "primary": null,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T19:24:18.000Z",
+   "latestAt": "2026-12-17T19:24:18.000Z",
+   "primary": {
+    "publisher": "Hugging Face",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+   },
    "sources": [
     {
-     "title": "The Shrinking Half-Life of an Inference Advantage",
-     "link": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-     "publisher": "edwingao.com",
-     "publisherDomain": "edwingao.com",
-     "kind": "discussion",
-     "date": "2026-12-17T17:02:18.000Z",
-     "points": 29,
+     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+     "publisher": "Hugging Face",
+     "publisherDomain": "huggingface.co",
+     "kind": "primary",
+     "date": "2026-12-17T19:24:18.000Z",
+     "points": null,
      "summary": ""
     }
    ]
   },
   {
-   "id": "mistral-open-source-mistral-thinks-open-weight",
+   "id": "feds-care-about-researchers",
+   "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+   "category": {
+    "id": "research",
+    "name": "Research"
+   },
+   "entities": [],
+   "rank": 90.78194863083068,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T21:19:42.000Z",
+   "latestAt": "2026-12-17T21:19:42.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+     "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-17T21:19:42.000Z",
+     "points": null,
+     "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
+    }
+   ]
+  },
+  {
+   "id": "mistral-openai-open-source-mistral-thinks-open-weight",
    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
    "category": {
     "id": "opensource",
@@ -298,13 +415,18 @@
      "id": "mistral",
      "name": "Mistral",
      "kind": "org"
+    },
+    {
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
     }
    ],
-   "rank": 115.99991725524418,
+   "rank": 89.36907233088678,
    "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T18:42:51.000Z",
+   "sourceCount": 2,
+   "independentCount": 2,
+   "publishedAt": "2026-12-17T18:29:37.000Z",
    "latestAt": "2026-12-17T18:42:51.000Z",
    "primary": null,
    "sources": [
@@ -317,6 +439,44 @@
      "date": "2026-12-17T18:42:51.000Z",
      "points": null,
      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
+    },
+    {
+     "title": "Mistral takes aim at China’s open AI dominance with two new models",
+     "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-17T18:29:37.000Z",
+     "points": null,
+     "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on…"
+    }
+   ]
+  },
+  {
+   "id": "sprites-hiring-harness-engineer",
+   "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 88.7563229809121,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-17T21:00:10.000Z",
+   "latestAt": "2026-12-17T21:00:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+     "link": "https://www.workatastartup.com/jobs/131519",
+     "publisher": "workatastartup.com",
+     "publisherDomain": "workatastartup.com",
+     "kind": "discussion",
+     "date": "2026-12-17T21:00:10.000Z",
+     "points": null,
+     "summary": ""
     }
    ]
   },
@@ -328,7 +488,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 113.47951369810923,
+   "rank": 87.42729398198512,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -353,6 +513,62 @@
    ]
   },
   {
+   "id": "announces-sidekick-software-2027",
+   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 86.79950152431637,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T19:18:22.000Z",
+   "latestAt": "2026-12-17T19:18:22.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+     "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+     "publisher": "Ars Technica AI",
+     "publisherDomain": "arstechnica.com",
+     "kind": "coverage",
+     "date": "2026-12-17T19:18:22.000Z",
+     "points": null,
+     "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+    }
+   ]
+  },
+  {
+   "id": "adapt-model-small-device",
+   "title": "To adapt an AI model to a small device, keep its training notes concise",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 84.30227363489382,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T21:00:00.000Z",
+   "latestAt": "2026-12-17T21:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "To adapt an AI model to a small device, keep its training notes concise",
+     "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+     "publisher": "MIT News AI",
+     "publisherDomain": "news.mit.edu",
+     "kind": "coverage",
+     "date": "2026-12-17T21:00:00.000Z",
+     "points": null,
+     "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited…"
+    }
+   ]
+  },
+  {
    "id": "pocket-says-sold-600k",
    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
    "category": {
@@ -360,7 +576,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 104.7503203367162,
+   "rank": 80.70211752183242,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -388,7 +604,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 104.7503203367162,
+   "rank": 80.70211752183242,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -426,7 +642,7 @@
      "kind": "org"
     }
    ],
-   "rank": 104.7503203367162,
+   "rank": 80.70211752183242,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -464,7 +680,7 @@
      "kind": "org"
     }
    ],
-   "rank": 100.0161428023981,
+   "rank": 77.05479548486251,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -485,6 +701,40 @@
    ]
   },
   {
+   "id": "gpt-people-going-viral-turning",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "gpt",
+     "name": "GPT",
+     "kind": "model"
+    }
+   ],
+   "rank": 76.64159992385271,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T18:53:08.000Z",
+   "latestAt": "2026-12-17T18:53:08.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-17T18:53:08.000Z",
+     "points": null,
+     "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have…"
+    }
+   ]
+  },
+  {
    "id": "insiders-want-audit-frontier",
    "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
    "category": {
@@ -492,7 +742,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 95.31907897935511,
+   "rank": 73.43606672645609,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -526,7 +776,7 @@
      "kind": "org"
     }
    ],
-   "rank": 91.73241860930078,
+   "rank": 70.67281897919773,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -554,7 +804,7 @@
     "name": "Tools & Products"
    },
    "entities": [],
-   "rank": 90.370277004792,
+   "rank": 69.62339295839811,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -575,6 +825,40 @@
    ]
   },
   {
+   "id": "safety-safety-needs-structured-evidence",
+   "title": "AI safety needs structured evidence",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 66.63484187128192,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T22:00:46.000Z",
+   "latestAt": "2026-12-17T22:00:46.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI safety needs structured evidence",
+     "link": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-17T22:00:46.000Z",
+     "points": null,
+     "summary": "Why I am writing this I think looking at the big picture is a pivotal stepping stone for anyone new to a field. I started thinking…"
+    }
+   ]
+  },
+  {
    "id": "what-artists-taught-about",
    "title": "What artists taught us about creative tools in 2026",
    "category": {
@@ -582,7 +866,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 85.08369871258105,
+   "rank": 65.55048834813093,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -607,36 +891,92 @@
    ]
   },
   {
-   "id": "agents-responsible-what-agent-does",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "id": "safety-where-help-with-safety",
+   "title": "Where you can help with AI safety communications work",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [
     {
-     "id": "agents",
-     "name": "AI Agents",
+     "id": "safety",
+     "name": "AI Safety",
      "kind": "topic"
     }
    ],
-   "rank": 82.18543558577815,
+   "rank": 65.30499728593281,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-17T13:30:00.000Z",
-   "latestAt": "2026-12-17T13:30:00.000Z",
+   "publishedAt": "2026-12-17T21:43:19.000Z",
+   "latestAt": "2026-12-17T21:43:19.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-     "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
+     "title": "Where you can help with AI safety communications work",
+     "link": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
      "kind": "coverage",
-     "date": "2026-12-17T13:30:00.000Z",
+     "date": "2026-12-17T21:43:19.000Z",
      "points": null,
-     "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent…"
+     "summary": "Authorship: I structured this post, based on input from AI safety communications experts. Views expressed here are in a personal capacity, not on behalf of my…"
+    }
+   ]
+  },
+  {
+   "id": "training-friendly-update-aware",
+   "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+   "category": {
+    "id": "tools",
+    "name": "Tools & Products"
+   },
+   "entities": [],
+   "rank": 62.69662738222775,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T21:08:02.000Z",
+   "latestAt": "2026-12-17T21:08:02.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+     "link": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-17T21:08:02.000Z",
+     "points": null,
+     "summary": "TL;DR: We reinforce update-aware reasoning in GLM-5.3, using only \"friendly\" examples where the model argues for taking the aligned action (e.g. accepting shutdown, not tampering). The…"
+    }
+   ]
+  },
+  {
+   "id": "soon-more-estimation-problems",
+   "title": "RSI-too-soon & more web estimation problems with AI trials",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 60.75365360052112,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T20:40:47.000Z",
+   "latestAt": "2026-12-17T20:40:47.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "RSI-too-soon & more web estimation problems with AI trials",
+     "link": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-17T20:40:47.000Z",
+     "points": null,
+     "summary": "This post introduces what I've been working on for most of this year. [1] It uses as a demo a first-draft Bayesian estimation problem relating excess…"
     }
    ]
   },
@@ -648,7 +988,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 77.88215420834047,
+   "rank": 60.002248600016095,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -669,34 +1009,6 @@
    ]
   },
   {
-   "id": "signal-meredith-whittaker-warns",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 75.99204197881478,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T15:00:00.000Z",
-   "latestAt": "2026-12-17T15:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-     "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-17T15:00:00.000Z",
-     "points": null,
-     "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and…"
-    }
-   ]
-  },
-  {
    "id": "funding-crux-raises-100m-series",
    "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
    "category": {
@@ -710,7 +1022,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 75.99204197881478,
+   "rank": 58.54606155651768,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -731,6 +1043,62 @@
    ]
   },
   {
+   "id": "like-input-controls-pacing",
+   "title": "Why I like input controls for pacing AI development",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 58.173417525268604,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T20:03:13.000Z",
+   "latestAt": "2026-12-17T20:03:13.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Why I like input controls for pacing AI development",
+     "link": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-17T20:03:13.000Z",
+     "points": null,
+     "summary": "This post is based off of a document I wrote in November for my colleagues at Anthropic, revised for a public audience. These are my personal…"
+    }
+   ]
+  },
+  {
+   "id": "tell-opus5-safeguards-trigger",
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 57.19774840300306,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-17T09:18:12.000Z",
+   "latestAt": "2026-12-17T09:18:12.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+     "link": "https://news.ycombinator.com/item?id=50933107",
+     "publisher": "Hacker News",
+     "publisherDomain": "news.ycombinator.com",
+     "kind": "discussion",
+     "date": "2026-12-17T09:18:12.000Z",
+     "points": 668,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "could-hardwired-hardware-pause",
    "title": "Could Hardwired Hardware Pause Frontier AI Development?",
    "category": {
@@ -738,7 +1106,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 70.90444744783694,
+   "rank": 54.62645872931283,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -766,7 +1134,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 70.26977793740951,
+   "rank": 54.13749436859876,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -794,7 +1162,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 67.90372682854773,
+   "rank": 52.31463278654117,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -822,7 +1190,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 60.72156079926265,
+   "rank": 46.78132267261004,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -843,14 +1211,14 @@
    ]
   },
   {
-   "id": "meet-nigerian-creators-posting",
-   "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+   "id": "these-slop-grifters-posting",
+   "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 60.66432448763464,
+   "rank": 46.73722646810516,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -859,14 +1227,14 @@
    "primary": null,
    "sources": [
     {
-     "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+     "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
      "publisher": "Wired AI",
      "publisherDomain": "wired.com",
      "kind": "coverage",
      "date": "2026-12-17T11:45:00.000Z",
      "points": null,
-     "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem…"
+     "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it."
     }
    ]
   },
@@ -878,7 +1246,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 58.648644446357494,
+   "rank": 45.184299020679084,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -906,7 +1274,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 57.62155145253361,
+   "rank": 44.39300235230629,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -927,45 +1295,6 @@
    ]
   },
   {
-   "id": "anthropic-openai-former-researchers-allege-openai",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    },
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 55.80449614191206,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T00:21:58.000Z",
-   "latestAt": "2026-12-17T00:21:58.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-17T00:21:58.000Z",
-     "points": null,
-     "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police…"
-    }
-   ]
-  },
-  {
    "id": "these-charts-show-what",
    "title": "These 10 charts show what changed in AI in 2026",
    "category": {
@@ -973,7 +1302,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 55.14210490319901,
+   "rank": 42.48277824826251,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1001,7 +1330,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 53.84568464975344,
+   "rank": 41.48398550648436,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1029,7 +1358,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 53.73448819943272,
+   "rank": 41.398317138378694,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1050,34 +1379,6 @@
    ]
   },
   {
-   "id": "lighting-fire",
-   "title": "AI #199: Lighting a Fire",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 49.6904847670246,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T14:01:01.000Z",
-   "latestAt": "2026-12-17T14:01:01.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI #199: Lighting a Fire",
-     "link": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-17T14:01:01.000Z",
-     "points": null,
-     "summary": "The pace of AI developments continues to accelerate. In addition to my work finding a Chief of Staff, I am once again stepping up my attempts…"
-    }
-   ]
-  },
-  {
    "id": "china-investments-surge-amid",
    "title": "China AI investments surge amid US technology race",
    "category": {
@@ -1085,7 +1386,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 48.967345344351386,
+   "rank": 37.72559784074339,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1124,7 +1425,7 @@
      "kind": "org"
     }
    ],
-   "rank": 42.23575080397647,
+   "rank": 32.53941862944943,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1152,7 +1453,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 41.30033028091824,
+   "rank": 31.818748594823095,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1180,7 +1481,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 41.214352448964895,
+   "rank": 31.752509245136448,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1223,7 +1524,7 @@
      "kind": "org"
     }
    ],
-   "rank": 38.79587645335874,
+   "rank": 29.88925829379089,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 1,
@@ -1254,30 +1555,30 @@
    ]
   },
   {
-   "id": "higgsfield-built-fast-growing",
-   "title": "How Higgsfield built a fast-growing business around AI video",
+   "id": "datasette-enrichments",
+   "title": "datasette-enrichments-re2 0.2a0",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 37.70741745054209,
+   "rank": 26.683864854063557,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-17T04:53:24.000Z",
-   "latestAt": "2026-12-17T04:53:24.000Z",
+   "publishedAt": "2026-12-17T01:02:01.000Z",
+   "latestAt": "2026-12-17T01:02:01.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "How Higgsfield built a fast-growing business around AI video",
-     "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
+     "title": "datasette-enrichments-re2 0.2a0",
+     "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
      "kind": "coverage",
-     "date": "2026-12-17T04:53:24.000Z",
+     "date": "2026-12-17T01:02:01.000Z",
      "points": null,
-     "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+     "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent…"
     }
    ]
   },
@@ -1295,7 +1596,7 @@
      "kind": "model"
     }
    ],
-   "rank": 34.555782457989935,
+   "rank": 26.622589869122322,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1320,30 +1621,30 @@
    ]
   },
   {
-   "id": "datasette-enrichments-datasette-advent",
-   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "id": "pyodide-20261208",
+   "title": "re2-pyodide v1.1.20261208",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 32.027238679851514,
+   "rank": 26.094996259598602,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-16T23:54:15.000Z",
-   "latestAt": "2026-12-16T23:54:15.000Z",
+   "publishedAt": "2026-12-17T00:42:42.000Z",
+   "latestAt": "2026-12-17T00:42:42.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Datasette Enrichments (Datasette Advent Day 16)",
-     "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+     "title": "re2-pyodide v1.1.20261208",
+     "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
      "publisher": "Simon Willison",
      "publisherDomain": "simonwillison.net",
      "kind": "coverage",
-     "date": "2026-12-16T23:54:15.000Z",
+     "date": "2026-12-17T00:42:42.000Z",
      "points": null,
-     "summary": ""
+     "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example)…"
     }
    ]
   },
@@ -1355,7 +1656,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 30.89733071467381,
+   "rank": 23.804032354567738,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1387,7 +1688,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 30.89733071467381,
+   "rank": 23.804032354567738,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1425,7 +1726,7 @@
      "kind": "model"
     }
    ],
-   "rank": 30.793602864902756,
+   "rank": 23.724117972486606,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1450,40 +1751,6 @@
    ]
   },
   {
-   "id": "meta-ai-meta-muse-make-images",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "meta-ai",
-     "name": "Meta AI",
-     "kind": "org"
-    }
-   ],
-   "rank": 29.108882520841917,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T01:09:22.000Z",
-   "latestAt": "2026-12-17T01:09:22.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-17T01:09:22.000Z",
-     "points": null,
-     "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
-    }
-   ]
-  },
-  {
    "id": "xkcd-3338-internet-friends",
    "title": "xkcd 3338: Internet Friends",
    "category": {
@@ -1491,7 +1758,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 28.64587081063832,
+   "rank": 22.069454539558627,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1525,7 +1792,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 25.737693132784543,
+   "rank": 19.82892586166913,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1564,7 +1831,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 23.19658457085216,
+   "rank": 17.871195888704822,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 2,
@@ -1602,7 +1869,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 23.14024117002259,
+   "rank": 17.827787603740052,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1634,7 +1901,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 20.59979023084229,
+   "rank": 15.87056427885522,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1662,7 +1929,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 19.281483881665732,
+   "rank": 14.854909972700955,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1701,7 +1968,7 @@
      "kind": "org"
     }
    ],
-   "rank": 16.679317589332516,
+   "rank": 12.85013968407379,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1729,7 +1996,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 15.431773788354205,
+   "rank": 11.889002514119996,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1763,7 +2030,7 @@
      "kind": "org"
     }
    ],
-   "rank": 15.145546094261821,
+   "rank": 11.668485947369698,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1797,7 +2064,7 @@
      "kind": "org"
     }
    ],
-   "rank": 14.730513797350717,
+   "rank": 11.348735276507687,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1831,7 +2098,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 14.483151274756244,
+   "rank": 11.158161354587953,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1859,7 +2126,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.26919888027035,
+   "rank": 10.993327383404138,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1893,7 +2160,7 @@
      "kind": "org"
     }
    ],
-   "rank": 13.774861007218865,
+   "rank": 10.612477826111563,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1925,7 +2192,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.624824745354063,
+   "rank": 10.49688635108191,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1959,7 +2226,7 @@
      "kind": "model"
     }
    ],
-   "rank": 13.102336361193455,
+   "rank": 10.094348976047815,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1987,7 +2254,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.328646567489693,
+   "rank": 9.498280110041327,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2026,7 +2293,7 @@
      "kind": "org"
     }
    ],
-   "rank": 11.49374020275878,
+   "rank": 8.855048553806908,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2054,7 +2321,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 9.677517218769717,
+   "rank": 7.455787527887513,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2082,7 +2349,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.949695659520517,
+   "rank": 6.89505663159388,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2121,7 +2388,7 @@
      "kind": "org"
     }
    ],
-   "rank": 8.358684217676988,
+   "rank": 6.439727476674948,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2142,6 +2409,34 @@
    ]
   },
   {
+   "id": "using-sprites-sandboxed-code",
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 5.6090773326259695,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-15T23:54:07.000Z",
+   "latestAt": "2026-12-15T23:54:07.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+     "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-15T23:54:07.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "current-research-threads-agent",
    "title": "Current Research Threads in Agent Foundations at Resolution",
    "category": {
@@ -2149,7 +2444,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.03071978435572,
+   "rank": 5.416632354691421,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2170,34 +2465,6 @@
    ]
   },
   {
-   "id": "datasette-agent-sandbox-sprites",
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 6.825339490159592,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-15T22:58:14.000Z",
-   "latestAt": "2026-12-15T22:58:14.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "datasette-agent-sandbox-sprites 0.1a0",
-     "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-15T22:58:14.000Z",
-     "points": null,
-     "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 …"
-    }
-   ]
-  },
-  {
    "id": "gemini-gemini-helping-scientists-accelerate",
    "title": "How Gemini 4 is helping scientists accelerate their research",
    "category": {
@@ -2211,7 +2478,7 @@
      "kind": "model"
     }
    ],
-   "rank": 6.647229720141703,
+   "rank": 5.121182563882456,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2243,7 +2510,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.617508133993063,
+   "rank": 5.098284352873718,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2275,7 +2542,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.617508133993063,
+   "rank": 5.098284352873718,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2307,7 +2574,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.8539495031477085,
+   "rank": 4.510020773695981,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2345,7 +2612,7 @@
      "kind": "org"
     }
    ],
-   "rank": 5.7066026467797535,
+   "rank": 4.396501280095817,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 2,
@@ -2387,7 +2654,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.486741985307081,
+   "rank": 4.227115440667732,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2415,7 +2682,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.373499300327824,
+   "rank": 3.3694470182254364,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2447,7 +2714,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.3659271662039085,
+   "rank": 3.3636132674932697,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2479,7 +2746,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.3659271662039085,
+   "rank": 3.3636132674932697,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2511,7 +2778,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.211086543090801,
+   "rank": 3.2443203992379757,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2545,7 +2812,7 @@
      "kind": "org"
     }
    ],
-   "rank": 4.129908370247214,
+   "rank": 3.181778820138531,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2577,7 +2844,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.9109041700294696,
+   "rank": 3.013052818662502,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2611,7 +2878,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.8661095630277655,
+   "rank": 2.978541996862859,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2643,7 +2910,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.5029942581591293,
+   "rank": 2.6987894012308122,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2671,7 +2938,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 3.4552158946180165,
+   "rank": 2.6619798230156704,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2705,7 +2972,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 3.315411807537975,
+   "rank": 2.554271456785392,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2737,7 +3004,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.2734475105223813,
+   "rank": 2.5219411725572636,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2769,7 +3036,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.1850128428406257,
+   "rank": 2.4538090186763393,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2812,7 +3079,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.160443991224063,
+   "rank": 2.4348805958881066,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2840,7 +3107,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.0542345233814134,
+   "rank": 2.3530543167109466,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2872,7 +3139,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.522461822584664,
+   "rank": 1.9433640851522074,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2900,7 +3167,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.3747970359497126,
+   "rank": 1.8295996505753604,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2928,7 +3195,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.256448162946074,
+   "rank": 1.7384208873313458,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2956,7 +3223,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.1829635831019543,
+   "rank": 1.6818066337466349,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2994,7 +3261,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.9288974437904987,
+   "rank": 1.4860680873906618,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3022,7 +3289,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9003801769243325,
+   "rank": 1.464097712363291,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3047,34 +3314,6 @@
    ]
   },
   {
-   "id": "taught-robots-think-they",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.8135350854021874,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-15T08:24:23.000Z",
-   "latestAt": "2026-12-15T08:24:23.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI taught robots to think. Now they need to learn to move.",
-     "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-     "publisher": "MIT Tech Review",
-     "publisherDomain": "technologyreview.com",
-     "kind": "coverage",
-     "date": "2026-12-15T08:24:23.000Z",
-     "points": null,
-     "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos…"
-    }
-   ]
-  },
-  {
    "id": "tarsbot-moving-embodied-from",
    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
    "category": {
@@ -3082,7 +3321,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7997942578084267,
+   "rank": 1.3866039477672503,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3116,7 +3355,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.6126602463962272,
+   "rank": 1.2424314914656935,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3137,40 +3376,30 @@
    ]
   },
   {
-   "id": "openai-openai-norad-bring-more",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "id": "refactoring-tables-datasette-with",
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
    "category": {
     "id": "general",
     "name": "Other"
    },
-   "entities": [
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.2827566194239246,
+   "entities": [],
+   "rank": 0.8843743378883001,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-14T20:00:00.000Z",
-   "latestAt": "2026-12-14T20:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/norad-tracks-santa-2026",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
-   },
+   "publishedAt": "2026-12-14T23:52:55.000Z",
+   "latestAt": "2026-12-14T23:52:55.000Z",
+   "primary": null,
    "sources": [
     {
-     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-     "link": "https://openai.com/index/norad-tracks-santa-2026",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-14T20:00:00.000Z",
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-14T23:52:55.000Z",
      "points": null,
-     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on…"
+     "summary": ""
     }
    ]
   },
@@ -3182,7 +3411,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1091160301795366,
+   "rank": 0.8544891502496305,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3214,7 +3443,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1091160301795366,
+   "rank": 0.8544891502496305,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3246,7 +3475,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.0812913392802381,
+   "rank": 0.8330523520828487,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3267,34 +3496,6 @@
    ]
   },
   {
-   "id": "sqlite-utils",
-   "title": "sqlite-utils 4.4",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0575715631049545,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-14T22:41:58.000Z",
-   "latestAt": "2026-12-14T22:41:58.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "sqlite-utils 4.4",
-     "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-14T22:41:58.000Z",
-     "points": null,
-     "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have…"
-    }
-   ]
-  },
-  {
    "id": "huawei-surge-ascend-chips",
    "title": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
    "category": {
@@ -3302,7 +3503,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.0527310962370848,
+   "rank": 0.811048867195054,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
