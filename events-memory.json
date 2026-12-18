@@ -1,4 +1,16 @@
 {
+ "anthropic-three-bugs-anthropic-verified": {
+  "id": "anthropic-three-bugs-anthropic-verified",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "modulovalue.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "anthropic-claude-anthropic-wants-scientists-test": {
   "id": "anthropic-claude-anthropic-wants-scientists-test",
   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -23,10 +35,34 @@
   "hadPrimary": true,
   "category": "models"
  },
- "anthropic-anthropic-rattle-language": {
-  "id": "anthropic-anthropic-rattle-language",
-  "title": "Anthropic's Rattle Language",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
+ "google-gemini-sues-google-says-gemini": {
+  "id": "google-gemini-sues-google-says-gemini",
+  "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "Ars Technica AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "policy"
+ },
+ "anthropic-anthropic-wants-pace-development": {
+  "id": "anthropic-anthropic-wants-pace-development",
+  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "mistral-show-3090-with-mistral": {
+  "id": "mistral-show-3090-with-mistral",
+  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
    "GitHub"
   ],
@@ -35,24 +71,25 @@
   "hadPrimary": true,
   "category": "general"
  },
- "drone-swarm-talks-like": {
-  "id": "drone-swarm-talks-like",
-  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
+ "google-calls-google-everyone-turn": {
+  "id": "google-calls-google-everyone-turn",
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
-   "Ars Technica AI"
+   "TechCrunch",
+   "EFF"
   ],
-  "sourceCount": 1,
-  "independentCount": 1,
+  "sourceCount": 2,
+  "independentCount": 2,
   "hadPrimary": false,
-  "category": "general"
+  "category": "tools"
  },
- "nvidia-amid-nvidia-scandal-trump": {
-  "id": "nvidia-amid-nvidia-scandal-trump",
-  "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
+ "search-open-data-portals": {
+  "id": "search-open-data-portals",
+  "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
-   "SCMP Tech"
+   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -72,21 +109,33 @@
   "hadPrimary": true,
   "category": "models"
  },
- "major-retailers-pull-chatbot": {
-  "id": "major-retailers-pull-chatbot",
-  "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
+ "gemini-mathematical-proof-discovery-with": {
+  "id": "gemini-mathematical-proof-discovery-with",
+  "title": "Mathematical proof discovery with Gemini",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
-   "apnews.com"
+   "Google Research"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "models"
+ },
+ "gpt-chatgpt-skydive-voice-control": {
+  "id": "gpt-chatgpt-skydive-voice-control",
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "The Verge"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
-  "category": "general"
+  "category": "models"
  },
  "what-point-licence": {
   "id": "what-point-licence",
-  "title": "Ask HN: What is the point of LICENCE in AI age?",
+  "title": "Ask HN: What is the point of LICENCE in the AI age?",
   "firstSeen": "2026-12-18T19:38:26.913Z",
   "publishers": [
    "Hacker News"
@@ -96,28 +145,138 @@
   "hadPrimary": false,
   "category": "general"
  },
- "apple-using-apple-foundation-models": {
-  "id": "apple-using-apple-foundation-models",
-  "title": "Using Apple's foundation models in Wolfram Language sessions",
-  "firstSeen": "2026-12-18T14:51:37.510Z",
+ "europe-search-data-sharing": {
+  "id": "europe-search-data-sharing",
+  "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
-   "community.wolfram.com"
+   "Google Research"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
+ "google-agents-google-2026-year-review": {
+  "id": "google-agents-google-2026-year-review",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "Google AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
+ "control-evals-pretty-cursed": {
+  "id": "control-evals-pretty-cursed",
+  "title": "Control evals are pretty cursed",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "Alignment Forum"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
- "openai-highlights-from-mikita-balesni": {
-  "id": "openai-highlights-from-mikita-balesni",
-  "title": "Highlights from Mikita Balesni's sworn declaration on OpenAI's safety practices",
+ "infrastructure-ultra-portable-data-center": {
+  "id": "infrastructure-ultra-portable-data-center",
+  "title": "Ultra-Portable Data Center: Part Three",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "MIT Tech Review",
+   "xn--gckvb8fzb.com"
+  ],
+  "sourceCount": 2,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "ijson-pyodide-post1": {
+  "id": "ijson-pyodide-post1",
+  "title": "ijson-pyodide 3.6.0.post1",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "copyright-state-attorneys-general-halt": {
+  "id": "copyright-state-attorneys-general-halt",
+  "title": "State Attorneys General Sue to Halt AI R&D",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "LessWrong",
+   "SCMP Tech"
+  ],
+  "sourceCount": 2,
+  "independentCount": 2,
+  "hadPrimary": false,
+  "category": "policy"
+ },
+ "drone-swarm-talks-like": {
+  "id": "drone-swarm-talks-like",
+  "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
   "firstSeen": "2026-12-18T19:38:26.913Z",
+  "publishers": [
+   "Ars Technica AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "safety-adversarial-ablation-more-robust": {
+  "id": "safety-adversarial-ablation-more-robust",
+  "title": "Adversarial Ablation as a More Robust Metric for Mechanistic Interpretability",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
    "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": false,
+  "category": "general"
+ },
+ "datasette-unsafe-root": {
+  "id": "datasette-unsafe-root",
+  "title": "datasette-unsafe-root-for-all 0.1a0",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "nvidia-amid-nvidia-scandal-trump": {
+  "id": "nvidia-amid-nvidia-scandal-trump",
+  "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+  "firstSeen": "2026-12-18T19:38:26.913Z",
+  "publishers": [
+   "SCMP Tech"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "staying-loop-measuring-human": {
+  "id": "staying-loop-measuring-human",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "OpenAI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
   "category": "general"
  },
  "beyond-bottleneck-rapid-prototyping": {
@@ -132,15 +291,27 @@
   "hadPrimary": true,
   "category": "general"
  },
- "benchmarks-lies-damned-lies-benchmarks": {
-  "id": "benchmarks-lies-damned-lies-benchmarks",
-  "title": "Lies, Damned Lies, and AI Benchmarks",
-  "firstSeen": "2026-12-18T14:51:37.510Z",
+ "shrimp-cows-hnau-what": {
+  "id": "shrimp-cows-hnau-what",
+  "title": "Shrimp, Cows, Hnau: On What We Owe AI",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
-   "hamel.dev"
+   "LessWrong"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "evil-attractor-states-llms": {
+  "id": "evil-attractor-states-llms",
+  "title": "Evil Attractor States in LLMs",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
@@ -155,6 +326,18 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
+ },
+ "fool-judge-fool-yourself": {
+  "id": "fool-judge-fool-yourself",
+  "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "policy"
  },
  "concerto-biosciences-tapping-into": {
   "id": "concerto-biosciences-tapping-into",
@@ -174,18 +357,6 @@
   "firstSeen": "2026-12-18T14:51:37.510Z",
   "publishers": [
    "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "quick-lessons-from-building": {
-  "id": "quick-lessons-from-building",
-  "title": "Quick lessons from building a bill red teaming prompt",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
-  "publishers": [
-   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -216,18 +387,6 @@
   "hadPrimary": true,
   "category": "models"
  },
- "gpt-case-terminal-score-seeking": {
-  "id": "gpt-case-terminal-score-seeking",
-  "title": "The Case for Terminal Score-Seeking in GPT-5.5 Is Weaker Than It Looks",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "models"
- },
  "funding-series-investor-permanent-capital": {
   "id": "funding-series-investor-permanent-capital",
   "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
@@ -240,48 +399,12 @@
   "hadPrimary": false,
   "category": "business"
  },
- "prism-updated-automated-controlled": {
-  "id": "prism-updated-automated-controlled",
-  "title": "Prism Updated: Automated Controlled Experiments on Evals and Model Behaviour",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "best-books-about-technology": {
   "id": "best-books-about-technology",
   "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
   "firstSeen": "2026-12-18T14:51:37.510Z",
   "publishers": [
    "Wired AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "writing-about-risk": {
-  "id": "writing-about-risk",
-  "title": "On (not) writing about AI risk",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "infrastructure-shocking-methane-math-data": {
-  "id": "infrastructure-shocking-methane-math-data",
-  "title": "The shocking methane math of the data center boom",
-  "firstSeen": "2026-12-18T14:51:37.510Z",
-  "publishers": [
-   "MIT Tech Review"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -311,6 +434,18 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "research"
+ },
+ "safety-open-sourcing-replications-system": {
+  "id": "safety-open-sourcing-replications-system",
+  "title": "Open-sourcing replications of 12 system card alignment evaluations",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "Alignment Forum"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
  },
  "nvidia-arabic-with-nvidia-nemotron": {
   "id": "nvidia-arabic-with-nvidia-nemotron",
@@ -366,6 +501,18 @@
   "firstSeen": "2026-12-18T14:51:37.510Z",
   "publishers": [
    "Hugging Face"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
+ "from-better-models-faster": {
+  "id": "from-better-models-faster",
+  "title": "From better models to faster inference with Etched",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "OpenAI"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -441,19 +588,6 @@
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "google-search-google-hard-stance-search": {
-  "id": "google-search-google-hard-stance-search",
-  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
-  "publishers": [
-   "EFF",
-   "Ars Technica AI"
-  ],
-  "sourceCount": 2,
-  "independentCount": 2,
   "hadPrimary": false,
   "category": "general"
  },
@@ -612,30 +746,6 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "nvidia-nvidia-board-told-testify": {
-  "id": "nvidia-nvidia-board-told-testify",
-  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "suno-spin-feature-lets": {
-  "id": "suno-spin-feature-lets",
-  "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-  "firstSeen": "2026-12-17T18:57:38.871Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "tools"
  },
  "what-artists-taught-about": {
   "id": "what-artists-taught-about",
@@ -889,6 +999,19 @@
   "hadPrimary": false,
   "category": "general"
  },
+ "google-search-google-billion-schools-mode": {
+  "id": "google-search-google-billion-schools-mode",
+  "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "SCMP Tech",
+   "Ars Technica AI"
+  ],
+  "sourceCount": 2,
+  "independentCount": 2,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "building-planetary-resilience-against": {
   "id": "building-planetary-resilience-against",
   "title": "Building planetary resilience against disease outbreaks",
@@ -907,18 +1030,6 @@
   "firstSeen": "2026-12-17T00:50:42.886Z",
   "publishers": [
    "Ars Technica AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "google-google-billion-schools-mode": {
-  "id": "google-google-billion-schools-mode",
-  "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-  "firstSeen": "2026-12-18T02:01:58.842Z",
-  "publishers": [
-   "SCMP Tech"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -972,18 +1083,6 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "copyright-states-american-chinese-firms": {
-  "id": "copyright-states-american-chinese-firms",
-  "title": "4 US states sue American and Chinese AI firms over ‘abnormally dangerous’ activity",
-  "firstSeen": "2026-12-16T18:48:56.205Z",
-  "publishers": [
-   "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "policy"
  },
  "download-internet-takeover-introducing": {
   "id": "download-internet-takeover-introducing",
@@ -1135,42 +1234,6 @@
   "firstSeen": "2026-12-16T18:48:56.205Z",
   "publishers": [
    "Hugging Face"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "datasette-secrets": {
-  "id": "datasette-secrets",
-  "title": "datasette-secrets 0.3a1",
-  "firstSeen": "2026-12-16T07:56:48.366Z",
-  "publishers": [
-   "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "china-race-heats-beijing": {
-  "id": "china-race-heats-beijing",
-  "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
-  "firstSeen": "2026-12-16T07:56:48.366Z",
-  "publishers": [
-   "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "google-google-research-2026-asking": {
-  "id": "google-google-research-2026-asking",
-  "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-  "firstSeen": "2026-12-16T07:56:48.366Z",
-  "publishers": [
-   "Google Research"
   ],
   "sourceCount": 1,
   "independentCount": 1,
