@@ -1,12 +1,78 @@
 {
  "date": "2026-12-18",
- "generated": "2026-12-18T02:01:58.900Z",
- "headline": "104 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 3023 items read · 107 on-topic · 104 distinct developments · 31 with a primary source · 2 independently corroborated",
+ "generated": "2026-12-18T07:59:02.779Z",
+ "headline": "102 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 3023 items read · 106 on-topic · 102 distinct developments · 31 with a primary source · 3 independently corroborated",
  "events": [
   {
-   "id": "nvidia-fine-tuning-nvidia-nemotron",
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "id": "openai-open-source-alternative-openai",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "category": {
+    "id": "opensource",
+    "name": "Open Source"
+   },
+   "entities": [
+    {
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
+    }
+   ],
+   "rank": 164.46581556853693,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-18T05:30:04.000Z",
+   "latestAt": "2026-12-18T05:30:04.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/web-casa/divemakeup",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"
+   },
+   "sources": [
+    {
+     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+     "link": "https://github.com/web-casa/divemakeup",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-12-18T05:30:04.000Z",
+     "points": 52,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "relic-model-trained-with",
+   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 108.28669126957381,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-18T04:32:10.000Z",
+   "latestAt": "2026-12-18T04:32:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+     "link": "https://www.gr.inc/releases/relic",
+     "publisher": "gr.inc",
+     "publisherDomain": "gr.inc",
+     "kind": "discussion",
+     "date": "2026-12-18T04:32:10.000Z",
+     "points": 27,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "nvidia-arabic-with-nvidia-nemotron",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
    "category": {
     "id": "general",
     "name": "Other"
@@ -18,27 +84,172 @@
      "kind": "org"
     }
    ],
-   "rank": 130.60745914645435,
+   "rank": 93.53551191636504,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-17T22:51:03.000Z",
-   "latestAt": "2026-12-17T22:51:03.000Z",
+   "publishedAt": "2026-12-18T05:00:13.000Z",
+   "latestAt": "2026-12-18T05:00:13.000Z",
    "primary": {
     "publisher": "Hugging Face",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
    },
    "sources": [
     {
-     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-     "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
      "publisher": "Hugging Face",
      "publisherDomain": "huggingface.co",
      "kind": "primary",
-     "date": "2026-12-17T22:51:03.000Z",
+     "date": "2026-12-18T05:00:13.000Z",
      "points": null,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "china-turns-fight-fraud",
+   "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [],
+   "rank": 91.87936427466192,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-18T07:30:08.000Z",
+   "latestAt": "2026-12-18T07:30:08.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-18T07:30:08.000Z",
+     "points": null,
+     "summary": "China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat…"
+    }
+   ]
+  },
+  {
+   "id": "deepseek-rift-erupts-washington-over",
+   "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "deepseek",
+     "name": "DeepSeek",
+     "kind": "org"
+    }
+   ],
+   "rank": 82.80472521208432,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-18T06:00:07.000Z",
+   "latestAt": "2026-12-18T06:00:07.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
+     "link": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-18T06:00:07.000Z",
+     "points": null,
+     "summary": "The Trump administration’s trade team blocked plans to put Chinese memory chipmaker ChangXin Memory Technologies (CXMT) and artificial intelligence developer DeepSeek on a US export blacklist…"
+    }
+   ]
+  },
+  {
+   "id": "alibaba-alibaba-happywan-model-powers",
+   "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+   "category": {
+    "id": "business",
+    "name": "Business"
+   },
+   "entities": [
+    {
+     "id": "alibaba",
+     "name": "Alibaba",
+     "kind": "org"
+    }
+   ],
+   "rank": 79.71043779624345,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-18T05:27:09.000Z",
+   "latestAt": "2026-12-18T05:27:09.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-18T05:27:09.000Z",
+     "points": null,
+     "summary": "Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target…"
+    }
+   ]
+  },
+  {
+   "id": "meta-ai-infrastructure-meta-massive-data-center",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "infrastructure",
+     "name": "AI Infrastructure",
+     "kind": "topic"
+    },
+    {
+     "id": "meta-ai",
+     "name": "Meta AI",
+     "kind": "org"
+    }
+   ],
+   "rank": 78.10963601624077,
+   "deltas": [],
+   "sourceCount": 2,
+   "independentCount": 2,
+   "publishedAt": "2026-12-16T11:45:00.000Z",
+   "latestAt": "2026-12-18T02:01:55.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-18T02:01:55.000Z",
+     "points": null,
+     "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how…"
+    },
+    {
+     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+     "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-16T11:45:00.000Z",
+     "points": null,
+     "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on…"
     }
    ]
   },
@@ -56,7 +267,7 @@
      "kind": "model"
     }
    ],
-   "rank": 117.03921612182822,
+   "rank": 77.47938016970559,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -75,8 +286,36 @@
      "publisherDomain": "anthropic.com",
      "kind": "primary",
      "date": "2026-12-17T17:05:34.000Z",
-     "points": 493,
+     "points": 565,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "trump-private-dinner-chinese",
+   "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 73.34714823993744,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-18T04:15:08.000Z",
+   "latestAt": "2026-12-18T04:15:08.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-18T04:15:08.000Z",
+     "points": null,
+     "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and…"
     }
    ]
   },
@@ -94,7 +333,7 @@
      "kind": "org"
     }
    ],
-   "rank": 110.45140451838834,
+   "rank": 73.11828158563779,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -115,40 +354,6 @@
    ]
   },
   {
-   "id": "deepseek-show-deepseek-harness-plugins",
-   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "deepseek",
-     "name": "DeepSeek",
-     "kind": "org"
-    }
-   ],
-   "rank": 109.65306563077758,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-17T22:30:17.000Z",
-   "latestAt": "2026-12-17T22:30:17.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-     "link": "https://lukstei.com/dsh-plugins/",
-     "publisher": "lukstei.com",
-     "publisherDomain": "lukstei.com",
-     "kind": "discussion",
-     "date": "2026-12-17T22:30:17.000Z",
-     "points": 34,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "quoting-gilad-edelman",
    "title": "Quoting Gilad Edelman",
    "category": {
@@ -156,7 +361,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 107.58546939520757,
+   "rank": 71.22104675864182,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -184,7 +389,7 @@
     "name": "New Models"
    },
    "entities": [],
-   "rank": 96.64229437840966,
+   "rank": 63.9767192119882,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -212,7 +417,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 94.18664074193306,
+   "rank": 62.35108869283259,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -251,7 +456,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 88.44976024197358,
+   "rank": 58.553302275826404,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 2,
@@ -282,40 +487,6 @@
    ]
   },
   {
-   "id": "claude-claude-dictate-text-other",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
-    }
-   ],
-   "rank": 87.19732476123363,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T18:12:25.000Z",
-   "latestAt": "2026-12-17T18:12:25.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "You can use Claude to dictate text in other apps and websites now",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-17T18:12:25.000Z",
-     "points": null,
-     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps…"
-    }
-   ]
-  },
-  {
    "id": "mistral-mistral-nano-flash",
    "title": "Mistral 5 Nano and Flash",
    "category": {
@@ -329,7 +500,7 @@
      "kind": "org"
     }
    ],
-   "rank": 86.4138860935715,
+   "rank": 57.20556369427671,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -348,7 +519,7 @@
      "publisherDomain": "mistral.ai",
      "kind": "primary",
      "date": "2026-12-17T18:33:57.000Z",
-     "points": 962,
+     "points": 1254,
      "summary": ""
     }
    ]
@@ -361,7 +532,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 86.07402899153585,
+   "rank": 56.98057997954827,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -395,7 +566,7 @@
      "kind": "model"
     }
    ],
-   "rank": 85.96870958289212,
+   "rank": 56.91085905375994,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -416,40 +587,6 @@
    ]
   },
   {
-   "id": "nvidia-lutnick-stands-embattled-nvidia",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 82.52813338795619,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T20:52:29.000Z",
-   "latestAt": "2026-12-17T20:52:29.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-     "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-17T20:52:29.000Z",
-     "points": null,
-     "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen…"
-    }
-   ]
-  },
-  {
    "id": "anthropic-anthropic-wants-solve-biology",
    "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
    "category": {
@@ -463,7 +600,7 @@
      "kind": "org"
     }
    ],
-   "rank": 80.19928801581305,
+   "rank": 53.09153061183224,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -484,6 +621,38 @@
    ]
   },
   {
+   "id": "granite-switch-augmenting-frontier",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 51.046111479313254,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T17:52:43.000Z",
+   "latestAt": "2026-12-17T17:52:43.000Z",
+   "primary": {
+    "publisher": "Hugging Face",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+   },
+   "sources": [
+    {
+     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+     "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+     "publisher": "Hugging Face",
+     "publisherDomain": "huggingface.co",
+     "kind": "primary",
+     "date": "2026-12-17T17:52:43.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "adding-segmentation-text-free",
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
    "category": {
@@ -491,7 +660,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 72.63982814292487,
+   "rank": 48.08720569598978,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -523,7 +692,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 72.17305189456616,
+   "rank": 47.77820213633565,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -540,6 +709,34 @@
      "date": "2026-12-17T21:19:42.000Z",
      "points": null,
      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
+    }
+   ]
+  },
+  {
+   "id": "cryptographic-defenses-against-covert",
+   "title": "Cryptographic defenses against covert AI communication",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 47.30347140857065,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-18T02:19:48.000Z",
+   "latestAt": "2026-12-18T02:19:48.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Cryptographic defenses against covert AI communication",
+     "link": "https://www.lesswrong.com/posts/KDfkKu6u6PCpgSGap/cryptographic-defenses-against-covert-ai-communication-1",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-18T02:19:48.000Z",
+     "points": null,
+     "summary": "RESI is excited to announce it's first blog post . In that post, we cover several recent results of RESI researchers: It is provably impossible to…"
     }
    ]
   },
@@ -562,7 +759,7 @@
      "kind": "org"
     }
    ],
-   "rank": 71.04979340480708,
+   "rank": 47.03461059120514,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -590,7 +787,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 70.56264820357414,
+   "rank": 46.71212288584589,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -611,6 +808,40 @@
    ]
   },
   {
+   "id": "nvidia-lutnick-stands-embattled-nvidia",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 46.29933448253299,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-17T20:52:29.000Z",
+   "latestAt": "2026-12-17T20:52:29.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+     "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-17T20:52:29.000Z",
+     "points": null,
+     "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen…"
+    }
+   ]
+  },
+  {
    "id": "global-post-election-report",
    "title": "Global post-election report",
    "category": {
@@ -618,7 +849,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 69.50604961370465,
+   "rank": 46.01265986358794,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -650,7 +881,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 69.00694490941373,
+   "rank": 45.68225502656315,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -678,7 +909,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 67.02161015097208,
+   "rank": 44.36797327032415,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -699,38 +930,6 @@
    ]
   },
   {
-   "id": "granite-switch-augmenting-frontier",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 65.34704055300473,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T17:52:43.000Z",
-   "latestAt": "2026-12-17T17:52:43.000Z",
-   "primary": {
-    "publisher": "Hugging Face",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
-   },
-   "sources": [
-    {
-     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-     "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-     "publisher": "Hugging Face",
-     "publisherDomain": "huggingface.co",
-     "kind": "primary",
-     "date": "2026-12-17T17:52:43.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "hidden-state-make-reasoning",
    "title": "Can One Hidden State Make a Reasoning Model Safer? Putting Plato’s Key to the Test",
    "category": {
@@ -738,7 +937,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 64.97635733765634,
+   "rank": 43.01402605915093,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -760,13 +959,13 @@
   },
   {
    "id": "pocket-says-sold-600k",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 64.15943041265044,
+   "rank": 42.47322448946579,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -775,7 +974,7 @@
    "primary": null,
    "sources": [
     {
-     "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+     "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
      "publisher": "TechCrunch",
      "publisherDomain": "techcrunch.com",
@@ -794,7 +993,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 64.15943041265044,
+   "rank": 42.47322448946579,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -832,7 +1031,7 @@
      "kind": "org"
     }
    ],
-   "rank": 64.15943041265044,
+   "rank": 42.47322448946579,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -870,7 +1069,7 @@
      "kind": "model"
     }
    ],
-   "rank": 60.93125618046326,
+   "rank": 40.33618917021582,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -898,7 +1097,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 58.382807757679664,
+   "rank": 38.64912896309512,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -932,7 +1131,7 @@
      "kind": "org"
     }
    ],
-   "rank": 56.18598310180649,
+   "rank": 37.19484194444826,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -960,7 +1159,7 @@
     "name": "Tools & Products"
    },
    "entities": [],
-   "rank": 55.35167319988227,
+   "rank": 36.64253293032045,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -981,40 +1180,6 @@
    ]
   },
   {
-   "id": "safety-safety-needs-structured-evidence",
-   "title": "AI safety needs structured evidence",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 52.975728907508405,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T22:00:46.000Z",
-   "latestAt": "2026-12-17T22:00:46.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI safety needs structured evidence",
-     "link": "https://www.lesswrong.com/posts/xEWSmAuvvmKhAnp8d/ai-safety-needs-structured-evidence",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-17T22:00:46.000Z",
-     "points": null,
-     "summary": "Why I am writing this I think looking at the big picture is a pivotal stepping stone for anyone new to a field. I started thinking…"
-    }
-   ]
-  },
-  {
    "id": "what-artists-taught-about",
    "title": "What artists taught us about creative tools in 2026",
    "category": {
@@ -1022,7 +1187,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 52.11365110152645,
+   "rank": 34.49897837254495,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1047,124 +1212,6 @@
    ]
   },
   {
-   "id": "safety-where-help-with-safety",
-   "title": "Where you can help with AI safety communications work",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 51.91848191383115,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T21:43:19.000Z",
-   "latestAt": "2026-12-17T21:43:19.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Where you can help with AI safety communications work",
-     "link": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-17T21:43:19.000Z",
-     "points": null,
-     "summary": "Authorship: I structured this post, based on input from AI safety communications experts. Views expressed here are in a personal capacity, not on behalf of my…"
-    }
-   ]
-  },
-  {
-   "id": "training-friendly-update-aware",
-   "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
-   "category": {
-    "id": "tools",
-    "name": "Tools & Products"
-   },
-   "entities": [],
-   "rank": 49.84478753670477,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T21:08:02.000Z",
-   "latestAt": "2026-12-17T21:08:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
-     "link": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-17T21:08:02.000Z",
-     "points": null,
-     "summary": "TL;DR: We reinforce update-aware reasoning in GLM-5.3, using only \"friendly\" examples where the model argues for taking the aligned action (e.g. accepting shutdown, not tampering). The…"
-    }
-   ]
-  },
-  {
-   "id": "soon-more-estimation-problems",
-   "title": "RSI-too-soon & more web estimation problems with AI trials",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 48.300093358050944,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T20:40:47.000Z",
-   "latestAt": "2026-12-17T20:40:47.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "RSI-too-soon & more web estimation problems with AI trials",
-     "link": "https://www.lesswrong.com/posts/zrhjpdzSqBHxxREdf/rsi-too-soon-and-more-web-estimation-problems-with-ai-trials",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-17T20:40:47.000Z",
-     "points": null,
-     "summary": "This post introduces what I've been working on for most of this year. [1] It uses as a demo a first-draft Bayesian estimation problem relating excess…"
-    }
-   ]
-  },
-  {
-   "id": "like-input-controls-pacing",
-   "title": "Why I like input controls for pacing AI development",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 46.24876580925908,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T20:03:13.000Z",
-   "latestAt": "2026-12-17T20:03:13.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Why I like input controls for pacing AI development",
-     "link": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-17T20:03:13.000Z",
-     "points": null,
-     "summary": "This post is based off of a document I wrote in November for my colleagues at Anthropic, revised for a public audience. These are my personal…"
-    }
-   ]
-  },
-  {
    "id": "could-hardwired-hardware-pause",
    "title": "Could Hardwired Hardware Pause Frontier AI Development?",
    "category": {
@@ -1172,7 +1219,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 43.42887876002399,
+   "rank": 28.749702187764374,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1200,7 +1247,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 43.0401445379385,
+   "rank": 28.492362062155667,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1228,7 +1275,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 41.59094141394019,
+   "rank": 27.53299678692593,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1256,7 +1303,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 37.19187437446213,
+   "rank": 24.6208362407637,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1284,7 +1331,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 37.15681721052058,
+   "rank": 24.597628572234274,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1312,7 +1359,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.922215894488524,
+   "rank": 23.780328628741007,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1340,7 +1387,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 33.77446513739965,
+   "rank": 22.35852828751993,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1368,7 +1415,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 32.91230179830271,
+   "rank": 21.787780436229298,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1396,7 +1443,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 29.992433207022156,
+   "rank": 19.854841921040315,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1435,7 +1482,7 @@
      "kind": "org"
     }
    ],
-   "rank": 25.86934059889409,
+   "rank": 17.125375078682698,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1463,7 +1510,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 25.296396785807882,
+   "rank": 16.746089118122434,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1491,7 +1538,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 25.243735479298177,
+   "rank": 16.71122759458787,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1516,11 +1563,11 @@
    ]
   },
   {
-   "id": "nvidia-funding-nvidia-halts-shipments-chip",
-   "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+   "id": "nvidia-funding-trump-willingness-sell-china",
+   "title": "Trump’s willingness to sell China more chips raises questions over paused Nvidia shipments",
    "category": {
-    "id": "general",
-    "name": "Other"
+    "id": "business",
+    "name": "Business"
    },
    "entities": [
     {
@@ -1534,7 +1581,7 @@
      "kind": "org"
     }
    ],
-   "rank": 23.76242218263258,
+   "rank": 15.730605544425412,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 1,
@@ -1572,7 +1619,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 21.21408486935556,
+   "rank": 14.04361889124659,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1606,7 +1653,7 @@
      "kind": "model"
     }
    ],
-   "rank": 21.1653703095262,
+   "rank": 14.011370094425445,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1638,7 +1685,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 20.7459252377505,
+   "rank": 13.733699538749551,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1666,7 +1713,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 18.924573534024056,
+   "rank": 12.527973750831846,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1698,7 +1745,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.924573534024056,
+   "rank": 12.527973750831846,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1736,7 +1783,7 @@
      "kind": "model"
     }
    ],
-   "rank": 18.86104036545859,
+   "rank": 12.485915108576874,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1768,7 +1815,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.545557368961255,
+   "rank": 11.615071894057163,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1802,7 +1849,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 15.764302450120873,
+   "rank": 10.4358899787209,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1830,7 +1877,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.173366614131695,
+   "rank": 9.382698351617847,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1862,7 +1909,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.617343828471913,
+   "rank": 8.352618990548258,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1896,7 +1943,7 @@
      "kind": "org"
     }
    ],
-   "rank": 12.040573619838426,
+   "rank": 7.970799975127325,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1924,7 +1971,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.809882961520255,
+   "rank": 7.818083904311983,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1963,7 +2010,7 @@
      "kind": "org"
     }
    ],
-   "rank": 10.21605960500515,
+   "rank": 6.762980752952453,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1991,7 +2038,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.45194070371387,
+   "rank": 6.257137832863352,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2025,7 +2072,7 @@
      "kind": "org"
     }
    ],
-   "rank": 9.276626625797327,
+   "rank": 6.141080783422265,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2059,7 +2106,7 @@
      "kind": "org"
     }
    ],
-   "rank": 9.022419901778969,
+   "rank": 5.97279719383113,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2093,7 +2140,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 8.870910689166712,
+   "rank": 5.872498847070341,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2121,7 +2168,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.73986513511482,
+   "rank": 5.785747340708857,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2155,7 +2202,7 @@
      "kind": "org"
     }
    ],
-   "rank": 8.437083852304106,
+   "rank": 5.5853076342882035,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2187,7 +2234,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.345186843573767,
+   "rank": 5.524472270622874,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2221,7 +2268,7 @@
      "kind": "model"
     }
    ],
-   "rank": 8.02516341054546,
+   "rank": 5.312618346336465,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2249,7 +2296,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.551279451808627,
+   "rank": 4.998909517689853,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2270,45 +2317,6 @@
    ]
   },
   {
-   "id": "meta-ai-infrastructure-meta-data-center-push",
-   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "infrastructure",
-     "name": "AI Infrastructure",
-     "kind": "topic"
-    },
-    {
-     "id": "meta-ai",
-     "name": "Meta AI",
-     "kind": "org"
-    }
-   ],
-   "rank": 7.0399004255980895,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-16T11:45:00.000Z",
-   "latestAt": "2026-12-16T11:45:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-     "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-16T11:45:00.000Z",
-     "points": null,
-     "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on…"
-    }
-   ]
-  },
-  {
    "id": "china-investment-quadruples-2026",
    "title": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
    "category": {
@@ -2316,7 +2324,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 5.927466289067261,
+   "rank": 3.923953263457509,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2344,7 +2352,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.481676562282931,
+   "rank": 3.6288426769228264,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2383,7 +2391,7 @@
      "kind": "org"
     }
    ],
-   "rank": 5.119682848524817,
+   "rank": 3.389204635105167,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2411,7 +2419,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.459303149070822,
+   "rank": 2.9520365517416156,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2439,7 +2447,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.306306418015832,
+   "rank": 2.8507534751547685,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2473,7 +2481,7 @@
      "kind": "model"
     }
    ],
-   "rank": 4.07141926912892,
+   "rank": 2.6952593484114415,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2505,7 +2513,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.0532148375612875,
+   "rank": 2.6832081050680654,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2537,7 +2545,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.0532148375612875,
+   "rank": 2.6832081050680654,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2569,7 +2577,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.5855362024580617,
+   "rank": 2.373607169867904,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2607,7 +2615,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.4952864509797488,
+   "rank": 2.313862282327551,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 2,
@@ -2649,7 +2657,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.3606220913396845,
+   "rank": 2.2247151446279814,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2677,7 +2685,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.678762443085382,
+   "rank": 1.7733274417704608,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2702,38 +2710,6 @@
    ]
   },
   {
-   "id": "dynamic-weird-machine-programming",
-   "title": "Dynamic Weird Machine Programming",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 2.674124521112096,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-15T18:00:00.000Z",
-   "latestAt": "2026-12-15T18:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "title": "Dynamic Weird Machine Programming"
-   },
-   "sources": [
-    {
-     "title": "Dynamic Weird Machine Programming",
-     "link": "https://openai.com/index/dynamic-weird-machine-programming",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-15T18:00:00.000Z",
-     "points": null,
-     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-    }
-   ]
-  },
-  {
    "id": "judgement-bubble",
    "title": "The judgement bubble",
    "category": {
@@ -2741,7 +2717,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.674124521112096,
+   "rank": 1.7702571604436306,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2766,6 +2742,38 @@
    ]
   },
   {
+   "id": "dynamic-weird-machine-programming",
+   "title": "Dynamic Weird Machine Programming",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 1.7702571604436306,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-15T18:00:00.000Z",
+   "latestAt": "2026-12-15T18:00:00.000Z",
+   "primary": {
+    "publisher": "OpenAI",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming"
+   },
+   "sources": [
+    {
+     "title": "Dynamic Weird Machine Programming",
+     "link": "https://openai.com/index/dynamic-weird-machine-programming",
+     "publisher": "OpenAI",
+     "publisherDomain": "openai.com",
+     "kind": "primary",
+     "date": "2026-12-15T18:00:00.000Z",
+     "points": null,
+     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    }
+   ]
+  },
+  {
    "id": "china-race-heats-beijing",
    "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
    "category": {
@@ -2773,7 +2781,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.5792848475746526,
+   "rank": 1.7074737672813796,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2807,7 +2815,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.5295633258185144,
+   "rank": 1.6745583666625814,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2839,7 +2847,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.3954235475459376,
+   "rank": 1.5857584992246223,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2867,7 +2875,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.145579274791938,
+   "rank": 1.420362830718257,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2895,7 +2903,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 2.116315091341303,
+   "rank": 1.4009900865214093,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2929,7 +2937,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 2.0306852759136937,
+   "rank": 1.344303573716407,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2961,7 +2969,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0049822003953257,
+   "rank": 1.3272882652958065,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2993,7 +3001,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9508160853041763,
+   "rank": 1.2914305659491636,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3036,7 +3044,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.9357676967117166,
+   "rank": 1.2814686073909063,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3064,7 +3072,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.8707145404129017,
+   "rank": 1.2384037408006463,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3096,7 +3104,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.5450044759238926,
+   "rank": 1.0227852947118168,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3124,7 +3132,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.4545599925843686,
+   "rank": 0.9629114956458582,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3145,34 +3153,6 @@
    ]
   },
   {
-   "id": "chinese-student-claims-have",
-   "title": "Chinese student claims to have ‘completely solved’ key physical AI problem",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.382071466940872,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-15T13:00:10.000Z",
-   "latestAt": "2026-12-15T13:00:10.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Chinese student claims to have ‘completely solved’ key physical AI problem",
-     "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-15T13:00:10.000Z",
-     "points": null,
-     "summary": "A Chinese doctoral student’s claim to have “completely solved” the problem of how to develop an alternative AI architecture has sparked worldwide excitement and scepticism …"
-    }
-   ]
-  },
-  {
    "id": "meesho-lets-clear-risk",
    "title": "How Meesho lets AI clear low-risk pull requests",
    "category": {
@@ -3180,7 +3160,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.337062260556048,
+   "rank": 0.8851285802218157,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3218,7 +3198,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.1814470917148834,
+   "rank": 0.7821121108166619,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3239,38 +3219,6 @@
    ]
   },
   {
-   "id": "accelerating-between-companies",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.1639803040890566,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-15T06:00:00.000Z",
-   "latestAt": "2026-12-15T06:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "title": "AI use is accelerating. So is the gap between companies."
-   },
-   "sources": [
-    {
-     "title": "AI use is accelerating. So is the gap between companies.",
-     "link": "https://openai.com/index/enterprise-ai-in-2027",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-15T06:00:00.000Z",
-     "points": null,
-     "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic…"
-    }
-   ]
-  },
-  {
    "id": "tarsbot-moving-embodied-from",
    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
    "category": {
@@ -3278,7 +3226,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1023715638268332,
+   "rank": 0.7297645038318287,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -3312,7 +3260,7 @@
      "kind": "org"
     }
    ],
-   "rank": 0.9877522333613323,
+   "rank": 0.6538870759559477,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
