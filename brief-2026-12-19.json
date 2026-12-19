@@ -1,45 +1,158 @@
 {
  "date": "2026-12-19",
- "generated": "2026-12-19T19:41:54.159Z",
- "headline": "94 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2186 items read · 95 on-topic · 94 distinct developments · 26 with a primary source · 1 independently corroborated",
+ "generated": "2026-12-19T22:54:58.517Z",
+ "headline": "91 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2186 items read · 92 on-topic · 91 distinct developments · 23 with a primary source · 1 independently corroborated",
  "events": [
   {
-   "id": "anthropic-claude-everyone-leaving-anthropic-claude",
-   "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+   "id": "claude-claude-rates",
+   "title": "Don't Pay Claude API Rates",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "tools",
+    "name": "Tools & Products"
    },
    "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    },
     {
      "id": "claude",
      "name": "Claude",
      "kind": "model"
     }
    ],
-   "rank": 269.9313114729079,
+   "rank": 185.4208065192754,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-19T18:52:36.000Z",
-   "latestAt": "2026-12-19T18:52:36.000Z",
+   "publishedAt": "2026-12-19T22:47:07.000Z",
+   "latestAt": "2026-12-19T22:47:07.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-     "link": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-     "publisher": "YouTube",
-     "publisherDomain": "youtube.com",
+     "title": "Don't Pay Claude API Rates",
+     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "publisher": "lukasschwab.me",
+     "publisherDomain": "lukasschwab.me",
      "kind": "discussion",
-     "date": "2026-12-19T18:52:36.000Z",
-     "points": 10,
+     "date": "2026-12-19T22:47:07.000Z",
+     "points": 8,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "sshush-policy-aware-agent",
+   "title": "SSHush – a policy-aware SSH agent",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 137.39007955031317,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-19T22:27:57.000Z",
+   "latestAt": "2026-12-19T22:27:57.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "SSHush – a policy-aware SSH agent",
+     "link": "https://sshu.sh/",
+     "publisher": "sshu.sh",
+     "publisherDomain": "sshu.sh",
+     "kind": "discussion",
+     "date": "2026-12-19T22:27:57.000Z",
+     "points": 4,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "anthropic-anthropic-restricting-research-safety",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 123.39252980798778,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-19T20:05:57.000Z",
+   "latestAt": "2026-12-19T20:05:57.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-19T20:05:57.000Z",
+     "points": null,
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    }
+   ]
+  },
+  {
+   "id": "quoting-maciej-owski",
+   "title": "Quoting Maciej Cegłowski",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 111.76049337222547,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-19T21:53:24.000Z",
+   "latestAt": "2026-12-19T21:53:24.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Quoting Maciej Cegłowski",
+     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-19T21:53:24.000Z",
+     "points": null,
+     "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone…"
+    }
+   ]
+  },
+  {
+   "id": "whistleblower-says-rollout-leaving",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 85.90537656436992,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-19T20:43:28.000Z",
+   "latestAt": "2026-12-19T20:43:28.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-19T20:43:28.000Z",
+     "points": null,
+     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused…"
     }
    ]
   },
@@ -57,7 +170,7 @@
      "kind": "model"
     }
    ],
-   "rank": 171.22931377525344,
+   "rank": 136.9967140663943,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -76,7 +189,97 @@
      "publisherDomain": "github.com",
      "kind": "primary",
      "date": "2026-12-19T16:14:51.000Z",
-     "points": 947,
+     "points": 1509,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "anthropic-anthropic-becoming-greatest-threats",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 118.10401056877201,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-19T14:06:24.000Z",
+   "latestAt": "2026-12-19T14:06:24.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "link": "https://twitter.com/mark_k/status/2134189805395120497",
+     "publisher": "X",
+     "publisherDomain": "twitter.com",
+     "kind": "discussion",
+     "date": "2026-12-19T14:06:24.000Z",
+     "points": 1770,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "manifold-open-sources-chicane",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 100.95265051213043,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-19T17:41:33.000Z",
+   "latestAt": "2026-12-19T17:41:33.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+     "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+     "publisher": "manifold.security",
+     "publisherDomain": "manifold.security",
+     "kind": "discussion",
+     "date": "2026-12-19T17:41:33.000Z",
+     "points": 57,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "linux-land-llms-video",
+   "title": "Linux in the Land of LLMs [video]",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 88.67581573245286,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-19T16:08:32.000Z",
+   "latestAt": "2026-12-19T16:08:32.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Linux in the Land of LLMs [video]",
+     "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
+     "publisher": "YouTube",
+     "publisherDomain": "youtube.com",
+     "kind": "discussion",
+     "date": "2026-12-19T16:08:32.000Z",
+     "points": 40,
      "summary": ""
     }
    ]
@@ -95,7 +298,7 @@
      "kind": "org"
     }
    ],
-   "rank": 93.75337439178665,
+   "rank": 75.00996144368975,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -116,6 +319,34 @@
    ]
   },
   {
+   "id": "fear-hate-impair-truth",
+   "title": "Fear and hate impair truth-seeking in AI discourse",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 65.83441366610391,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-19T22:01:52.000Z",
+   "latestAt": "2026-12-19T22:01:52.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Fear and hate impair truth-seeking in AI discourse",
+     "link": "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-19T22:01:52.000Z",
+     "points": null,
+     "summary": "I consider myself a fearmonger, because the general public needs to hurry up and get more scared. — Liron Shapira, host of the Doom Debates podcast…"
+    }
+   ]
+  },
+  {
    "id": "starve-yourself-stop",
    "title": "Don't Starve Yourself to Stop AI",
    "category": {
@@ -123,7 +354,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 73.37730228855648,
+   "rank": 58.70752547535797,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -151,7 +382,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 72.20468254989703,
+   "rank": 57.76933885588349,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -172,107 +403,6 @@
    ]
   },
   {
-   "id": "google-coding-agents-google-releases-open-source",
-   "title": "Google releases an open-source tool that reduces coding agent token usage",
-   "category": {
-    "id": "opensource",
-    "name": "Open Source"
-   },
-   "entities": [
-    {
-     "id": "coding-agents",
-     "name": "Coding Agents",
-     "kind": "topic"
-    },
-    {
-     "id": "google",
-     "name": "Google",
-     "kind": "org"
-    }
-   ],
-   "rank": 165.6337400701081,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-19T16:58:16.000Z",
-   "latestAt": "2026-12-19T16:58:16.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Google releases an open-source tool that reduces coding agent token usage",
-     "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-     "publisher": "cloud.google.com",
-     "publisherDomain": "cloud.google.com",
-     "kind": "discussion",
-     "date": "2026-12-19T16:58:16.000Z",
-     "points": 62,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-anthropic-becoming-greatest-threats",
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 147.61572072447862,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-19T14:06:24.000Z",
-   "latestAt": "2026-12-19T14:06:24.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-     "link": "https://twitter.com/mark_k/status/2134189805395120497",
-     "publisher": "X",
-     "publisherDomain": "twitter.com",
-     "kind": "discussion",
-     "date": "2026-12-19T14:06:24.000Z",
-     "points": 1205,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "manifold-open-sources-chicane",
-   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 119.31418595142694,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-19T17:41:33.000Z",
-   "latestAt": "2026-12-19T17:41:33.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-     "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-     "publisher": "manifold.security",
-     "publisherDomain": "manifold.security",
-     "kind": "discussion",
-     "date": "2026-12-19T17:41:33.000Z",
-     "points": 26,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "california-compels-tech-label",
    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
    "category": {
@@ -280,7 +410,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 67.37064811041904,
+   "rank": 53.90173687062121,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -308,7 +438,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 67.36935096249594,
+   "rank": 53.90069905180851,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -342,7 +472,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 65.35579039635262,
+   "rank": 52.28969463291926,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -370,7 +500,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 62.85782706643068,
+   "rank": 50.291130482234045,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -398,7 +528,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 61.86886948008356,
+   "rank": 49.499887810675965,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -426,7 +556,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 54.72091676025159,
+   "rank": 43.78097197010773,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -447,38 +577,6 @@
    ]
   },
   {
-   "id": "expanding-safeguards-research",
-   "title": "Expanding our safeguards on AI research",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 41.80492973942661,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T01:45:19.000Z",
-   "latestAt": "2026-12-19T01:45:19.000Z",
-   "primary": {
-    "publisher": "Anthropic",
-    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "title": "Expanding our safeguards on AI research"
-   },
-   "sources": [
-    {
-     "title": "Expanding our safeguards on AI research",
-     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "publisher": "Anthropic",
-     "publisherDomain": "anthropic.com",
-     "kind": "primary",
-     "date": "2026-12-19T01:45:19.000Z",
-     "points": 665,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "openai-chinese-researcher-uses-openai",
    "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
    "category": {
@@ -492,7 +590,7 @@
      "kind": "org"
     }
    ],
-   "rank": 37.617718102759305,
+   "rank": 30.09708826794785,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -526,7 +624,7 @@
      "kind": "org"
     }
    ],
-   "rank": 32.897283872793544,
+   "rank": 26.320375249517838,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -565,7 +663,7 @@
      "kind": "model"
     }
    ],
-   "rank": 31.76200511771101,
+   "rank": 25.412064309255378,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -599,7 +697,7 @@
      "kind": "org"
     }
    ],
-   "rank": 30.690180341475866,
+   "rank": 24.55452146707654,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -633,7 +731,7 @@
      "kind": "org"
     }
    ],
-   "rank": 30.60901024783619,
+   "rank": 24.489579104907808,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -654,34 +752,6 @@
    ]
   },
   {
-   "id": "towards-scalable-weight-sparse",
-   "title": "Towards Scalable Weight-Sparse Models",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 26.65965510589312,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T05:46:17.000Z",
-   "latestAt": "2026-12-19T05:46:17.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Towards Scalable Weight-Sparse Models",
-     "link": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-19T05:46:17.000Z",
-     "points": null,
-     "summary": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments…"
-    }
-   ]
-  },
-  {
    "id": "search-open-data-portals",
    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
    "category": {
@@ -689,7 +759,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 25.789672863126185,
+   "rank": 20.63373590186146,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -717,7 +787,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 25.044764870568166,
+   "rank": 20.03775180887964,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -751,7 +821,7 @@
      "kind": "model"
     }
    ],
-   "rank": 24.57635039425678,
+   "rank": 19.662983945475016,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -789,7 +859,7 @@
      "kind": "model"
     }
    ],
-   "rank": 23.93266887390981,
+   "rank": 19.14798887104204,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -828,7 +898,7 @@
      "kind": "model"
     }
    ],
-   "rank": 23.356735825466785,
+   "rank": 18.68719782177989,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 2,
@@ -876,7 +946,7 @@
      "kind": "org"
     }
    ],
-   "rank": 22.73604459343219,
+   "rank": 18.190596758773992,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -904,7 +974,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.35233787752374,
+   "rank": 17.88360166496862,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -942,7 +1012,7 @@
      "kind": "model"
     }
    ],
-   "rank": 21.8004444444636,
+   "rank": 17.442044170068527,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -981,7 +1051,7 @@
      "kind": "org"
     }
    ],
-   "rank": 21.113433514546244,
+   "rank": 16.89238221177843,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1013,7 +1083,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 21.109181168913157,
+   "rank": 16.88898000589462,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1041,7 +1111,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 19.537016088407302,
+   "rank": 15.631126165039255,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1069,7 +1139,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.51658626367202,
+   "rank": 14.81470326500026,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1097,7 +1167,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.066350515225952,
+   "rank": 13.654402334170724,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1131,7 +1201,7 @@
      "kind": "org"
     }
    ],
-   "rank": 17.002964010402707,
+   "rank": 13.60368822053282,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1159,7 +1229,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 16.743932833845825,
+   "rank": 13.396443215301861,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1191,7 +1261,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 15.605007678164872,
+   "rank": 12.485214872118508,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1223,7 +1293,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.66210660732378,
+   "rank": 11.730820980401688,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1251,7 +1321,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.92900127695759,
+   "rank": 11.144279931381604,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1285,7 +1355,7 @@
      "kind": "org"
     }
    ],
-   "rank": 12.879833926242865,
+   "rank": 10.304864784613462,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1313,7 +1383,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.111798942331111,
+   "rank": 8.890299849381295,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1347,7 +1417,7 @@
      "kind": "model"
     }
    ],
-   "rank": 10.947519531405597,
+   "rank": 8.758863595918882,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1385,7 +1455,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 10.567597143741855,
+   "rank": 8.454896257835019,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1413,7 +1483,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.36767500851873,
+   "rank": 8.294943064127457,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1447,7 +1517,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 10.157051969903607,
+   "rank": 8.12642831883785,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1475,7 +1545,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.150448488027836,
+   "rank": 8.121145021846043,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1503,7 +1573,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 10.014513937214451,
+   "rank": 8.012386852003885,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1537,7 +1607,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 8.87839387063502,
+   "rank": 7.103402797377782,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1571,7 +1641,7 @@
      "kind": "org"
     }
    ],
-   "rank": 7.868100948272259,
+   "rank": 6.295090204418973,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1603,7 +1673,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 7.728787691059167,
+   "rank": 6.183628807749878,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1637,7 +1707,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.965439367511869,
+   "rank": 5.5728910216291485,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1671,7 +1741,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.705151427113639,
+   "rank": 5.3646405079789545,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1705,7 +1775,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 6.674634151650941,
+   "rank": 5.340224323807729,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1743,7 +1813,7 @@
      "kind": "model"
     }
    ],
-   "rank": 6.287698838511758,
+   "rank": 5.030646102137717,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1775,7 +1845,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.287698838511758,
+   "rank": 5.030646102137717,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1807,7 +1877,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.287698838511758,
+   "rank": 5.030646102137717,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1839,7 +1909,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.287698838511758,
+   "rank": 5.030646102137717,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1871,7 +1941,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.169878742265672,
+   "rank": 4.936380899055224,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1905,7 +1975,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.1506267394399075,
+   "rank": 4.920977805576799,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1933,7 +2003,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.991033502223975,
+   "rank": 4.793290854062772,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1961,7 +2031,7 @@
     "name": "New Models"
    },
    "entities": [],
-   "rank": 5.381648903031464,
+   "rank": 4.305735973117464,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1989,7 +2059,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.24490271148076,
+   "rank": 4.196328427817541,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2017,7 +2087,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 4.793141622735345,
+   "rank": 3.834884564400487,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2045,7 +2115,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.045041086370353,
+   "rank": 3.2363461890856735,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2077,7 +2147,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 4.019048058151212,
+   "rank": 3.2155497531475388,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2098,40 +2168,6 @@
    ]
   },
   {
-   "id": "nvidia-lutnick-stands-embattled-nvidia",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 3.894647392020701,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T20:52:29.000Z",
-   "latestAt": "2026-12-17T20:52:29.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-     "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-17T20:52:29.000Z",
-     "points": null,
-     "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen…"
-    }
-   ]
-  },
-  {
    "id": "global-post-election-report",
    "title": "Global post-election report",
    "category": {
@@ -2139,7 +2175,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.8705326489145344,
+   "rank": 3.0967259220811134,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2171,7 +2207,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.8427393695680427,
+   "rank": 3.074489145797609,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2199,7 +2235,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.7321834820693227,
+   "rank": 2.986035872382646,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2227,7 +2263,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.6389329472189798,
+   "rank": 2.911428221520959,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2259,7 +2295,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.5727993682288006,
+   "rank": 2.8585162357671816,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2297,7 +2333,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.5727993682288006,
+   "rank": 2.8585162357671816,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2340,7 +2376,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.3529643919951306,
+   "rank": 2.6826312268463033,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2368,7 +2404,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.2511207990857307,
+   "rank": 2.601148463937983,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2396,7 +2432,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.902014848543888,
+   "rank": 2.3218366625251,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2428,7 +2464,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.4183922706100764,
+   "rank": 1.9349011398364258,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2456,7 +2492,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.396745111741253,
+   "rank": 1.9175817360000316,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2484,7 +2520,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.316044395220622,
+   "rank": 1.85301491188345,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2512,7 +2548,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0710767600911115,
+   "rank": 1.657021829125394,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2540,7 +2576,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0003742151037174,
+   "rank": 1.6004543166717855,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2568,7 +2604,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.8807739864438469,
+   "rank": 1.5047648697731215,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2596,7 +2632,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 1.6701667350301925,
+   "rank": 1.3362627554675317,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2617,45 +2653,6 @@
    ]
   },
   {
-   "id": "anthropic-openai-cryptography-research-from-openai",
-   "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-   "category": {
-    "id": "policy",
-    "name": "Policy & Regulation"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    },
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.4405670866118023,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-16T20:20:49.000Z",
-   "latestAt": "2026-12-16T20:20:49.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-     "link": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-     "publisher": "EFF",
-     "publisherDomain": "eff.org",
-     "kind": "coverage",
-     "date": "2026-12-16T20:20:49.000Z",
-     "points": null,
-     "summary": "Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure…"
-    }
-   ]
-  },
-  {
    "id": "physicist-artur-ekert-risks",
    "title": "Physicist Artur Ekert on risks to encryption from AI, quantum computers",
    "category": {
@@ -2663,7 +2660,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.4086619827126658,
+   "rank": 1.127038698030322,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2702,7 +2699,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.3232406587100267,
+   "rank": 1.0586950222802562,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2730,7 +2727,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.191296161845058,
+   "rank": 0.9531292046576374,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2762,7 +2759,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1813332589037662,
+   "rank": 0.9451581106000454,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2783,44 +2780,6 @@
    ]
   },
   {
-   "id": "gemini-pushing-frontier-natural-conversations",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "gemini",
-     "name": "Gemini",
-     "kind": "model"
-    }
-   ],
-   "rank": 1.1786205267697287,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-16T20:03:38.000Z",
-   "latestAt": "2026-12-16T20:03:38.000Z",
-   "primary": {
-    "publisher": "Google DeepMind",
-    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-   },
-   "sources": [
-    {
-     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-     "publisher": "Google DeepMind",
-     "publisherDomain": "deepmind.google",
-     "kind": "primary",
-     "date": "2026-12-16T20:03:38.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "pyodide-20261208",
    "title": "re2-pyodide v1.1.20261208",
    "category": {
@@ -2828,7 +2787,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1552631952315824,
+   "rank": 0.9243000403324836,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2856,7 +2815,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 1.0538389124013972,
+   "rank": 0.8431527579663715,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2888,7 +2847,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.0538389124013972,
+   "rank": 0.8431527579663715,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2909,100 +2868,6 @@
      "date": "2026-12-17T00:00:00.000Z",
      "points": null,
      "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "xkcd-3338-internet-friends",
-   "title": "xkcd 3338: Internet Friends",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.9770466458300553,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-16T22:17:40.000Z",
-   "latestAt": "2026-12-16T22:17:40.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "xkcd 3338: Internet Friends",
-     "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-16T22:17:40.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "building-planetary-resilience-against",
-   "title": "Building planetary resilience against disease outbreaks",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7892619207956743,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-16T21:50:44.000Z",
-   "latestAt": "2026-12-16T21:50:44.000Z",
-   "primary": {
-    "publisher": "Google Research",
-    "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-    "title": "Building planetary resilience against disease outbreaks"
-   },
-   "sources": [
-    {
-     "title": "Building planetary resilience against disease outbreaks",
-     "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-     "publisher": "Google Research",
-     "publisherDomain": "research.google",
-     "kind": "primary",
-     "date": "2026-12-16T21:50:44.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "google-google-billion-schools-mode",
-   "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "google",
-     "name": "Google",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.670494634154187,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-16T20:13:58.000Z",
-   "latestAt": "2026-12-16T20:13:58.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-16T20:13:58.000Z",
-     "points": null,
-     "summary": "Alphabet’s Google has agreed to pay US$1 billion and let parents and schools use its online search engine without AI mode to settle claims by the…"
     }
    ]
   }
