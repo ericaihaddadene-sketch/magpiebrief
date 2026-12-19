@@ -11,17 +11,17 @@
   "hadPrimary": false,
   "category": "general"
  },
- "help-improve-open-models": {
-  "id": "help-improve-open-models",
-  "title": "Ask HN: How can one help improve open models?",
-  "firstSeen": "2026-12-19T04:51:10.607Z",
+ "show-news-hacker-news": {
+  "id": "show-news-hacker-news",
+  "title": "Show HN: ML News – Hacker News for machine learning related content",
+  "firstSeen": "2026-12-19T10:36:09.206Z",
   "publishers": [
-   "Hacker News"
+   "mlnews.fyi"
   ],
   "sourceCount": 1,
   "independentCount": 0,
   "hadPrimary": false,
-  "category": "general"
+  "category": "security"
  },
  "openai-chinese-researcher-uses-openai": {
   "id": "openai-chinese-researcher-uses-openai",
@@ -56,6 +56,18 @@
   ],
   "sourceCount": 1,
   "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "help-improve-open-models": {
+  "id": "help-improve-open-models",
+  "title": "Ask HN: How can one help improve open models?",
+  "firstSeen": "2026-12-19T04:51:10.607Z",
+  "publishers": [
+   "Hacker News"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
  },
@@ -95,6 +107,18 @@
   "hadPrimary": false,
   "category": "general"
  },
+ "agent-hierarchies-cheated-more": {
+  "id": "agent-hierarchies-cheated-more",
+  "title": "Agent hierarchies cheated more, until workers could remember",
+  "firstSeen": "2026-12-19T10:36:09.206Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "mistral-show-3090-with-mistral": {
   "id": "mistral-show-3090-with-mistral",
   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
@@ -120,6 +144,18 @@
   "hadPrimary": false,
   "category": "tools"
  },
+ "towards-scalable-weight-sparse": {
+  "id": "towards-scalable-weight-sparse",
+  "title": "Towards Scalable Weight-Sparse Models",
+  "firstSeen": "2026-12-19T10:36:09.206Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "search-open-data-portals": {
   "id": "search-open-data-portals",
   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -131,19 +167,6 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "openai-gpt-live-with-full-duplex": {
-  "id": "openai-gpt-live-with-full-duplex",
-  "title": "GPT‑Live‑1.2 with full-duplex video",
-  "firstSeen": "2026-12-18T19:38:26.913Z",
-  "publishers": [
-   "OpenAI",
-   "TechCrunch"
-  ],
-  "sourceCount": 2,
-  "independentCount": 2,
-  "hadPrimary": true,
-  "category": "models"
  },
  "a16z-star-martin-casado": {
   "id": "a16z-star-martin-casado",
@@ -179,6 +202,19 @@
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": false,
+  "category": "models"
+ },
+ "openai-gpt-introducing-live-with-full": {
+  "id": "openai-gpt-introducing-live-with-full",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "firstSeen": "2026-12-19T10:36:09.206Z",
+  "publishers": [
+   "OpenAI",
+   "TechCrunch"
+  ],
+  "sourceCount": 2,
+  "independentCount": 2,
+  "hadPrimary": true,
   "category": "models"
  },
  "europe-search-data-sharing": {
@@ -341,18 +377,6 @@
  "shrimp-cows-hnau-what": {
   "id": "shrimp-cows-hnau-what",
   "title": "Shrimp, Cows, Hnau: On What We Owe AI",
-  "firstSeen": "2026-12-18T23:30:33.250Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "evil-attractor-states-llms": {
-  "id": "evil-attractor-states-llms",
-  "title": "Evil Attractor States in LLMs",
   "firstSeen": "2026-12-18T23:30:33.250Z",
   "publishers": [
    "LessWrong"
@@ -1202,41 +1226,5 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "china-investment-quadruples-2026": {
-  "id": "china-investment-quadruples-2026",
-  "title": "China’s AI investment quadruples in 2026, overtakes finance as top sector for capital",
-  "firstSeen": "2026-12-16T18:48:56.205Z",
-  "publishers": [
-   "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "business"
- },
- "datasette-0a49": {
-  "id": "datasette-0a49",
-  "title": "datasette 1.0a49",
-  "firstSeen": "2026-12-16T07:56:48.366Z",
-  "publishers": [
-   "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "nvidia-funding-investors-reassess-nvidia-valuation": {
-  "id": "nvidia-funding-investors-reassess-nvidia-valuation",
-  "title": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
-  "firstSeen": "2026-12-16T07:56:48.366Z",
-  "publishers": [
-   "SCMP Tech"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "business"
  }
 }
