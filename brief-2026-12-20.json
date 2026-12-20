@@ -1,9 +1,71 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T19:13:41.922Z",
- "headline": "73 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2186 items read · 75 on-topic · 73 distinct developments · 15 with a primary source · 2 independently corroborated",
+ "generated": "2026-12-20T23:18:45.518Z",
+ "headline": "68 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2186 items read · 69 on-topic · 68 distinct developments · 14 with a primary source · 1 independently corroborated",
  "events": [
+  {
+   "id": "gemini-live-feed-everyone-gemini",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "gemini",
+     "name": "Gemini",
+     "kind": "model"
+    }
+   ],
+   "rank": 148.46338441014018,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-20T19:52:05.000Z",
+   "latestAt": "2026-12-20T19:52:05.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "publisher": "paul.koeck.dev",
+     "publisherDomain": "paul.koeck.dev",
+     "kind": "discussion",
+     "date": "2026-12-20T19:52:05.000Z",
+     "points": 240,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "component-datasette-advent",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 116.1168262021406,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-20T22:50:17.000Z",
+   "latestAt": "2026-12-20T22:50:17.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Web Component (Datasette Advent Day 20)",
+     "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-20T22:50:17.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
   {
    "id": "anthropic-block-anthropic-traffic-from",
    "title": "Block Anthropic traffic from your websites",
@@ -18,7 +80,7 @@
      "kind": "org"
     }
    ],
-   "rank": 137.60101606918084,
+   "rank": 103.67428085083424,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -37,41 +99,91 @@
      "publisherDomain": "github.com",
      "kind": "primary",
      "date": "2026-12-20T12:37:23.000Z",
-     "points": 1157,
+     "points": 1329,
      "summary": ""
     }
    ]
   },
   {
-   "id": "gpt-rozz-games-quits-game",
-   "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "id": "senate-passes-chip-export",
+   "title": "US Senate passes new chip export controls",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "general",
+    "name": "Other"
    },
-   "entities": [
-    {
-     "id": "gpt",
-     "name": "GPT",
-     "kind": "model"
-    }
-   ],
-   "rank": 129.5193375053985,
+   "entities": [],
+   "rank": 101.11688620379327,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-20T17:35:58.000Z",
-   "latestAt": "2026-12-20T17:35:58.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-20T21:05:06.000Z",
+   "latestAt": "2026-12-20T21:05:06.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-     "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-     "publisher": "X",
-     "publisherDomain": "twitter.com",
+     "title": "US Senate passes new chip export controls",
+     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-20T21:05:06.000Z",
+     "points": null,
+     "summary": "The House could take up the bill on Monday."
+    }
+   ]
+  },
+  {
+   "id": "dune-director-says-there",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 90.11903373168451,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-20T21:48:42.000Z",
+   "latestAt": "2026-12-20T21:48:42.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "‘Dune’ director says ‘there’s no AI in the film’",
+     "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-20T21:48:42.000Z",
+     "points": null,
+     "summary": "\"If it replaces human creativity, then there's a problem.\""
+    }
+   ]
+  },
+  {
+   "id": "what-models-when-humanity",
+   "title": "What models do when humanity disappears",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 101.44171874852431,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-20T18:09:31.000Z",
+   "latestAt": "2026-12-20T18:09:31.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "What models do when humanity disappears",
+     "link": "https://octopus-os.si/experiments/silent-earth/",
+     "publisher": "octopus-os.si",
+     "publisherDomain": "octopus-os.si",
      "kind": "discussion",
-     "date": "2026-12-20T17:35:58.000Z",
-     "points": 57,
+     "date": "2026-12-20T18:09:31.000Z",
+     "points": 60,
      "summary": ""
     }
    ]
@@ -84,7 +196,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 88.3589355816173,
+   "rank": 66.57326642532762,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -105,40 +217,6 @@
    ]
   },
   {
-   "id": "nvidia-senate-passes-chip-export",
-   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 84.39312393835594,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-20T17:31:13.000Z",
-   "latestAt": "2026-12-20T17:31:13.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-20T17:31:13.000Z",
-     "points": null,
-     "summary": "US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and…"
-    }
-   ]
-  },
-  {
    "id": "openai-openai-claims-have-solved",
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "category": {
@@ -152,7 +230,7 @@
      "kind": "org"
     }
    ],
-   "rank": 81.72671059185036,
+   "rank": 61.576274572379944,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -173,34 +251,6 @@
    ]
   },
   {
-   "id": "future",
-   "title": "Ask HN: Future of AI?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 102.4044651362981,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-20T14:12:38.000Z",
-   "latestAt": "2026-12-20T14:12:38.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Ask HN: Future of AI?",
-     "link": "https://news.ycombinator.com/item?id=50977135",
-     "publisher": "Hacker News",
-     "publisherDomain": "news.ycombinator.com",
-     "kind": "discussion",
-     "date": "2026-12-20T14:12:38.000Z",
-     "points": 83,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "a16z-martin-casado-been",
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
    "category": {
@@ -208,7 +258,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 80.87898702555759,
+   "rank": 60.93756467323558,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -242,7 +292,7 @@
      "kind": "org"
     }
    ],
-   "rank": 73.72008164886712,
+   "rank": 55.54375009388389,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -270,7 +320,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 48.21829520610603,
+   "rank": 36.329652368503986,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -304,7 +354,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 40.88368077951541,
+   "rank": 30.80345134385,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -325,34 +375,6 @@
    ]
   },
   {
-   "id": "datasette-datasette-advent-calendar",
-   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 31.50309950563207,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T23:56:01.000Z",
-   "latestAt": "2026-12-19T23:56:01.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-19T23:56:01.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "flexes-maths-muscles-hong",
    "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
    "category": {
@@ -360,7 +382,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 30.849274669105856,
+   "rank": 23.24311591188708,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -394,7 +416,7 @@
      "kind": "org"
     }
    ],
-   "rank": 30.188047072748375,
+   "rank": 22.744919768505248,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -422,7 +444,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 27.342263263784066,
+   "rank": 20.600788872676763,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -450,7 +472,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 27.22762080486269,
+   "rank": 20.514412515705175,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -478,7 +500,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 21.016795389176764,
+   "rank": 15.834920482466181,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -506,7 +528,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.133299021073062,
+   "rank": 10.64861040940911,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -534,7 +556,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.187088168832355,
+   "rank": 9.935696126930335,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -562,7 +584,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.186834265916032,
+   "rank": 9.935504826000969,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -596,7 +618,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 12.792701190700603,
+   "rank": 9.638548711142457,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -624,7 +646,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.303751424027713,
+   "rank": 9.270153790232072,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -652,7 +674,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.711037732842817,
+   "rank": 8.070137603928233,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -680,7 +702,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.827516113305083,
+   "rank": 5.897573485120359,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -714,7 +736,7 @@
      "kind": "org"
     }
    ],
-   "rank": 7.363268415027312,
+   "rank": 5.547790121373943,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -748,7 +770,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.439293596146122,
+   "rank": 4.8516293835518765,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -787,7 +809,7 @@
      "kind": "model"
     }
    ],
-   "rank": 6.217074848674104,
+   "rank": 4.68420061380971,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -821,7 +843,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.007276542999706,
+   "rank": 4.526129917198129,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -842,50 +864,6 @@
    ]
   },
   {
-   "id": "google-calls-google-everyone-turn",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "category": {
-    "id": "tools",
-    "name": "Tools & Products"
-   },
-   "entities": [
-    {
-     "id": "google",
-     "name": "Google",
-     "kind": "org"
-    }
-   ],
-   "rank": 5.25140005368179,
-   "deltas": [],
-   "sourceCount": 2,
-   "independentCount": 2,
-   "publishedAt": "2026-12-17T21:52:28.000Z",
-   "latestAt": "2026-12-18T22:19:44.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-18T22:19:44.000Z",
-     "points": null,
-     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-    },
-    {
-     "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-     "link": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-     "publisher": "EFF",
-     "publisherDomain": "eff.org",
-     "kind": "coverage",
-     "date": "2026-12-17T21:52:28.000Z",
-     "points": null,
-     "summary": "Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is…"
-    }
-   ]
-  },
-  {
    "id": "anthropic-anthropic-wants-solve-biology",
    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
    "category": {
@@ -899,7 +877,7 @@
      "kind": "org"
     }
    ],
-   "rank": 5.077447762768324,
+   "rank": 3.8255585634486,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -927,7 +905,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.902246479424634,
+   "rank": 3.6935546904127508,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -961,7 +939,7 @@
      "kind": "model"
     }
    ],
-   "rank": 4.810559325271812,
+   "rank": 3.624473806843729,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1004,7 +982,7 @@
      "kind": "model"
     }
    ],
-   "rank": 4.571832738817334,
+   "rank": 3.4446073503475145,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 2,
@@ -1046,7 +1024,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.536527927016093,
+   "rank": 3.4180072489919593,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1074,7 +1052,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.516917426058794,
+   "rank": 3.4032318887369857,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1095,6 +1073,40 @@
    ]
   },
   {
+   "id": "google-calls-google-everyone-turn",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "category": {
+    "id": "tools",
+    "name": "Tools & Products"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 3.353068978027894,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-18T22:19:44.000Z",
+   "latestAt": "2026-12-18T22:19:44.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-18T22:19:44.000Z",
+     "points": null,
+     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    }
+   ]
+  },
+  {
    "id": "europe-search-data-sharing",
    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
    "category": {
@@ -1102,7 +1114,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.375232517985099,
+   "rank": 3.2964806352101093,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1140,7 +1152,7 @@
      "kind": "model"
     }
    ],
-   "rank": 4.267205245490472,
+   "rank": 3.215088432535338,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1179,7 +1191,7 @@
      "kind": "org"
     }
    ],
-   "rank": 4.1327301593829,
+   "rank": 3.1137693562463404,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1211,7 +1223,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.131897807930737,
+   "rank": 3.113142228332006,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1232,6 +1244,40 @@
    ]
   },
   {
+   "id": "mistral-mistral-architecture-notes",
+   "title": "Mistral 5 Architecture Notes",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "mistral",
+     "name": "Mistral",
+     "kind": "org"
+    }
+   ],
+   "rank": 2.8965043667630215,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-18T14:51:24.000Z",
+   "latestAt": "2026-12-18T14:51:24.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Mistral 5 Architecture Notes",
+     "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+     "publisher": "sebastianraschka.com",
+     "publisherDomain": "sebastianraschka.com",
+     "kind": "discussion",
+     "date": "2026-12-18T14:51:24.000Z",
+     "points": 279,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "ijson-pyodide-post1",
    "title": "ijson-pyodide 3.6.0.post1",
    "category": {
@@ -1239,7 +1285,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.8241632066751516,
+   "rank": 2.881282287253874,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1267,7 +1313,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.624424916391299,
+   "rank": 2.7307912211621637,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1295,7 +1341,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.3405566856893096,
+   "rank": 2.5169131880259026,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1329,7 +1375,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.3281494512146144,
+   "rank": 2.5075650658371464,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1357,7 +1403,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.2774468520926106,
+   "rank": 2.469363636433463,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1389,7 +1435,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.0545143604673286,
+   "rank": 2.3013971024079027,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1421,7 +1467,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.869951499571459,
+   "rank": 2.1623398307266255,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1449,7 +1495,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.7264539245928856,
+   "rank": 2.054222839190294,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1483,7 +1529,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.521090569099267,
+   "rank": 1.8994936169641252,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1511,7 +1557,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.175016516490909,
+   "rank": 1.638747151928819,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1545,7 +1591,7 @@
      "kind": "model"
     }
    ],
-   "rank": 2.1428605682113555,
+   "rank": 1.6145195342251575,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1583,7 +1629,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 2.0684947996763166,
+   "rank": 1.558489296999921,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1611,7 +1657,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0293621670234794,
+   "rank": 1.5290051575365684,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1645,7 +1691,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 1.988134946290011,
+   "rank": 1.49794286902213,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1673,7 +1719,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9868423849126242,
+   "rank": 1.496968999968802,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1701,7 +1747,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 1.9602346416736292,
+   "rank": 1.4769216287780282,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1735,7 +1781,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 1.73785121641984,
+   "rank": 1.3093687840029549,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1769,7 +1815,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.540097117012793,
+   "rank": 1.160372689155645,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1801,7 +1847,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 1.5128280279141513,
+   "rank": 1.139827032717049,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1835,7 +1881,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.3634107085252973,
+   "rank": 1.0272498615825674,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1869,7 +1915,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.3124621112416623,
+   "rank": 0.9888630870177341,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1903,7 +1949,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 1.3064886789905794,
+   "rank": 0.9843624567859709,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1941,7 +1987,7 @@
      "kind": "model"
     }
    ],
-   "rank": 1.2307502048461982,
+   "rank": 0.927297966537509,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1973,7 +2019,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.2307502048461982,
+   "rank": 0.927297966537509,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2005,7 +2051,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.2307502048461982,
+   "rank": 0.927297966537509,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2037,7 +2083,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.2307502048461982,
+   "rank": 0.927297966537509,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2069,7 +2115,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.2076881735189797,
+   "rank": 0.9099220809437091,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2090,40 +2136,6 @@
    ]
   },
   {
-   "id": "openai-openai-reportedly-delays-smart",
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.2039197986285692,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T21:45:45.000Z",
-   "latestAt": "2026-12-17T21:45:45.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-     "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-     "publisher": "Ars Technica AI",
-     "publisherDomain": "arstechnica.com",
-     "kind": "coverage",
-     "date": "2026-12-17T21:45:45.000Z",
-     "points": null,
-     "summary": "OpenAI canceled plans to unveil the gadget this year."
-    }
-   ]
-  },
-  {
    "id": "quoting-gilad-edelman",
    "title": "Quoting Gilad Edelman",
    "category": {
@@ -2131,7 +2143,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1726811190352475,
+   "rank": 0.8835463222321428,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2148,178 +2160,6 @@
      "date": "2026-12-18T00:27:27.000Z",
      "points": null,
      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and…"
-    }
-   ]
-  },
-  {
-   "id": "thinking-machines-launches-real",
-   "title": "Thinking Machines launches its real-time AI model in limited preview",
-   "category": {
-    "id": "models",
-    "name": "New Models"
-   },
-   "entities": [],
-   "rank": 1.0534005619429456,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T01:32:25.000Z",
-   "latestAt": "2026-12-18T01:32:25.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Thinking Machines launches its real-time AI model in limited preview",
-     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-18T01:32:25.000Z",
-     "points": null,
-     "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
-    }
-   ]
-  },
-  {
-   "id": "mountains-grand-canyon",
-   "title": "UK mountains in the Grand Canyon",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.026633948657949,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T22:32:19.000Z",
-   "latestAt": "2026-12-17T22:32:19.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "UK mountains in the Grand Canyon",
-     "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-17T22:32:19.000Z",
-     "points": null,
-     "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim…"
-    }
-   ]
-  },
-  {
-   "id": "adding-segmentation-text-free",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7917737909406544,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T19:24:18.000Z",
-   "latestAt": "2026-12-17T19:24:18.000Z",
-   "primary": {
-    "publisher": "Hugging Face",
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
-   },
-   "sources": [
-    {
-     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-     "publisher": "Hugging Face",
-     "publisherDomain": "huggingface.co",
-     "kind": "primary",
-     "date": "2026-12-17T19:24:18.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "feds-care-about-researchers",
-   "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [],
-   "rank": 0.786685931991472,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T21:19:42.000Z",
-   "latestAt": "2026-12-17T21:19:42.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-     "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-17T21:19:42.000Z",
-     "points": null,
-     "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
-    }
-   ]
-  },
-  {
-   "id": "announces-sidekick-software-2027",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7521753804903669,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T19:18:22.000Z",
-   "latestAt": "2026-12-17T19:18:22.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-     "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-     "publisher": "Ars Technica AI",
-     "publisherDomain": "arstechnica.com",
-     "kind": "coverage",
-     "date": "2026-12-17T19:18:22.000Z",
-     "points": null,
-     "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
-    }
-   ]
-  },
-  {
-   "id": "adapt-model-small-device",
-   "title": "To adapt an AI model to a small device, keep its training notes concise",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7305352408016458,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-17T21:00:00.000Z",
-   "latestAt": "2026-12-17T21:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "To adapt an AI model to a small device, keep its training notes concise",
-     "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-     "publisher": "MIT News AI",
-     "publisherDomain": "news.mit.edu",
-     "kind": "coverage",
-     "date": "2026-12-17T21:00:00.000Z",
-     "points": null,
-     "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited…"
     }
    ]
   }

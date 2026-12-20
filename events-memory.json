@@ -1,4 +1,28 @@
 {
+ "gemini-live-feed-everyone-gemini": {
+  "id": "gemini-live-feed-everyone-gemini",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "firstSeen": "2026-12-20T23:18:45.465Z",
+  "publishers": [
+   "paul.koeck.dev"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "models"
+ },
+ "component-datasette-advent": {
+  "id": "component-datasette-advent",
+  "title": "The Web Component (Datasette Advent Day 20)",
+  "firstSeen": "2026-12-20T23:18:45.465Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "anthropic-block-anthropic-traffic-from": {
   "id": "anthropic-block-anthropic-traffic-from",
   "title": "Block Anthropic traffic from your websites",
@@ -11,22 +35,10 @@
   "hadPrimary": true,
   "category": "general"
  },
- "gpt-rozz-games-quits-game": {
-  "id": "gpt-rozz-games-quits-game",
-  "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-  "firstSeen": "2026-12-20T19:13:41.874Z",
-  "publishers": [
-   "X"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "models"
- },
- "timoth-chalamet-closes-with": {
-  "id": "timoth-chalamet-closes-with",
-  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-  "firstSeen": "2026-12-20T19:13:41.874Z",
+ "senate-passes-chip-export": {
+  "id": "senate-passes-chip-export",
+  "title": "US Senate passes new chip export controls",
+  "firstSeen": "2026-12-20T23:18:45.465Z",
   "publishers": [
    "TechCrunch"
   ],
@@ -35,12 +47,36 @@
   "hadPrimary": false,
   "category": "general"
  },
- "nvidia-senate-passes-chip-export": {
-  "id": "nvidia-senate-passes-chip-export",
-  "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+ "dune-director-says-there": {
+  "id": "dune-director-says-there",
+  "title": "‘Dune’ director says ‘there’s no AI in the film’",
+  "firstSeen": "2026-12-20T23:18:45.465Z",
+  "publishers": [
+   "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "what-models-when-humanity": {
+  "id": "what-models-when-humanity",
+  "title": "What models do when humanity disappears",
+  "firstSeen": "2026-12-20T23:18:45.465Z",
+  "publishers": [
+   "octopus-os.si"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "timoth-chalamet-closes-with": {
+  "id": "timoth-chalamet-closes-with",
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
   "firstSeen": "2026-12-20T19:13:41.874Z",
   "publishers": [
-   "SCMP Tech"
+   "TechCrunch"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -56,18 +92,6 @@
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "future": {
-  "id": "future",
-  "title": "Ask HN: Future of AI?",
-  "firstSeen": "2026-12-20T19:13:41.874Z",
-  "publishers": [
-   "Hacker News"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
  },
@@ -113,18 +137,6 @@
   "firstSeen": "2026-12-20T14:17:16.503Z",
   "publishers": [
    "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "datasette-datasette-advent-calendar": {
-  "id": "datasette-datasette-advent-calendar",
-  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-  "firstSeen": "2026-12-20T01:46:42.550Z",
-  "publishers": [
-   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -323,19 +335,6 @@
   "hadPrimary": false,
   "category": "general"
  },
- "google-calls-google-everyone-turn": {
-  "id": "google-calls-google-everyone-turn",
-  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-  "firstSeen": "2026-12-18T23:30:33.250Z",
-  "publishers": [
-   "TechCrunch",
-   "EFF"
-  ],
-  "sourceCount": 2,
-  "independentCount": 2,
-  "hadPrimary": false,
-  "category": "tools"
- },
  "anthropic-anthropic-wants-solve-biology": {
   "id": "anthropic-anthropic-wants-solve-biology",
   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -409,6 +408,18 @@
   "hadPrimary": false,
   "category": "general"
  },
+ "google-calls-google-everyone-turn": {
+  "id": "google-calls-google-everyone-turn",
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "firstSeen": "2026-12-18T23:30:33.250Z",
+  "publishers": [
+   "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "tools"
+ },
  "europe-search-data-sharing": {
   "id": "europe-search-data-sharing",
   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -454,6 +465,18 @@
   ],
   "sourceCount": 1,
   "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "mistral-mistral-architecture-notes": {
+  "id": "mistral-mistral-architecture-notes",
+  "title": "Mistral 5 Architecture Notes",
+  "firstSeen": "2026-12-20T23:18:45.465Z",
+  "publishers": [
+   "sebastianraschka.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
  },
@@ -781,96 +804,12 @@
   "hadPrimary": false,
   "category": "general"
  },
- "openai-openai-reportedly-delays-smart": {
-  "id": "openai-openai-reportedly-delays-smart",
-  "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-  "firstSeen": "2026-12-17T22:43:24.815Z",
-  "publishers": [
-   "Ars Technica AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "quoting-gilad-edelman": {
   "id": "quoting-gilad-edelman",
   "title": "Quoting Gilad Edelman",
   "firstSeen": "2026-12-18T02:01:58.842Z",
   "publishers": [
    "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "thinking-machines-launches-real": {
-  "id": "thinking-machines-launches-real",
-  "title": "Thinking Machines launches its real-time AI model in limited preview",
-  "firstSeen": "2026-12-18T02:01:58.842Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "models"
- },
- "mountains-grand-canyon": {
-  "id": "mountains-grand-canyon",
-  "title": "UK mountains in the Grand Canyon",
-  "firstSeen": "2026-12-18T02:01:58.842Z",
-  "publishers": [
-   "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "adding-segmentation-text-free": {
-  "id": "adding-segmentation-text-free",
-  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-  "firstSeen": "2026-12-17T22:43:24.815Z",
-  "publishers": [
-   "Hugging Face"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "feds-care-about-researchers": {
-  "id": "feds-care-about-researchers",
-  "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-  "firstSeen": "2026-12-17T22:43:24.815Z",
-  "publishers": [
-   "Wired AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "research"
- },
- "announces-sidekick-software-2027": {
-  "id": "announces-sidekick-software-2027",
-  "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-  "firstSeen": "2026-12-17T22:43:24.815Z",
-  "publishers": [
-   "Ars Technica AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "adapt-model-small-device": {
-  "id": "adapt-model-small-device",
-  "title": "To adapt an AI model to a small device, keep its training notes concise",
-  "firstSeen": "2026-12-17T22:43:24.815Z",
-  "publishers": [
-   "MIT News AI"
   ],
   "sourceCount": 1,
   "independentCount": 1,
