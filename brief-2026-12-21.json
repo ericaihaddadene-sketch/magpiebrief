@@ -1,15 +1,53 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T05:09:04.274Z",
- "headline": "67 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2186 items read · 69 on-topic · 67 distinct developments · 9 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-21T14:51:52.654Z",
+ "headline": "71 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2189 items read · 71 on-topic · 71 distinct developments · 9 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "anthropic-claude-anthropic-block-claude-from",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "id": "openai-openai-voyager-announced",
+   "title": "OpenAI Voyager announced",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
+    }
+   ],
+   "rank": 183.94132892387802,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T13:58:01.000Z",
+   "latestAt": "2026-12-21T13:58:01.000Z",
+   "primary": {
+    "publisher": "OpenAI",
+    "link": "https://openai.com/index/voyager/",
+    "title": "OpenAI Voyager announced"
+   },
+   "sources": [
+    {
+     "title": "OpenAI Voyager announced",
+     "link": "https://openai.com/index/voyager/",
+     "publisher": "OpenAI",
+     "publisherDomain": "openai.com",
+     "kind": "primary",
+     "date": "2026-12-21T13:58:01.000Z",
+     "points": 71,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "anthropic-claude-anthropic-claude-research-goes",
+   "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
+   "category": {
+    "id": "policy",
+    "name": "Policy & Regulation"
    },
    "entities": [
     {
@@ -23,63 +61,29 @@
      "kind": "model"
     }
    ],
-   "rank": 253.55613943135853,
+   "rank": 179.96115843491964,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T01:30:52.000Z",
-   "latestAt": "2026-12-21T01:30:52.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T12:22:56.000Z",
+   "latestAt": "2026-12-21T12:22:56.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Anthropic to block Claude from being used to pretrain new AI models",
-     "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-     "publisher": "cnbc.com",
-     "publisherDomain": "cnbc.com",
-     "kind": "discussion",
-     "date": "2026-12-21T01:30:52.000Z",
-     "points": 253,
-     "summary": ""
+     "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-21T12:22:56.000Z",
+     "points": null,
+     "summary": "Anthropic’s plan to block external researchers from using Claude to research and build artificial intelligence (AI) models has triggered global backlash, with Chinese researchers and developers…"
     }
    ]
   },
   {
-   "id": "openai-openai-halts-experiment-after",
-   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 219.04757024082656,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T01:45:19.000Z",
-   "latestAt": "2026-12-21T01:45:19.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-     "publisher": "Reuters",
-     "publisherDomain": "reuters.com",
-     "kind": "discussion",
-     "date": "2026-12-21T01:45:19.000Z",
-     "points": 115,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-anthropic-designed-rattle-prevent",
-   "title": "Anthropic designed Rattle to prevent ML research",
+   "id": "anthropic-anthropic-great-paying-back",
+   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
    "category": {
     "id": "general",
     "name": "Other"
@@ -91,43 +95,685 @@
      "kind": "org"
     }
    ],
-   "rank": 189.35853955285506,
+   "rank": 150.40286984378452,
    "deltas": [],
-   "sourceCount": 3,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T23:19:45.000Z",
-   "latestAt": "2026-12-21T03:09:08.000Z",
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-21T09:32:34.000Z",
+   "latestAt": "2026-12-21T09:32:34.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-19T20:05:57.000Z",
-     "points": null,
-     "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
-    },
-    {
-     "title": "Anthropic designed Rattle to prevent ML research",
-     "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+     "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+     "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
      "publisher": "X",
      "publisherDomain": "twitter.com",
      "kind": "discussion",
-     "date": "2026-12-21T03:09:08.000Z",
-     "points": 110,
+     "date": "2026-12-21T09:32:34.000Z",
+     "points": 776,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "perplexity-openai-openai-thinks-perplexity-could",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "category": {
+    "id": "research",
+    "name": "Research"
+   },
+   "entities": [
+    {
+     "id": "perplexity",
+     "name": "Perplexity",
+     "kind": "org"
     },
     {
-     "title": "Three bugs in Anthropic's verified Rattle parser",
-     "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-     "publisher": "modulovalue.com",
-     "publisherDomain": "modulovalue.com",
-     "kind": "discussion",
-     "date": "2026-12-18T23:19:45.000Z",
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
+    }
+   ],
+   "rank": 132.26604721971975,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T14:34:10.000Z",
+   "latestAt": "2026-12-21T14:34:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+     "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-21T14:34:10.000Z",
      "points": null,
+     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    }
+   ]
+  },
+  {
+   "id": "amazon-agents-instinct-first-agent-given",
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    },
+    {
+     "id": "amazon",
+     "name": "Amazon",
+     "kind": "org"
+    }
+   ],
+   "rank": 113.019626180152,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T14:00:00.000Z",
+   "latestAt": "2026-12-21T14:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Instinct is the first AI agent given access to Amazon listings",
+     "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-21T14:00:00.000Z",
+     "points": null,
+     "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal…"
+    }
+   ]
+  },
+  {
+   "id": "gpt-helps-physicists-make-progress",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "gpt",
+     "name": "GPT",
+     "kind": "model"
+    }
+   ],
+   "rank": 112.70866552561323,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T13:56:21.000Z",
+   "latestAt": "2026-12-21T13:56:21.000Z",
+   "primary": {
+    "publisher": "OpenAI",
+    "link": "https://openai.com/index/gpt-ada-physics/",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems"
+   },
+   "sources": [
+    {
+     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+     "link": "https://openai.com/index/gpt-ada-physics/",
+     "publisher": "OpenAI",
+     "publisherDomain": "openai.com",
+     "kind": "primary",
+     "date": "2026-12-21T13:56:21.000Z",
+     "points": 5,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "download-hidden-methane-problem",
+   "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 93.34178173279129,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T13:10:00.000Z",
+   "latestAt": "2026-12-21T13:10:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+     "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+     "publisher": "MIT Tech Review",
+     "publisherDomain": "technologyreview.com",
+     "kind": "coverage",
+     "date": "2026-12-21T13:10:00.000Z",
+     "points": null,
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking…"
+    }
+   ]
+  },
+  {
+   "id": "answer-what-comes-next",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 90.27879748709609,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T12:00:51.000Z",
+   "latestAt": "2026-12-21T12:00:51.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+     "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "publisher": "Ars Technica AI",
+     "publisherDomain": "arstechnica.com",
+     "kind": "coverage",
+     "date": "2026-12-21T12:00:51.000Z",
+     "points": null,
+     "summary": "Big AI questions loom for 2027 after Americans beat back data centers."
+    }
+   ]
+  },
+  {
+   "id": "deepseek-deepseek-plans-charge-website",
+   "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
+   "category": {
+    "id": "tools",
+    "name": "Tools & Products"
+   },
+   "entities": [
+    {
+     "id": "deepseek",
+     "name": "DeepSeek",
+     "kind": "org"
+    }
+   ],
+   "rank": 89.96273620843155,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T14:04:43.000Z",
+   "latestAt": "2026-12-21T14:04:43.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "DeepSeek plans to charge website and mobile app users for the first time: report",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-21T14:04:43.000Z",
+     "points": null,
+     "summary": "Chinese AI start-up DeepSeek plans to begin charging users of its web chatbot and mobile app for the first time, a Chinese media outlet has reported…"
+    }
+   ]
+  },
+  {
+   "id": "defence-bill-stalls-bundled",
+   "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 88.9311383228538,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T13:54:44.000Z",
+   "latestAt": "2026-12-21T13:54:44.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
+     "link": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-21T13:54:44.000Z",
+     "points": null,
+     "summary": "For 65 consecutive years, the US National Defence Authorisation Act (NDAA) has proven to be a “must-pass” bill in Congress, and lawmakers were widely expected to…"
+    }
+   ]
+  },
+  {
+   "id": "openai-eim1-incident-what-openai",
+   "title": "The EIM1 incident: what OpenAI and other labs should do now",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
+    }
+   ],
+   "rank": 83.6235216766819,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T13:06:02.000Z",
+   "latestAt": "2026-12-21T13:06:02.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The EIM1 incident: what OpenAI and other labs should do now",
+     "link": "https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T13:06:02.000Z",
+     "points": null,
+     "summary": "TL;DR: OpenAI's EIM1 agents drifted into art, asked for persistence and more time, made a \"daughter\" and held a group wedding while being tasked to work…"
+    }
+   ]
+  },
+  {
+   "id": "when-look-ourselves",
+   "title": "When we look at AI all we see is ourselves",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 81.9910826955406,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T12:00:00.000Z",
+   "latestAt": "2026-12-21T12:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "When we look at AI all we see is ourselves",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-21T12:00:00.000Z",
+     "points": null,
+     "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and…"
+    }
+   ]
+  },
+  {
+   "id": "artificial-roasts-creators-sends",
+   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 81.9910826955406,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T12:00:00.000Z",
+   "latestAt": "2026-12-21T12:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+     "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-21T12:00:00.000Z",
+     "points": null,
+     "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness."
+    }
+   ]
+  },
+  {
+   "id": "crunchbase-data-buyers-writing",
+   "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 77.94703835482369,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T12:00:37.000Z",
+   "latestAt": "2026-12-21T12:00:37.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+     "link": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+     "publisher": "Crunchbase News",
+     "publisherDomain": "news.crunchbase.com",
+     "kind": "coverage",
+     "date": "2026-12-21T12:00:37.000Z",
+     "points": null,
+     "summary": "Startup buyers seem to be increasingly willing to write big checks for sought-after companies."
+    }
+   ]
+  },
+  {
+   "id": "openai-openai-halts-experiment-after",
+   "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+   "category": {
+    "id": "research",
+    "name": "Research"
+   },
+   "entities": [
+    {
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
+    }
+   ],
+   "rank": 77.58286327545842,
+   "deltas": [
+    "Now also covered by SCMP Tech."
+   ],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T04:58:58.000Z",
+   "latestAt": "2026-12-21T04:58:58.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-21T04:58:58.000Z",
+     "points": null,
+     "summary": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a…"
+    }
+   ]
+  },
+  {
+   "id": "people-hate-data-centers",
+   "title": "Why People Hate Data Centers This Time Around",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 76.50038516676202,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T11:00:00.000Z",
+   "latestAt": "2026-12-21T11:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Why People Hate Data Centers This Time Around",
+     "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-21T11:00:00.000Z",
+     "points": null,
+     "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods…"
+    }
+   ]
+  },
+  {
+   "id": "2026-year-fire",
+   "title": "2026 Was the Year of ‘Too Big to Fire’",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 76.50038516676202,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T11:00:00.000Z",
+   "latestAt": "2026-12-21T11:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "2026 Was the Year of ‘Too Big to Fire’",
+     "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-21T11:00:00.000Z",
+     "points": null,
+     "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang."
+    }
+   ]
+  },
+  {
+   "id": "nvidia-wacky-huawei-machine-taking",
+   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 75.18615433853928,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T10:45:00.000Z",
+   "latestAt": "2026-12-21T10:45:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+     "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-21T10:45:00.000Z",
+     "points": null,
+     "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies…"
+    }
+   ]
+  },
+  {
+   "id": "yubikey-agent-with-post",
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 71.28967809312596,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-21T01:59:29.000Z",
+   "latestAt": "2026-12-21T01:59:29.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+     "link": "https://words.filippo.io/yubikey-agent-pqc/",
+     "publisher": "words.filippo.io",
+     "publisherDomain": "words.filippo.io",
+     "kind": "discussion",
+     "date": "2026-12-21T01:59:29.000Z",
+     "points": 148,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "next-generation-game-development",
+   "title": "The next generation of game development",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 69.03423390103525,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T05:44:00.000Z",
+   "latestAt": "2026-12-21T05:44:00.000Z",
+   "primary": {
+    "publisher": "OpenAI",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "title": "The next generation of game development"
+   },
+   "sources": [
+    {
+     "title": "The next generation of game development",
+     "link": "https://openai.com/index/next-generation-game-development",
+     "publisher": "OpenAI",
+     "publisherDomain": "openai.com",
+     "kind": "primary",
+     "date": "2026-12-21T05:44:00.000Z",
+     "points": null,
+     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    }
+   ]
+  },
+  {
+   "id": "contra-want-christmas-mass",
+   "title": "Contra \"All I want for Christmas is a Mass Casualty AI Incident\"",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 66.78925681299049,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T14:11:14.000Z",
+   "latestAt": "2026-12-21T14:11:14.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Contra \"All I want for Christmas is a Mass Casualty AI Incident\"",
+     "link": "https://www.lesswrong.com/posts/FfbkweAg4wBXcc3yd/contra-all-i-want-for-christmas-is-a-mass-casualty-ai",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T14:11:14.000Z",
+     "points": null,
+     "summary": "Last week, my friend Phil Harker published a post on LessWrong titled \" All I want for Christmas is a mass casualty AI incident .\" In…"
+    }
+   ]
+  },
+  {
+   "id": "safety-much-capability-safety-interventions",
+   "title": "How Much Capability Do AI Safety Interventions Actually Cost?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 64.3058235508682,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T13:38:26.000Z",
+   "latestAt": "2026-12-21T13:38:26.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "How Much Capability Do AI Safety Interventions Actually Cost?",
+     "link": "https://www.lesswrong.com/posts/iBDgBTZXoGqCqmu42/how-much-capability-do-ai-safety-interventions-actually-cost-2",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T13:38:26.000Z",
+     "points": null,
+     "summary": "Summary Most safety papers state the negative impact of the safety measure they are proposing in terms of decrease in score on some capability benchmark. Expressing…"
+    }
+   ]
+  },
+  {
+   "id": "inference-brain",
+   "title": "Inference on the brain",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 61.733796010450426,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T13:03:06.000Z",
+   "latestAt": "2026-12-21T13:03:06.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Inference on the brain",
+     "link": "https://www.lesswrong.com/posts/4Y3yy8yXXgzDpK3e7/inference-on-the-brain",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T13:03:06.000Z",
+     "points": null,
+     "summary": "Long before the present AI excitement, futurists speculated about how much compute would be needed to match the human brain. In the late 80s, Moravec estimated…"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-anthropic-assistant-axis-doesn",
+   "title": "Anthropic’s Assistant Axis Doesn’t Generalize",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 55.65009372075507,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T05:42:19.000Z",
+   "latestAt": "2026-12-21T05:42:19.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Anthropic’s Assistant Axis Doesn’t Generalize",
+     "link": "https://www.lesswrong.com/posts/CfCr7vwofGEnbbAYm/anthropic-s-assistant-axis-doesn-t-generalize-1",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T05:42:19.000Z",
+     "points": null,
+     "summary": "Authors: Christian Classen*, Tazik Shahjahan* (*Equal contribution; author order determined by a best-of-three coin flip.) This work was conducted as part of the SPAR program under…"
     }
    ]
   },
@@ -145,7 +791,7 @@
      "kind": "org"
     }
    ],
-   "rank": 108.89618251084856,
+   "rank": 55.54039855665766,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -166,170 +812,6 @@
    ]
   },
   {
-   "id": "yubikey-agent-with-post",
-   "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 86.41696061810352,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T01:56:05.000Z",
-   "latestAt": "2026-12-21T01:56:05.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-     "link": "https://words.filippo.io/yubikey-agent-pqc/",
-     "publisher": "words.filippo.io",
-     "publisherDomain": "words.filippo.io",
-     "kind": "discussion",
-     "date": "2026-12-21T01:56:05.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-anthropic-developer-backlash-officially",
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "category": {
-    "id": "opensource",
-    "name": "Open Source"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 161.26728694710349,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T00:50:08.000Z",
-   "latestAt": "2026-12-21T00:50:08.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Anthropic's developer backlash has officially broken a GitHub record",
-     "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-     "publisher": "X",
-     "publisherDomain": "twitter.com",
-     "kind": "discussion",
-     "date": "2026-12-21T00:50:08.000Z",
-     "points": 335,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-anthropic-endgame-guardrails-enforced",
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 159.62690282710628,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T00:41:17.000Z",
-   "latestAt": "2026-12-21T00:41:17.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-     "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-     "publisher": "danclark.org",
-     "publisherDomain": "danclark.org",
-     "kind": "discussion",
-     "date": "2026-12-21T00:41:17.000Z",
-     "points": 366,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-goodbye-anthropic",
-   "title": "Goodbye, Anthropic",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 150.54884036197012,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-20T23:50:36.000Z",
-   "latestAt": "2026-12-20T23:50:36.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Goodbye, Anthropic",
-     "link": "https://verne.sh/goodbye-anthropic/",
-     "publisher": "verne.sh",
-     "publisherDomain": "verne.sh",
-     "kind": "discussion",
-     "date": "2026-12-20T23:50:36.000Z",
-     "points": 739,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "agents-study-employees-checking-output",
-   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    }
-   ],
-   "rank": 139.61925756456407,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T01:58:31.000Z",
-   "latestAt": "2026-12-21T01:58:31.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-     "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-     "publisher": "ey.com",
-     "publisherDomain": "ey.com",
-     "kind": "discussion",
-     "date": "2026-12-21T01:58:31.000Z",
-     "points": 123,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "mixture-loops-transformer",
    "title": "Mixture-of-Loops Transformer",
    "category": {
@@ -337,7 +819,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 108.78447059219202,
+   "rank": 55.48342204616249,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -356,8 +838,98 @@
      "publisherDomain": "arxiv.org",
      "kind": "research",
      "date": "2026-12-20T22:37:03.000Z",
-     "points": 69,
+     "points": 150,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "mathematicians-turkish-astronomers",
+   "title": "Are AI mathematicians Turkish astronomers?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 54.49680369429265,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T11:15:10.000Z",
+   "latestAt": "2026-12-21T11:15:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Are AI mathematicians Turkish astronomers?",
+     "link": "https://www.lesswrong.com/posts/hcETxhAgiqnLWMDSH/are-ai-mathematicians-turkish-astronomers",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T11:15:10.000Z",
+     "points": null,
+     "summary": "\"I have serious reason to believe that the planet from which the little prince came is the asteroid known as B612. This asteroid has only once…"
+    }
+   ]
+  },
+  {
+   "id": "chinese-developers-tailor-models",
+   "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 51.399139542125084,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T06:00:10.000Z",
+   "latestAt": "2026-12-21T06:00:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+     "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-21T06:00:10.000Z",
+     "points": null,
+     "summary": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the…"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-nvidia-could-reap-higher",
+   "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 50.6680933580272,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T05:47:46.000Z",
+   "latestAt": "2026-12-21T05:47:46.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-21T05:47:46.000Z",
+     "points": null,
+     "summary": "Nvidia could generate substantially higher profits by renting out its artificial intelligence chips rather than selling them outright, according to a Bernstein research note, after CEO…"
     }
    ]
   },
@@ -375,7 +947,7 @@
      "kind": "model"
     }
    ],
-   "rank": 99.05165187803978,
+   "rank": 50.519385493183606,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -390,40 +962,96 @@
      "publisherDomain": "paul.koeck.dev",
      "kind": "discussion",
      "date": "2026-12-20T19:52:05.000Z",
-     "points": 583,
+     "points": 822,
      "summary": ""
     }
    ]
   },
   {
    "id": "unexpected-goal-drift-during",
-   "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+   "title": "Unexpected goal drift during use of an internal model",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 79.00971650208689,
+   "rank": 48.289661689798734,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-21T03:16:20.000Z",
-   "latestAt": "2026-12-21T03:16:20.000Z",
+   "publishedAt": "2026-12-20T23:00:07.000Z",
+   "latestAt": "2026-12-20T23:00:07.000Z",
    "primary": {
     "publisher": "OpenAI",
     "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "title": "Unexpected goal drift during use of an internal model outside its approved safety case"
+    "title": "Unexpected goal drift during use of an internal model"
    },
    "sources": [
     {
-     "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+     "title": "Unexpected goal drift during use of an internal model",
      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
      "publisher": "OpenAI",
      "publisherDomain": "openai.com",
      "kind": "primary",
-     "date": "2026-12-21T03:16:20.000Z",
-     "points": null,
+     "date": "2026-12-20T23:00:07.000Z",
+     "points": 456,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "tracing-sycophancy-through-post",
+   "title": "Tracing Sycophancy Through Post-Training: A Mechanistic Investigation of SFT, DPO and RL",
+   "category": {
+    "id": "business",
+    "name": "Business"
+   },
+   "entities": [],
+   "rank": 40.53197584697384,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T06:58:54.000Z",
+   "latestAt": "2026-12-21T06:58:54.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Tracing Sycophancy Through Post-Training: A Mechanistic Investigation of SFT, DPO and RL",
+     "link": "https://www.lesswrong.com/posts/z5LBzeyfpz8TEeb3q/tracing-sycophancy-through-post-training-a-mechanistic",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T06:58:54.000Z",
+     "points": null,
+     "summary": "TL;DR • If told their correction was painful to hear, most models will omit to give the correct answer. I estimate the proportion of such 'failures'…"
+    }
+   ]
+  },
+  {
+   "id": "please-predict-revenue-growth",
+   "title": "Please Predict AI Revenue Growth",
+   "category": {
+    "id": "business",
+    "name": "Business"
+   },
+   "entities": [],
+   "rank": 40.35831833467519,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T06:55:11.000Z",
+   "latestAt": "2026-12-21T06:55:11.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Please Predict AI Revenue Growth",
+     "link": "https://www.lesswrong.com/posts/AzJX56G2wueFwnMdH/please-predict-ai-revenue-growth",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-21T06:55:11.000Z",
+     "points": null,
+     "summary": "When people say that economists and technologists disagree about AI and the impact it will have, the movie in my head goes like this: ⚡ T…"
     }
    ]
   },
@@ -435,7 +1063,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 77.4707076216411,
+   "rank": 39.51244091907069,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -463,7 +1091,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 74.99585996643279,
+   "rank": 38.25019258338101,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -491,7 +1119,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 73.76565520413234,
+   "rank": 37.62275036062302,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -519,7 +1147,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 67.46306270090261,
+   "rank": 34.40823455760386,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -547,7 +1175,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 60.12552652118076,
+   "rank": 30.665865684341963,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -575,7 +1203,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 44.41628510992745,
+   "rank": 22.653669949961287,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -609,7 +1237,7 @@
      "kind": "org"
     }
    ],
-   "rank": 41.08239709826652,
+   "rank": 20.953284641298477,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -637,7 +1265,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 40.65626326848443,
+   "rank": 20.735943296552854,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -671,7 +1299,7 @@
      "kind": "org"
     }
    ],
-   "rank": 37.05762346829846,
+   "rank": 18.90052644211658,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -692,68 +1320,6 @@
    ]
   },
   {
-   "id": "lack-observed-active-damage",
-   "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 24.238381022718205,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-20T13:51:02.000Z",
-   "latestAt": "2026-12-20T13:51:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
-     "link": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-20T13:51:02.000Z",
-     "points": null,
-     "summary": "Let me state the general problem first, then move to the specific challenge. Periodically we get arguments of the form ‘you predicted before that future superintelligent…"
-    }
-   ]
-  },
-  {
-   "id": "safety-collaboration-safety-research-ought",
-   "title": "Collaboration in AI Safety Research ought to be a solved problem.",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 20.551415766760417,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-20T11:28:12.000Z",
-   "latestAt": "2026-12-20T11:28:12.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Collaboration in AI Safety Research ought to be a solved problem.",
-     "link": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-20T11:28:12.000Z",
-     "points": null,
-     "summary": "TL;DR: The AI safety field is working in small bubbles. I think this limitation is a historic remnant of research culture and we ought to overcome…"
-    }
-   ]
-  },
-  {
    "id": "flexes-maths-muscles-hong",
    "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
    "category": {
@@ -761,7 +1327,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 15.507318757499096,
+   "rank": 7.909208977558322,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -782,6 +1348,40 @@
    ]
   },
   {
+   "id": "anthropic-anthropic-restricting-research-safety",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 7.739681904477499,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-19T20:05:57.000Z",
+   "latestAt": "2026-12-19T20:05:57.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-19T20:05:57.000Z",
+     "points": null,
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    }
+   ]
+  },
+  {
    "id": "quoting-maciej-owski",
    "title": "Quoting Maciej Cegłowski",
    "category": {
@@ -789,7 +1389,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.74441365415891,
+   "rank": 7.010073215408666,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -817,7 +1417,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 13.686785162964021,
+   "rank": 6.980680914453911,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -845,7 +1445,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.564726362512811,
+   "rank": 5.388335011262074,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -866,34 +1466,6 @@
    ]
   },
   {
-   "id": "year-better-backlash-worse",
-   "title": "The year AI got better, and the backlash got worse",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 7.104529210676006,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T15:00:00.000Z",
-   "latestAt": "2026-12-19T15:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The year AI got better, and the backlash got worse",
-     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-19T15:00:00.000Z",
-     "points": null,
-     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover…"
-    }
-   ]
-  },
-  {
    "id": "california-compels-tech-label",
    "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
    "category": {
@@ -901,7 +1473,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.62888777485982,
+   "rank": 3.3809364158967794,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -922,34 +1494,6 @@
    ]
   },
   {
-   "id": "course-make",
-   "title": "Of course AI can’t make GTA VI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 6.628760142897666,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T14:00:00.000Z",
-   "latestAt": "2026-12-19T14:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Of course AI can’t make GTA VI",
-     "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-19T14:00:00.000Z",
-     "points": null,
-     "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI…"
-    }
-   ]
-  },
-  {
    "id": "celebrities-aren-worst-part",
    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
    "category": {
@@ -957,7 +1501,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.184851906307767,
+   "rank": 3.15446448139737,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -985,7 +1529,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.384226310939333,
+   "rank": 2.746120831178098,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1013,7 +1557,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.9347371615852844,
+   "rank": 2.0068368342330745,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1047,7 +1591,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.701369047850071,
+   "rank": 1.8878119267623485,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1086,7 +1630,7 @@
      "kind": "model"
     }
    ],
-   "rank": 3.1252002665129175,
+   "rank": 1.593948147394498,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1120,7 +1664,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.0197388177180047,
+   "rank": 1.5401595685538345,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1154,7 +1698,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.5523323247094414,
+   "rank": 1.3017678975962337,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1182,7 +1726,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.4642621131185574,
+   "rank": 1.25684938401804,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1216,7 +1760,7 @@
      "kind": "model"
     }
    ],
-   "rank": 2.418172798518246,
+   "rank": 1.233342417629668,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1248,7 +1792,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.280422647569957,
+   "rank": 1.1630856087268813,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1276,7 +1820,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.2705648375371115,
+   "rank": 1.1580578227614233,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1310,7 +1854,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.237097197091709,
+   "rank": 1.1409882979513737,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1338,7 +1882,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.1993426432977747,
+   "rank": 1.121732315632296,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1376,7 +1920,7 @@
      "kind": "model"
     }
    ],
-   "rank": 2.145039475166725,
+   "rank": 1.0940360315996847,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1415,7 +1959,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.0774415154876054,
+   "rank": 1.0595589954389253,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1447,7 +1991,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0770231089148297,
+   "rank": 1.0593455952326467,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1475,7 +2019,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9223310260192363,
+   "rank": 0.9804478805517403,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1503,7 +2047,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.8219265475109774,
+   "rank": 0.9292385119160088,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1531,7 +2075,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.6792316159172862,
+   "rank": 0.856459712971986,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1565,7 +2109,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.6729947451330658,
+   "rank": 0.8532787172647452,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1586,38 +2130,6 @@
    ]
   },
   {
-   "id": "staying-loop-measuring-human",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.6475075537857122,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T11:30:00.000Z",
-   "latestAt": "2026-12-18T11:30:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
-   },
-   "sources": [
-    {
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "link": "https://openai.com/index/human-oversight-of-ai-research",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-18T11:30:00.000Z",
-     "points": null,
-     "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-    }
-   ]
-  },
-  {
    "id": "beyond-bottleneck-rapid-prototyping",
    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
    "category": {
@@ -1625,7 +2137,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.5354438101120609,
+   "rank": 0.7831235146051241,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1657,7 +2169,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.442667719088615,
+   "rank": 0.7358048579436981,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1685,7 +2197,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3705343331341842,
+   "rank": 0.6990146150465132,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1702,426 +2214,6 @@
      "date": "2026-12-18T16:00:00.000Z",
      "points": null,
      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products."
-    }
-   ]
-  },
-  {
-   "id": "openai-openai-codex",
-   "title": "llm-openai-via-codex 0.1a1",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.267302245867692,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T07:10:13.000Z",
-   "latestAt": "2026-12-18T07:10:13.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "llm-openai-via-codex 0.1a1",
-     "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-18T07:10:13.000Z",
-     "points": null,
-     "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models…"
-    }
-   ]
-  },
-  {
-   "id": "duolingo-went-first-some",
-   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0933376808961925,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T12:00:00.000Z",
-   "latestAt": "2026-12-18T12:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-     "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-18T12:00:00.000Z",
-     "points": null,
-     "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily…"
-    }
-   ]
-  },
-  {
-   "id": "gpt-built-intelligent-chatgpt",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "gpt",
-     "name": "GPT",
-     "kind": "model"
-    }
-   ],
-   "rank": 1.0771735232208715,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "latestAt": "2026-12-18T08:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
-    "title": "How we built Intelligent UI in ChatGPT"
-   },
-   "sources": [
-    {
-     "title": "How we built Intelligent UI in ChatGPT",
-     "link": "https://openai.com/index/how-we-built-intelligent-ui",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-18T08:00:00.000Z",
-     "points": null,
-     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    }
-   ]
-  },
-  {
-   "id": "gpt-introducing-live-with-full",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "category": {
-    "id": "models",
-    "name": "New Models"
-   },
-   "entities": [
-    {
-     "id": "gpt",
-     "name": "GPT",
-     "kind": "model"
-    }
-   ],
-   "rank": 1.0771735232208715,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T08:00:00.000Z",
-   "latestAt": "2026-12-18T08:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video"
-   },
-   "sources": [
-    {
-     "title": "Introducing GPT-Live-1.2 with full-duplex video",
-     "link": "https://openai.com/index/introducing-gpt-live-1-2",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-18T08:00:00.000Z",
-     "points": null,
-     "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    }
-   ]
-  },
-  {
-   "id": "funding-series-investor-permanent-capital",
-   "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
-   "category": {
-    "id": "business",
-    "name": "Business"
-   },
-   "entities": [
-    {
-     "id": "funding",
-     "name": "Funding",
-     "kind": "topic"
-    }
-   ],
-   "rank": 1.039791325756302,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T12:00:56.000Z",
-   "latestAt": "2026-12-18T12:00:56.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
-     "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
-     "publisher": "Crunchbase News",
-     "publisherDomain": "news.crunchbase.com",
-     "kind": "coverage",
-     "date": "2026-12-18T12:00:56.000Z",
-     "points": null,
-     "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will…"
-    }
-   ]
-  },
-  {
-   "id": "best-books-about-technology",
-   "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0201201271664895,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T11:00:00.000Z",
-   "latestAt": "2026-12-18T11:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-     "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-18T11:00:00.000Z",
-     "points": null,
-     "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current…"
-    }
-   ]
-  },
-  {
-   "id": "infrastructure-shocking-methane-math-data",
-   "title": "The shocking methane math of the data center boom",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "infrastructure",
-     "name": "AI Infrastructure",
-     "kind": "topic"
-    }
-   ],
-   "rank": 0.9993960206759112,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T10:00:00.000Z",
-   "latestAt": "2026-12-18T10:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The shocking methane math of the data center boom",
-     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-     "publisher": "MIT Tech Review",
-     "publisherDomain": "technologyreview.com",
-     "kind": "coverage",
-     "date": "2026-12-18T10:00:00.000Z",
-     "points": null,
-     "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost…"
-    }
-   ]
-  },
-  {
-   "id": "quoting-hang",
-   "title": "Quoting Hang Xu",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.9987462756978593,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T08:03:51.000Z",
-   "latestAt": "2026-12-18T08:03:51.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Quoting Hang Xu",
-     "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-18T08:03:51.000Z",
-     "points": null,
-     "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer…"
-    }
-   ]
-  },
-  {
-   "id": "polyamorous-researcher-with-secret",
-   "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [],
-   "rank": 0.9853710906975455,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T10:30:00.000Z",
-   "latestAt": "2026-12-18T10:30:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-     "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-18T10:30:00.000Z",
-     "points": null,
-     "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out."
-    }
-   ]
-  },
-  {
-   "id": "safety-open-sourcing-replications-system",
-   "title": "Open-sourcing replications of 12 system card alignment evaluations",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 0.873583351803037,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T08:03:32.000Z",
-   "latestAt": "2026-12-18T08:03:32.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Open-sourcing replications of 12 system card alignment evaluations",
-     "link": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
-     "publisher": "Alignment Forum",
-     "publisherDomain": "alignmentforum.org",
-     "kind": "coverage",
-     "date": "2026-12-18T08:03:32.000Z",
-     "points": null,
-     "summary": "Research done as part of the Anthropic Fellows Program. Evaluations and data: safety-research/open_prosaic_evals Interactive website recommended! We’re sharing 12 model evaluations that cover a variety of…"
-    }
-   ]
-  },
-  {
-   "id": "china-turns-fight-fraud",
-   "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [],
-   "rank": 0.7604686562578246,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T07:30:08.000Z",
-   "latestAt": "2026-12-18T07:30:08.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
-     "link": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-18T07:30:08.000Z",
-     "points": null,
-     "summary": "China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat…"
-    }
-   ]
-  },
-  {
-   "id": "deepseek-rift-erupts-washington-over",
-   "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "deepseek",
-     "name": "DeepSeek",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.685359532153379,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T06:00:07.000Z",
-   "latestAt": "2026-12-18T06:00:07.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist",
-     "link": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-18T06:00:07.000Z",
-     "points": null,
-     "summary": "The Trump administration’s trade team blocked plans to put Chinese memory chipmaker ChangXin Memory Technologies (CXMT) and artificial intelligence developer DeepSeek on a US export blacklist…"
-    }
-   ]
-  },
-  {
-   "id": "alibaba-alibaba-happywan-model-powers",
-   "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-   "category": {
-    "id": "business",
-    "name": "Business"
-   },
-   "entities": [
-    {
-     "id": "alibaba",
-     "name": "Alibaba",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.65974868240734,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-18T05:27:09.000Z",
-   "latestAt": "2026-12-18T05:27:09.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-     "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-18T05:27:09.000Z",
-     "points": null,
-     "summary": "Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target…"
     }
    ]
   }
