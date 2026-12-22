@@ -1,15 +1,15 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T11:17:25.697Z",
- "headline": "76 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2192 items read · 77 on-topic · 76 distinct developments · 9 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-22T19:05:13.921Z",
+ "headline": "81 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2193 items read · 82 on-topic · 81 distinct developments · 12 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "anthropic-canceling-anthropic-subscription",
-   "title": "I'm canceling my Anthropic Max subscription",
+   "id": "anthropic-rattle-anthropic-language-from",
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
    "category": {
-    "id": "general",
-    "name": "Other"
+    "id": "opensource",
+    "name": "Open Source"
    },
    "entities": [
     {
@@ -18,23 +18,267 @@
      "kind": "org"
     }
    ],
-   "rank": 168.14340970695955,
+   "rank": 251.19513990574865,
    "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-22T07:34:38.000Z",
-   "latestAt": "2026-12-22T07:34:38.000Z",
+   "sourceCount": 2,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T17:56:45.000Z",
+   "latestAt": "2026-12-22T18:00:43.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "I'm canceling my Anthropic Max subscription",
-     "link": "https://news.ycombinator.com/item?id=51002983",
+     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+     "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-22T18:00:43.000Z",
+     "points": null,
+     "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by…"
+    },
+    {
+     "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+     "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+     "publisher": "garygitton.com",
+     "publisherDomain": "garygitton.com",
+     "kind": "discussion",
+     "date": "2026-12-22T17:56:45.000Z",
+     "points": 138,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-going-stop-using-claude",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 204.99303620876987,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T18:13:58.000Z",
+   "latestAt": "2026-12-22T18:13:58.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Ask HN: Are you going to stop using Claude at work?",
+     "link": "https://news.ycombinator.com/item?id=51010756",
      "publisher": "Hacker News",
      "publisherDomain": "news.ycombinator.com",
      "kind": "discussion",
-     "date": "2026-12-22T07:34:38.000Z",
-     "points": 417,
+     "date": "2026-12-22T18:13:58.000Z",
+     "points": 65,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-claude-opus-requires-data",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 192.94451237143517,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T17:21:32.000Z",
+   "latestAt": "2026-12-22T17:21:32.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+     "publisher": "claude.com",
+     "publisherDomain": "claude.com",
+     "kind": "discussion",
+     "date": "2026-12-22T17:21:32.000Z",
+     "points": 373,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "agents-bringing-real-time-security",
+   "title": "Bringing real-time security oversight to AI agents",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    }
+   ],
+   "rank": 109.99506993050966,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T14:02:46.000Z",
+   "latestAt": "2026-12-22T14:02:46.000Z",
+   "primary": {
+    "publisher": "Google DeepMind",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents"
+   },
+   "sources": [
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "publisher": "Google DeepMind",
+     "publisherDomain": "deepmind.google",
+     "kind": "primary",
+     "date": "2026-12-22T14:02:46.000Z",
+     "points": null,
+     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+    }
+   ]
+  },
+  {
+   "id": "coding-agents-cognition-brings-coding-agent",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "coding-agents",
+     "name": "Coding Agents",
+     "kind": "topic"
+    }
+   ],
+   "rank": 101.68017019492935,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T16:41:50.000Z",
+   "latestAt": "2026-12-22T16:41:50.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-22T16:41:50.000Z",
+     "points": null,
+     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    }
+   ]
+  },
+  {
+   "id": "probably-want-train-your",
+   "title": "You probably want to train your own decision model",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 120.51477594367503,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T16:53:20.000Z",
+   "latestAt": "2026-12-22T16:53:20.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "You probably want to train your own decision model",
+     "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
+     "publisher": "gradiated.com",
+     "publisherDomain": "gradiated.com",
+     "kind": "discussion",
+     "date": "2026-12-22T16:53:20.000Z",
+     "points": 35,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "mistral-mistral-discovery-frontier-hands",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "mistral",
+     "name": "Mistral",
+     "kind": "org"
+    }
+   ],
+   "rank": 116.81708493026557,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T15:58:09.000Z",
+   "latestAt": "2026-12-22T15:58:09.000Z",
+   "primary": {
+    "publisher": "mistral.ai",
+    "link": "https://mistral.ai/news/mistral-discovery/",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists"
+   },
+   "sources": [
+    {
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "link": "https://mistral.ai/news/mistral-discovery/",
+     "publisher": "mistral.ai",
+     "publisherDomain": "mistral.ai",
+     "kind": "primary",
+     "date": "2026-12-22T15:58:09.000Z",
+     "points": 714,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "congress-just-made-harder",
+   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 97.45720829046807,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T17:20:26.000Z",
+   "latestAt": "2026-12-22T17:20:26.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+     "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+     "publisher": "Ars Technica AI",
+     "publisherDomain": "arstechnica.com",
+     "kind": "coverage",
+     "date": "2026-12-22T17:20:26.000Z",
+     "points": null,
+     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
     }
    ]
   },
@@ -52,7 +296,7 @@
      "kind": "model"
     }
    ],
-   "rank": 165.6051788451268,
+   "rank": 96.46482653044848,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -67,7 +311,69 @@
      "publisherDomain": "news.ycombinator.com",
      "kind": "discussion",
      "date": "2026-12-22T07:21:28.000Z",
-     "points": 409,
+     "points": 1024,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-claude-finish-audit-website",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 88.33268961209866,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T06:05:14.000Z",
+   "latestAt": "2026-12-22T06:05:14.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+     "publisher": "comentr.com",
+     "publisherDomain": "comentr.com",
+     "kind": "discussion",
+     "date": "2026-12-22T06:05:14.000Z",
+     "points": 1531,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "language-model-built-hand",
+   "title": "A Language Model Built by Hand",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 87.75690934966907,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T11:50:33.000Z",
+   "latestAt": "2026-12-22T11:50:33.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "A Language Model Built by Hand",
+     "link": "https://www.vals.ai/research/hand-built-language-model",
+     "publisher": "vals.ai",
+     "publisherDomain": "vals.ai",
+     "kind": "discussion",
+     "date": "2026-12-22T11:50:33.000Z",
+     "points": 85,
      "summary": ""
     }
    ]
@@ -91,33 +397,280 @@
      "kind": "model"
     }
    ],
-   "rank": 150.83966443691438,
+   "rank": 83.65041807133846,
    "deltas": [],
-   "sourceCount": 2,
+   "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-21T19:30:00.000Z",
-   "latestAt": "2026-12-22T00:09:39.000Z",
+   "publishedAt": "2026-12-21T23:47:39.000Z",
+   "latestAt": "2026-12-21T23:47:39.000Z",
    "primary": null,
    "sources": [
-    {
-     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-     "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-21T19:30:00.000Z",
-     "points": null,
-     "summary": "Pricing will remain the same for both models."
-    },
     {
      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
      "publisher": "Simon Willison",
      "publisherDomain": "simonwillison.net",
-     "kind": "discussion",
-     "date": "2026-12-22T00:09:39.000Z",
-     "points": 490,
+     "kind": "coverage",
+     "date": "2026-12-21T23:47:39.000Z",
+     "points": null,
+     "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their…"
+    }
+   ]
+  },
+  {
+   "id": "google-embedding-free-topic-discovery",
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 80.51853527550556,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T15:57:40.000Z",
+   "latestAt": "2026-12-22T15:57:40.000Z",
+   "primary": {
+    "publisher": "Google Research",
+    "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "title": "Embedding-free topic discovery in Google Shopping"
+   },
+   "sources": [
+    {
+     "title": "Embedding-free topic discovery in Google Shopping",
+     "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+     "publisher": "Google Research",
+     "publisherDomain": "research.google",
+     "kind": "primary",
+     "date": "2026-12-22T15:57:40.000Z",
+     "points": null,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "could-have-additional-frontpage",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 75.14367143943133,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T09:36:14.000Z",
+   "latestAt": "2026-12-22T09:36:14.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+     "link": "https://news.ycombinator.com/item?id=51004044",
+     "publisher": "Hacker News",
+     "publisherDomain": "news.ycombinator.com",
+     "kind": "discussion",
+     "date": "2026-12-22T09:36:14.000Z",
+     "points": 1166,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "next-thing-could-idea",
+   "title": "AI’s Next New Thing Could Be an Old Idea",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 70.28601178457906,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T14:00:01.000Z",
+   "latestAt": "2026-12-22T14:00:01.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI’s Next New Thing Could Be an Old Idea",
+     "link": "https://spectrum.ieee.org/recurrent-neural-network",
+     "publisher": "IEEE Spectrum",
+     "publisherDomain": "spectrum.ieee.org",
+     "kind": "coverage",
+     "date": "2026-12-22T14:00:01.000Z",
+     "points": null,
+     "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots…"
+    }
+   ]
+  },
+  {
+   "id": "download-year-worst-tech",
+   "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 69.65687792492896,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T13:10:00.000Z",
+   "latestAt": "2026-12-22T13:10:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+     "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+     "publisher": "MIT Tech Review",
+     "publisherDomain": "technologyreview.com",
+     "kind": "coverage",
+     "date": "2026-12-22T13:10:00.000Z",
+     "points": null,
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six…"
+    }
+   ]
+  },
+  {
+   "id": "regulation-indian-nonprofit-asks-competition",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "category": {
+    "id": "policy",
+    "name": "Policy & Regulation"
+   },
+   "entities": [
+    {
+     "id": "regulation",
+     "name": "AI Regulation",
+     "kind": "topic"
+    }
+   ],
+   "rank": 68.14981861013335,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T13:33:18.000Z",
+   "latestAt": "2026-12-22T13:33:18.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-22T13:33:18.000Z",
+     "points": null,
+     "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+    }
+   ]
+  },
+  {
+   "id": "google-search-google-admits-search-making",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "search",
+     "name": "AI Search",
+     "kind": "topic"
+    },
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 67.67907342711868,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T13:27:18.000Z",
+   "latestAt": "2026-12-22T13:27:18.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-22T13:27:18.000Z",
+     "points": null,
+     "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog…"
+    }
+   ]
+  },
+  {
+   "id": "agents-agents-come-biology",
+   "title": "AI agents come for biology?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    }
+   ],
+   "rank": 64.03274860685951,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T15:10:17.000Z",
+   "latestAt": "2026-12-22T15:10:17.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI agents come for biology?",
+     "link": "https://www.lesswrong.com/posts/8tDDEqmjo7N6Yj4dS/ai-agents-come-for-biology",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-22T15:10:17.000Z",
+     "points": null,
+     "summary": "In previous posts we looked at how AI has changed mathematics. Most stunningly, AI systems have now solved more than forty of the top hundred open…"
+    }
+   ]
+  },
+  {
+   "id": "china-needs-legal-framework",
+   "title": "China needs legal framework for robots, embodied AI, party journal says",
+   "category": {
+    "id": "policy",
+    "name": "Policy & Regulation"
+   },
+   "entities": [],
+   "rank": 62.31460551450623,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T13:00:13.000Z",
+   "latestAt": "2026-12-22T13:00:13.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "China needs legal framework for robots, embodied AI, party journal says",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-22T13:00:13.000Z",
+     "points": null,
+     "summary": "Robotics and embodied artificial intelligence systems present unique risks that require stricter safety standards and liability rules, according to a commentary published last week in the…"
     }
    ]
   },
@@ -129,7 +682,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 98.00685807424408,
+   "rank": 57.088882297381396,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -150,6 +703,34 @@
    ]
   },
   {
+   "id": "model-populations-have-safety",
+   "title": "Model populations have safety-relevant genealogy",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 56.63711408031028,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T16:01:52.000Z",
+   "latestAt": "2026-12-22T16:01:52.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Model populations have safety-relevant genealogy",
+     "link": "https://www.lesswrong.com/posts/82CtMd4NTm4rMkFwk/model-populations-have-safety-relevant-genealogy",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-22T16:01:52.000Z",
+     "points": null,
+     "summary": "An exploratory argument for the tractability and neglectedness of a level of analysis I think is interesting and becoming relevant as safety work causes model population…"
+    }
+   ]
+  },
+  {
    "id": "science-existential-questions-answered",
    "title": "AI in science: 5 existential questions, answered",
    "category": {
@@ -157,7 +738,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 96.01581357914203,
+   "rank": 55.929101165089364,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -178,175 +759,36 @@
    ]
   },
   {
-   "id": "claude-claude-finish-audit-website",
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
-    }
-   ],
-   "rank": 151.64440125194577,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-22T06:05:14.000Z",
-   "latestAt": "2026-12-22T06:05:14.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-     "publisher": "comentr.com",
-     "publisherDomain": "comentr.com",
-     "kind": "discussion",
-     "date": "2026-12-22T06:05:14.000Z",
-     "points": 706,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-deepseek-deepseek-prices-causing-anthropic",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "category": {
-    "id": "policy",
-    "name": "Policy & Regulation"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    },
-    {
-     "id": "deepseek",
-     "name": "DeepSeek",
-     "kind": "org"
-    }
-   ],
-   "rank": 140.0021383235805,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-22T02:18:16.000Z",
-   "latestAt": "2026-12-22T02:18:16.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-     "publisher": "mutable.cc",
-     "publisherDomain": "mutable.cc",
-     "kind": "discussion",
-     "date": "2026-12-22T02:18:16.000Z",
-     "points": 739,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "could-have-additional-frontpage",
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "id": "safety-shallow-review-technical-safety",
+   "title": "Shallow review of technical AI safety, 2026",
    "category": {
     "id": "general",
     "name": "Other"
    },
-   "entities": [],
-   "rank": 129.00226533739269,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-22T09:36:14.000Z",
-   "latestAt": "2026-12-22T09:36:14.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-     "link": "https://news.ycombinator.com/item?id=51004044",
-     "publisher": "Hacker News",
-     "publisherDomain": "news.ycombinator.com",
-     "kind": "discussion",
-     "date": "2026-12-22T09:36:14.000Z",
-     "points": 224,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "claude-show-claude-code-opencode",
-   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-   "category": {
-    "id": "tools",
-    "name": "Tools & Products"
-   },
    "entities": [
     {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
     }
    ],
-   "rank": 128.13498718416702,
+   "rank": 53.54484753817869,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-22T03:39:25.000Z",
-   "latestAt": "2026-12-22T03:39:25.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/day50-dev/unrefuse",
-    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
-   },
-   "sources": [
-    {
-     "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-     "link": "https://github.com/day50-dev/unrefuse",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-12-22T03:39:25.000Z",
-     "points": 85,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "anthropic-anthropic-opus-safeguards-block",
-   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 117.674632331505,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-22T02:25:42.000Z",
-   "latestAt": "2026-12-22T02:25:42.000Z",
+   "publishedAt": "2026-12-22T15:13:16.000Z",
+   "latestAt": "2026-12-22T15:13:16.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-     "link": "https://news.ycombinator.com/item?id=51000903",
-     "publisher": "Hacker News",
-     "publisherDomain": "news.ycombinator.com",
-     "kind": "discussion",
-     "date": "2026-12-22T02:25:42.000Z",
-     "points": 496,
-     "summary": ""
+     "title": "Shallow review of technical AI safety, 2026",
+     "link": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-22T15:13:16.000Z",
+     "points": null,
+     "summary": "Website · Repo The 2026 taxonomy as a map. Each continent is one of six parts and each region is one of 51 agendas, sized roughly…"
     }
    ]
   },
@@ -358,7 +800,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 88.1790031810225,
+   "rank": 51.364168106361774,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -386,7 +828,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 86.8714503811285,
+   "rank": 50.602520101747515,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -414,7 +856,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 83.61538979932796,
+   "rank": 48.70586855143724,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -431,6 +873,44 @@
      "date": "2026-12-22T10:13:44.000Z",
      "points": null,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "openai-opening-openai-office-canada",
+   "title": "Opening an OpenAI Office in Canada",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "openai",
+     "name": "OpenAI",
+     "kind": "org"
+    }
+   ],
+   "rank": 46.7407488308247,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T00:00:00.000Z",
+   "latestAt": "2026-12-22T00:00:00.000Z",
+   "primary": {
+    "publisher": "OpenAI",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "Opening an OpenAI Office in Canada"
+   },
+   "sources": [
+    {
+     "title": "Opening an OpenAI Office in Canada",
+     "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+     "publisher": "OpenAI",
+     "publisherDomain": "openai.com",
+     "kind": "primary",
+     "date": "2026-12-22T00:00:00.000Z",
+     "points": null,
+     "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
     }
    ]
   },
@@ -453,7 +933,7 @@
      "kind": "org"
     }
    ],
-   "rank": 79.6844816963077,
+   "rank": 46.41611909487222,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -470,6 +950,34 @@
      "date": "2026-12-22T08:45:15.000Z",
      "points": null,
      "summary": "Intel ⁠has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by…"
+    }
+   ]
+  },
+  {
+   "id": "take-model-welfare-seriously",
+   "title": "If you take model welfare seriously, shouldn't you oppose long RL?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 44.39125613896046,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T12:30:59.000Z",
+   "latestAt": "2026-12-22T12:30:59.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "If you take model welfare seriously, shouldn't you oppose long RL?",
+     "link": "https://www.lesswrong.com/posts/WY3t8KB6HBX8ZEGor/if-you-take-model-welfare-seriously-shouldn-t-you-oppose",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-22T12:30:59.000Z",
+     "points": null,
+     "summary": "Last week, I had some good conversations with fellow SPAR mentees after we finished Demo Day. At lunch, the conversation eventually turned to model welfare …"
     }
    ]
   },
@@ -492,7 +1000,7 @@
      "kind": "org"
     }
    ],
-   "rank": 75.65220457690414,
+   "rank": 44.067322302655185,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -526,7 +1034,7 @@
      "kind": "org"
     }
    ],
-   "rank": 65.86287358790551,
+   "rank": 38.36504824161253,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -547,62 +1055,6 @@
    ]
   },
   {
-   "id": "give-that-tokenizer",
-   "title": "\"I can't give you that tokenizer\"",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 64.35971013650726,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T23:34:20.000Z",
-   "latestAt": "2026-12-21T23:34:20.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "\"I can't give you that tokenizer\"",
-     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-     "publisher": "claude.ai",
-     "publisherDomain": "claude.ai",
-     "kind": "discussion",
-     "date": "2026-12-21T23:34:20.000Z",
-     "points": 2181,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "koalia-free-week-intro",
-   "title": "Koalia: a free six-week intro cohort on digital minds and AI welfare (apply by 31 Dec)",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 62.7584418182038,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T09:42:54.000Z",
-   "latestAt": "2026-12-22T09:42:54.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Koalia: a free six-week intro cohort on digital minds and AI welfare (apply by 31 Dec)",
-     "link": "https://www.lesswrong.com/posts/aiWg2nPeMHTsLBFJH/koalia-a-free-six-week-intro-cohort-on-digital-minds-and-ai",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-22T09:42:54.000Z",
-     "points": null,
-     "summary": "Applications are open for Koalia's first cohort. It's free, online, and open to all backgrounds. Apply by 31 December (anywhere on Earth); sessions start around 15…"
-    }
-   ]
-  },
-  {
    "id": "quoting-artificial-analysis",
    "title": "Quoting Artificial Analysis",
    "category": {
@@ -610,7 +1062,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 54.83660800860212,
+   "rank": 31.942261201957976,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -638,7 +1090,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 54.731906997668226,
+   "rank": 31.881272983306033,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -672,7 +1124,7 @@
      "kind": "org"
     }
    ],
-   "rank": 52.24476765751657,
+   "rank": 30.432517173385648,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -700,7 +1152,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 49.85074580936591,
+   "rank": 29.038002195638892,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -734,7 +1186,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 48.55026155458457,
+   "rank": 28.280471610436713,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -755,40 +1207,6 @@
    ]
   },
   {
-   "id": "anthropic-anthropic-debuts-models-with",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 48.49530920211052,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "latestAt": "2026-12-21T19:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Anthropic debuts new models with controversial restrictions on AI research",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-21T19:00:00.000Z",
-     "points": null,
-     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and…"
-    }
-   ]
-  },
-  {
    "id": "perplexity-starburst-perplexity",
    "title": "Starburst and Perplexity",
    "category": {
@@ -802,7 +1220,7 @@
      "kind": "org"
     }
    ],
-   "rank": 47.5610892218854,
+   "rank": 27.70427986240097,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -841,7 +1259,7 @@
      "kind": "model"
     }
    ],
-   "rank": 47.13443811615092,
+   "rank": 27.455756083188785,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -869,7 +1287,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 45.34834221801986,
+   "rank": 26.415357273311667,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -908,7 +1326,7 @@
      "kind": "org"
     }
    ],
-   "rank": 44.666155195173765,
+   "rank": 26.017984115786717,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -942,7 +1360,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 44.45615406069467,
+   "rank": 25.89565869607464,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -981,7 +1399,7 @@
      "kind": "model"
     }
    ],
-   "rank": 43.68171042189729,
+   "rank": 25.444546165686546,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1009,7 +1427,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 43.01307039540975,
+   "rank": 25.05506411798587,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1037,7 +1455,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 42.94034488283564,
+   "rank": 25.012701590414437,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1058,40 +1476,6 @@
    ]
   },
   {
-   "id": "nvidia-nvidia-scandal-propels-congress",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 42.92857433832783,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T23:05:26.000Z",
-   "latestAt": "2026-12-21T23:05:26.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-21T23:05:26.000Z",
-     "points": null,
-     "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers…"
-    }
-   ]
-  },
-  {
    "id": "when-outthink-what-still",
    "title": "When AI can outthink us, what still makes humans special?",
    "category": {
@@ -1099,7 +1483,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 41.233099026987304,
+   "rank": 24.018232839631874,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1133,7 +1517,7 @@
      "kind": "org"
     }
    ],
-   "rank": 40.12089353128435,
+   "rank": 23.37037441541235,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1171,7 +1555,7 @@
      "kind": "org"
     }
    ],
-   "rank": 39.61049433373843,
+   "rank": 23.073067468879042,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1199,7 +1583,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 39.46585291231225,
+   "rank": 22.98881400697467,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1227,7 +1611,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 39.45911097152229,
+   "rank": 22.984886834205575,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1261,7 +1645,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 39.2378343559801,
+   "rank": 22.855993459720676,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1293,7 +1677,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.422969748754184,
+   "rank": 20.633839206215438,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -1332,7 +1716,7 @@
      "kind": "org"
     }
    ],
-   "rank": 35.24751612008325,
+   "rank": 20.53163766896938,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1360,7 +1744,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.20059708321586,
+   "rank": 20.50430738386628,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1392,7 +1776,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.009446577672584,
+   "rank": 20.392962433865147,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1413,45 +1797,6 @@
    ]
   },
   {
-   "id": "perplexity-openai-openai-thinks-perplexity-could",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [
-    {
-     "id": "perplexity",
-     "name": "Perplexity",
-     "kind": "org"
-    },
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 32.104745399214465,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T14:34:10.000Z",
-   "latestAt": "2026-12-21T14:34:10.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-     "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-21T14:34:10.000Z",
-     "points": null,
-     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-    }
-   ]
-  },
-  {
    "id": "most-helpful-tips-prompts",
    "title": "70 of our most helpful tips and prompts of 2026",
    "category": {
@@ -1459,7 +1804,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 31.51234488916069,
+   "rank": 18.355904715657402,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1497,7 +1842,7 @@
      "kind": "org"
     }
    ],
-   "rank": 30.64341639505292,
+   "rank": 17.84975486553793,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1536,7 +1881,7 @@
      "kind": "org"
     }
    ],
-   "rank": 29.151775995175612,
+   "rank": 16.98087604530164,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1564,7 +1909,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 26.261298662892212,
+   "rank": 15.29717631807468,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1592,7 +1937,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.656715012146574,
+   "rank": 13.19751048027591,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1620,7 +1965,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 21.913241298091336,
+   "rank": 12.764437895490635,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1654,7 +1999,7 @@
      "kind": "org"
     }
    ],
-   "rank": 21.836524203301177,
+   "rank": 12.71975027586146,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1682,7 +2027,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 21.586125947913505,
+   "rank": 12.573893579603862,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1710,7 +2055,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 19.90157633253756,
+   "rank": 11.592645362836777,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1738,7 +2083,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.91997132754204,
+   "rank": 11.02086157449966,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1772,7 +2117,7 @@
      "kind": "org"
     }
    ],
-   "rank": 18.831575639838917,
+   "rank": 10.96937118790797,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1793,34 +2138,6 @@
    ]
   },
   {
-   "id": "people-hate-data-centers",
-   "title": "Why People Hate Data Centers This Time Around",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 18.568827301845644,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T11:00:00.000Z",
-   "latestAt": "2026-12-21T11:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Why People Hate Data Centers This Time Around",
-     "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-21T11:00:00.000Z",
-     "points": null,
-     "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods…"
-    }
-   ]
-  },
-  {
    "id": "2026-year-fire",
    "title": "2026 Was the Year of ‘Too Big to Fire’",
    "category": {
@@ -1828,7 +2145,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.568827301845644,
+   "rank": 10.816320582712896,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1849,6 +2166,34 @@
    ]
   },
   {
+   "id": "people-hate-data-centers",
+   "title": "Why People Hate Data Centers This Time Around",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 10.816320582712896,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-21T11:00:00.000Z",
+   "latestAt": "2026-12-21T11:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Why People Hate Data Centers This Time Around",
+     "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-21T11:00:00.000Z",
+     "points": null,
+     "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods…"
+    }
+   ]
+  },
+  {
    "id": "nvidia-wacky-huawei-machine-taking",
    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
    "category": {
@@ -1862,7 +2207,7 @@
      "kind": "org"
     }
    ],
-   "rank": 18.249825963083328,
+   "rank": 10.630502669159208,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1896,7 +2241,7 @@
      "kind": "model"
     }
    ],
-   "rank": 17.069186814962045,
+   "rank": 9.942781720981094,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1928,7 +2273,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 16.756579256812635,
+   "rank": 9.760688177293124,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1960,7 +2305,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.476038434847837,
+   "rank": 7.267278063389018,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1994,7 +2339,7 @@
      "kind": "org"
     }
    ],
-   "rank": 12.298592657122722,
+   "rank": 7.163916101606276,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2028,7 +2373,7 @@
      "kind": "model"
     }
    ],
-   "rank": 11.261463516401397,
+   "rank": 6.559789567961345,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2066,7 +2411,7 @@
      "kind": "model"
     }
    ],
-   "rank": 11.261463516401397,
+   "rank": 6.559789567961345,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2091,62 +2436,6 @@
    ]
   },
   {
-   "id": "yubikey-agent-with-post",
-   "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 10.698334670648402,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T01:56:05.000Z",
-   "latestAt": "2026-12-21T01:56:05.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-     "link": "https://words.filippo.io/yubikey-agent-pqc/",
-     "publisher": "words.filippo.io",
-     "publisherDomain": "words.filippo.io",
-     "kind": "discussion",
-     "date": "2026-12-21T01:56:05.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "india-astrology-apps-have",
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 9.28441365092282,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T01:00:00.000Z",
-   "latestAt": "2026-12-21T01:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-21T01:00:00.000Z",
-     "points": null,
-     "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
-    }
-   ]
-  },
-  {
    "id": "letting-wild-sowing-seeds",
    "title": "Letting AI run wild is sowing the seeds of humanity’s destruction",
    "category": {
@@ -2154,7 +2443,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.132115512150294,
+   "rank": 5.319446800389231,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2175,86 +2464,36 @@
    ]
   },
   {
-   "id": "senate-passes-chip-export",
-   "title": "US Senate passes new chip export controls",
+   "id": "nvidia-senate-passes-bills-restricting",
+   "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
    "category": {
     "id": "general",
     "name": "Other"
    },
-   "entities": [],
-   "rank": 8.351860763429753,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-20T21:05:06.000Z",
-   "latestAt": "2026-12-20T21:05:06.000Z",
-   "primary": null,
-   "sources": [
+   "entities": [
     {
-     "title": "US Senate passes new chip export controls",
-     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-20T21:05:06.000Z",
-     "points": null,
-     "summary": "The House could take up the bill on Monday."
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
     }
-   ]
-  },
-  {
-   "id": "dune-director-says-there",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 7.443481006178601,
+   ],
+   "rank": 3.0592226465531605,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-20T21:48:42.000Z",
-   "latestAt": "2026-12-20T21:48:42.000Z",
+   "publishedAt": "2026-12-20T17:31:13.000Z",
+   "latestAt": "2026-12-20T17:31:13.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "‘Dune’ director says ‘there’s no AI in the film’",
-     "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
+     "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
      "kind": "coverage",
-     "date": "2026-12-20T21:48:42.000Z",
+     "date": "2026-12-20T17:31:13.000Z",
      "points": null,
-     "summary": "\"If it replaces human creativity, then there's a problem.\""
-    }
-   ]
-  },
-  {
-   "id": "timoth-chalamet-closes-with",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 5.498692380918977,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-20T17:26:34.000Z",
-   "latestAt": "2026-12-20T17:26:34.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-     "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-20T17:26:34.000Z",
-     "points": null,
-     "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+     "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking…"
     }
    ]
   },
@@ -2272,7 +2511,7 @@
      "kind": "org"
     }
    ],
-   "rank": 4.587697312275961,
+   "rank": 2.6723284168351844,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2300,7 +2539,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9197907994625054,
+   "rank": 1.1182759363950365,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2328,7 +2567,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7015448827671174,
+   "rank": 0.9911479405085784,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2356,7 +2595,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 1.6944105322766843,
+   "rank": 0.9869921895395186,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2373,62 +2612,6 @@
      "date": "2026-12-19T23:45:21.000Z",
      "points": null,
      "summary": "I recommend reading this post on METR's notes post page. Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate…"
-    }
-   ]
-  },
-  {
-   "id": "california-compels-tech-label",
-   "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8206497821998551,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T14:00:01.000Z",
-   "latestAt": "2026-12-19T14:00:01.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-     "link": "https://spectrum.ieee.org/california-deepfake-law",
-     "publisher": "IEEE Spectrum",
-     "publisherDomain": "spectrum.ieee.org",
-     "kind": "coverage",
-     "date": "2026-12-19T14:00:01.000Z",
-     "points": null,
-     "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated…"
-    }
-   ]
-  },
-  {
-   "id": "celebrities-aren-worst-part",
-   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7656785787050318,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T13:00:00.000Z",
-   "latestAt": "2026-12-19T13:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-     "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-19T13:00:00.000Z",
-     "points": null,
-     "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks."
     }
    ]
   }
