@@ -1,9 +1,77 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T03:46:16.640Z",
- "headline": "68 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2192 items read · 69 on-topic · 68 distinct developments · 8 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-22T11:17:25.697Z",
+ "headline": "76 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2192 items read · 77 on-topic · 76 distinct developments · 9 with a primary source · 0 independently corroborated",
  "events": [
+  {
+   "id": "anthropic-canceling-anthropic-subscription",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 168.14340970695955,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T07:34:38.000Z",
+   "latestAt": "2026-12-22T07:34:38.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "I'm canceling my Anthropic Max subscription",
+     "link": "https://news.ycombinator.com/item?id=51002983",
+     "publisher": "Hacker News",
+     "publisherDomain": "news.ycombinator.com",
+     "kind": "discussion",
+     "date": "2026-12-22T07:34:38.000Z",
+     "points": 417,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-where-move-from-claude",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 165.6051788451268,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T07:21:28.000Z",
+   "latestAt": "2026-12-22T07:21:28.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Ask HN: Where did you move to from Claude Code",
+     "link": "https://news.ycombinator.com/item?id=51002896",
+     "publisher": "Hacker News",
+     "publisherDomain": "news.ycombinator.com",
+     "kind": "discussion",
+     "date": "2026-12-22T07:21:28.000Z",
+     "points": 409,
+     "summary": ""
+    }
+   ]
+  },
   {
    "id": "anthropic-claude-claude-sonnet-opus-provided",
    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -23,7 +91,7 @@
      "kind": "model"
     }
    ],
-   "rank": 254.01855816184184,
+   "rank": 150.83966443691438,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 1,
@@ -48,7 +116,97 @@
      "publisherDomain": "simonwillison.net",
      "kind": "discussion",
      "date": "2026-12-22T00:09:39.000Z",
-     "points": 157,
+     "points": 490,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "audiences-want-hollywood-should",
+   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 98.00685807424408,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T11:00:00.000Z",
+   "latestAt": "2026-12-22T11:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+     "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-22T11:00:00.000Z",
+     "points": null,
+     "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note."
+    }
+   ]
+  },
+  {
+   "id": "science-existential-questions-answered",
+   "title": "AI in science: 5 existential questions, answered",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 96.01581357914203,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T10:00:00.000Z",
+   "latestAt": "2026-12-22T10:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI in science: 5 existential questions, answered",
+     "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "publisher": "MIT Tech Review",
+     "publisherDomain": "technologyreview.com",
+     "kind": "coverage",
+     "date": "2026-12-22T10:00:00.000Z",
+     "points": null,
+     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three…"
+    }
+   ]
+  },
+  {
+   "id": "claude-claude-finish-audit-website",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 151.64440125194577,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T06:05:14.000Z",
+   "latestAt": "2026-12-22T06:05:14.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+     "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+     "publisher": "comentr.com",
+     "publisherDomain": "comentr.com",
+     "kind": "discussion",
+     "date": "2026-12-22T06:05:14.000Z",
+     "points": 706,
      "summary": ""
     }
    ]
@@ -72,7 +230,7 @@
      "kind": "org"
     }
    ],
-   "rank": 235.7678363266594,
+   "rank": 140.0021383235805,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -87,7 +245,73 @@
      "publisherDomain": "mutable.cc",
      "kind": "discussion",
      "date": "2026-12-22T02:18:16.000Z",
-     "points": 115,
+     "points": 739,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "could-have-additional-frontpage",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 129.00226533739269,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T09:36:14.000Z",
+   "latestAt": "2026-12-22T09:36:14.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+     "link": "https://news.ycombinator.com/item?id=51004044",
+     "publisher": "Hacker News",
+     "publisherDomain": "news.ycombinator.com",
+     "kind": "discussion",
+     "date": "2026-12-22T09:36:14.000Z",
+     "points": 224,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-show-claude-code-opencode",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "category": {
+    "id": "tools",
+    "name": "Tools & Products"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 128.13498718416702,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T03:39:25.000Z",
+   "latestAt": "2026-12-22T03:39:25.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/day50-dev/unrefuse",
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
+   },
+   "sources": [
+    {
+     "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+     "link": "https://github.com/day50-dev/unrefuse",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-12-22T03:39:25.000Z",
+     "points": 85,
      "summary": ""
     }
    ]
@@ -106,7 +330,7 @@
      "kind": "org"
     }
    ],
-   "rank": 178.34142963200253,
+   "rank": 117.674632331505,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -121,8 +345,260 @@
      "publisherDomain": "news.ycombinator.com",
      "kind": "discussion",
      "date": "2026-12-22T02:25:42.000Z",
-     "points": 14,
+     "points": 496,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "programming-languages-theory-position",
+   "title": "AI in programming languages theory: a position paper",
+   "category": {
+    "id": "research",
+    "name": "Research"
+   },
+   "entities": [],
+   "rank": 88.1790031810225,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T10:59:44.000Z",
+   "latestAt": "2026-12-22T10:59:44.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI in programming languages theory: a position paper",
+     "link": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+     "publisher": "irif.fr",
+     "publisherDomain": "irif.fr",
+     "kind": "discussion",
+     "date": "2026-12-22T10:59:44.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "engineers-reduce-wear-tear",
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 86.8714503811285,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T10:00:00.000Z",
+   "latestAt": "2026-12-22T10:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+     "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+     "publisher": "MIT News AI",
+     "publisherDomain": "news.mit.edu",
+     "kind": "coverage",
+     "date": "2026-12-22T10:00:00.000Z",
+     "points": null,
+     "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation."
+    }
+   ]
+  },
+  {
+   "id": "investigating-pangram-false-positives",
+   "title": "Investigating Pangram's false positives and building my own AI detector",
+   "category": {
+    "id": "business",
+    "name": "Business"
+   },
+   "entities": [],
+   "rank": 83.61538979932796,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-22T10:13:44.000Z",
+   "latestAt": "2026-12-22T10:13:44.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Investigating Pangram's false positives and building my own AI detector",
+     "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+     "publisher": "xda-developers.com",
+     "publisherDomain": "xda-developers.com",
+     "kind": "discussion",
+     "date": "2026-12-22T10:13:44.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "alibaba-nvidia-bytedance-alibaba-tencent-pledge",
+   "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "alibaba",
+     "name": "Alibaba",
+     "kind": "org"
+    },
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 79.6844816963077,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T08:45:15.000Z",
+   "latestAt": "2026-12-22T08:45:15.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+     "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-22T08:45:15.000Z",
+     "points": null,
+     "summary": "Intel ⁠has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by…"
+    }
+   ]
+  },
+  {
+   "id": "deepseek-open-source-deepseek-open-weight-model",
+   "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
+   "category": {
+    "id": "opensource",
+    "name": "Open Source"
+   },
+   "entities": [
+    {
+     "id": "open-source",
+     "name": "Open Models",
+     "kind": "topic"
+    },
+    {
+     "id": "deepseek",
+     "name": "DeepSeek",
+     "kind": "org"
+    }
+   ],
+   "rank": 75.65220457690414,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T08:00:18.000Z",
+   "latestAt": "2026-12-22T08:00:18.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-22T08:00:18.000Z",
+     "points": null,
+     "summary": "DeepSeek’s latest open-weight artificial intelligence model has ranked as the most powerful model in the world for its cyber hacking capabilities such as compromising multiple IT…"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-nvidia-jensen-huang-stresses",
+   "title": "Nvidia’s Jensen Huang stresses US national security importance in letter to staff",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 65.86287358790551,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T06:00:21.000Z",
+   "latestAt": "2026-12-22T06:00:21.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Nvidia’s Jensen Huang stresses US national security importance in letter to staff",
+     "link": "https://www.scmp.com/tech/article/3378951/nvidias-jensen-huang-stresses-us-national-security-importance-letter-staff",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-22T06:00:21.000Z",
+     "points": null,
+     "summary": "Nvidia CEO Jensen Huang has apologised for his “personal failings” in a year-end letter to employees, pledging tighter technology safeguards and touting the importance of US…"
+    }
+   ]
+  },
+  {
+   "id": "give-that-tokenizer",
+   "title": "\"I can't give you that tokenizer\"",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 64.35971013650726,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-21T23:34:20.000Z",
+   "latestAt": "2026-12-21T23:34:20.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "\"I can't give you that tokenizer\"",
+     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+     "publisher": "claude.ai",
+     "publisherDomain": "claude.ai",
+     "kind": "discussion",
+     "date": "2026-12-21T23:34:20.000Z",
+     "points": 2181,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "koalia-free-week-intro",
+   "title": "Koalia: a free six-week intro cohort on digital minds and AI welfare (apply by 31 Dec)",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 62.7584418182038,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T09:42:54.000Z",
+   "latestAt": "2026-12-22T09:42:54.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Koalia: a free six-week intro cohort on digital minds and AI welfare (apply by 31 Dec)",
+     "link": "https://www.lesswrong.com/posts/aiWg2nPeMHTsLBFJH/koalia-a-free-six-week-intro-cohort-on-digital-minds-and-ai",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-22T09:42:54.000Z",
+     "points": null,
+     "summary": "Applications are open for Koalia's first cohort. It's free, online, and open to all backgrounds. Apply by 31 December (anywhere on Earth); sessions start around 15…"
     }
    ]
   },
@@ -134,7 +610,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 92.34650682120123,
+   "rank": 54.83660800860212,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -162,7 +638,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 92.17018715133987,
+   "rank": 54.731906997668226,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -183,90 +659,6 @@
    ]
   },
   {
-   "id": "opus-write-tokenizer",
-   "title": "Opus 5.6 can't write a tokenizer",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 108.3836989005442,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T23:34:20.000Z",
-   "latestAt": "2026-12-21T23:34:20.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Opus 5.6 can't write a tokenizer",
-     "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-     "publisher": "claude.ai",
-     "publisherDomain": "claude.ai",
-     "kind": "discussion",
-     "date": "2026-12-21T23:34:20.000Z",
-     "points": 1091,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "iacr-board-statement-future",
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 103.65103601937021,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T22:56:11.000Z",
-   "latestAt": "2026-12-21T22:56:11.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-     "link": "https://iacr.org/policy/ai_statement.html",
-     "publisher": "iacr.org",
-     "publisherDomain": "iacr.org",
-     "kind": "discussion",
-     "date": "2026-12-21T22:56:11.000Z",
-     "points": 53,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "upload-your-agent-logs",
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "category": {
-    "id": "opensource",
-    "name": "Open Source"
-   },
-   "entities": [],
-   "rank": 100.67143730590756,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T19:52:37.000Z",
-   "latestAt": "2026-12-21T19:52:37.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Upload your agent logs to accelerate open-source LLM research",
-     "link": "https://commontraces.org/",
-     "publisher": "commontraces.org",
-     "publisherDomain": "commontraces.org",
-     "kind": "discussion",
-     "date": "2026-12-21T19:52:37.000Z",
-     "points": 522,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "openai-openai-loosening-restrictions-models",
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
    "category": {
@@ -280,7 +672,7 @@
      "kind": "org"
     }
    ],
-   "rank": 87.98176926078467,
+   "rank": 52.24476765751657,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -301,6 +693,34 @@
    ]
   },
   {
+   "id": "dialogue-timelines",
+   "title": "A dialogue on AGI timelines",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 49.85074580936591,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T06:23:35.000Z",
+   "latestAt": "2026-12-22T06:23:35.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "A dialogue on AGI timelines",
+     "link": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-22T06:23:35.000Z",
+     "points": null,
+     "summary": "What follows is a dialogue between \"Shorty,\" who expects AGI in the next 1-5 years, and \"Lonny,\" who thinks that concentrating probability mass in the next…"
+    }
+   ]
+  },
+  {
    "id": "agents-earendil-releases-roam-open",
    "title": "Earendil releases Pi Roam, an open source agentic operating system",
    "category": {
@@ -314,7 +734,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 81.76010921605942,
+   "rank": 48.55026155458457,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -348,7 +768,7 @@
      "kind": "org"
     }
    ],
-   "rank": 81.66756779205686,
+   "rank": 48.49530920211052,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -369,36 +789,36 @@
    ]
   },
   {
-   "id": "nvidia-nvidia-spacexsi-join-frontier",
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "id": "perplexity-starburst-perplexity",
+   "title": "Starburst and Perplexity",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [
     {
-     "id": "nvidia",
-     "name": "NVIDIA",
+     "id": "perplexity",
+     "name": "Perplexity",
      "kind": "org"
     }
    ],
-   "rank": 79.88722261310893,
+   "rank": 47.5610892218854,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-21T19:10:16.000Z",
-   "latestAt": "2026-12-21T19:10:16.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-22T05:42:53.000Z",
+   "latestAt": "2026-12-22T05:42:53.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-     "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-     "publisher": "frontiermodelforum.org",
-     "publisherDomain": "frontiermodelforum.org",
-     "kind": "discussion",
-     "date": "2026-12-21T19:10:16.000Z",
-     "points": 136,
-     "summary": ""
+     "title": "Starburst and Perplexity",
+     "link": "https://www.lesswrong.com/posts/XpSLaKCvv8sQ4nb2h/starburst-and-perplexity",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-22T05:42:53.000Z",
+     "points": null,
+     "summary": "Rigor disclaimer: very interesting thing we noticed, but we wanted to write something quickly, so there may be sloppy mistakes. Here is a plot of model…"
     }
    ]
   },
@@ -421,7 +841,7 @@
      "kind": "model"
     }
    ],
-   "rank": 79.37581971379079,
+   "rank": 47.13443811615092,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -449,7 +869,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 76.36798018779012,
+   "rank": 45.34834221801986,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -465,7 +885,7 @@
      "kind": "coverage",
      "date": "2026-12-21T23:10:40.000Z",
      "points": null,
-     "summary": "Listen now (5 mins) | I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One…"
+     "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me…"
     }
    ]
   },
@@ -488,7 +908,7 @@
      "kind": "org"
     }
    ],
-   "rank": 75.2191566035759,
+   "rank": 44.666155195173765,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -522,7 +942,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 74.8655083400912,
+   "rank": 44.45615406069467,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -538,7 +958,7 @@
      "kind": "coverage",
      "date": "2026-12-21T22:53:28.000Z",
      "points": null,
-     "summary": "Listen now (27 mins) | Hi, I’m Sebastian Raschka."
+     "summary": "Hi, I’m Sebastian Raschka."
     }
    ]
   },
@@ -561,7 +981,7 @@
      "kind": "model"
     }
    ],
-   "rank": 73.56132182363817,
+   "rank": 43.68171042189729,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -589,7 +1009,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 72.43531179111989,
+   "rank": 43.01307039540975,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -617,7 +1037,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 72.31283982782942,
+   "rank": 42.94034488283564,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -651,7 +1071,7 @@
      "kind": "org"
     }
    ],
-   "rank": 72.29301787479201,
+   "rank": 42.92857433832783,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -679,7 +1099,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 69.43778615842974,
+   "rank": 41.233099026987304,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -700,34 +1120,6 @@
    ]
   },
   {
-   "id": "towards-science-model-organisms",
-   "title": "Towards a Science of Model Organisms",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 67.73769488627458,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T00:54:34.000Z",
-   "latestAt": "2026-12-22T00:54:34.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Towards a Science of Model Organisms",
-     "link": "https://www.lesswrong.com/posts/moprDQjC4MHpLrrpP/towards-a-science-of-model-organisms",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-22T00:54:34.000Z",
-     "points": null,
-     "summary": "This work was done as part of the LASR Labs Summer 2026 cohort. Here are links to our paper (arXiv version pending; accepted at ICLR 2027…"
-    }
-   ]
-  },
-  {
    "id": "openai-introducing-openai-voyager",
    "title": "Introducing OpenAI Voyager",
    "category": {
@@ -741,7 +1133,7 @@
      "kind": "org"
     }
    ],
-   "rank": 67.56479845686731,
+   "rank": 40.12089353128435,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -779,7 +1171,7 @@
      "kind": "org"
     }
    ],
-   "rank": 66.7052707674392,
+   "rank": 39.61049433373843,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -807,7 +1199,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 66.46169023801868,
+   "rank": 39.46585291231225,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -835,7 +1227,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 66.45033660576902,
+   "rank": 39.45911097152229,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -869,7 +1261,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 66.07770009106457,
+   "rank": 39.2378343559801,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -901,7 +1293,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 59.65335268398417,
+   "rank": 35.422969748754184,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -940,7 +1332,7 @@
      "kind": "org"
     }
    ],
-   "rank": 59.35788346542267,
+   "rank": 35.24751612008325,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -968,7 +1360,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 59.278870387928194,
+   "rank": 35.20059708321586,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1000,7 +1392,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 58.9569671538467,
+   "rank": 35.009446577672584,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1017,62 +1409,6 @@
      "date": "2026-12-21T19:26:41.000Z",
      "points": null,
      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday…"
-    }
-   ]
-  },
-  {
-   "id": "shut-down-currently-best",
-   "title": "\"Shut it all down\" is currently the best option for an international AI treaty",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 58.220738696191084,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T01:06:47.000Z",
-   "latestAt": "2026-12-22T01:06:47.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "\"Shut it all down\" is currently the best option for an international AI treaty",
-     "link": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-22T01:06:47.000Z",
-     "points": null,
-     "summary": "I often talk to people about international verification and mention that my favorite option for verification is shutting down all the GPUs and verifying this by…"
-    }
-   ]
-  },
-  {
-   "id": "block-sparse-featurizers-find",
-   "title": "Block-Sparse Featurizers Find Multidimensional Features in LLMs",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 57.05661882660104,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T00:49:18.000Z",
-   "latestAt": "2026-12-22T00:49:18.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Block-Sparse Featurizers Find Multidimensional Features in LLMs",
-     "link": "https://www.lesswrong.com/posts/MAmyupAuqesXzkKwu/block-sparse-featurizers-find-multidimensional-features-in",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-22T00:49:18.000Z",
-     "points": null,
-     "summary": "I think BSFs are clearly more useful than SAEs. Despite this, I believe the most important ideas in interpretability will come from metamodels, better metrics, and…"
     }
    ]
   },
@@ -1095,7 +1431,7 @@
      "kind": "org"
     }
    ],
-   "rank": 54.065362495368255,
+   "rank": 32.104745399214465,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1123,7 +1459,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 53.067742114946796,
+   "rank": 31.51234488916069,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1161,7 +1497,7 @@
      "kind": "org"
     }
    ],
-   "rank": 51.60444024376483,
+   "rank": 30.64341639505292,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1200,7 +1536,7 @@
      "kind": "org"
     }
    ],
-   "rank": 49.092472684785974,
+   "rank": 29.151775995175612,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1228,7 +1564,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 44.22482141357014,
+   "rank": 26.261298662892212,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1249,34 +1585,6 @@
    ]
   },
   {
-   "id": "nilay-patel-answers-your",
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 41.26162848301053,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T15:00:00.000Z",
-   "latestAt": "2026-12-21T15:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-     "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-21T15:00:00.000Z",
-     "points": null,
-     "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems…"
-    }
-   ]
-  },
-  {
    "id": "download-hidden-methane-problem",
    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
    "category": {
@@ -1284,7 +1592,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 38.15459349868971,
+   "rank": 22.656715012146574,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1312,7 +1620,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 36.90256127241459,
+   "rank": 21.913241298091336,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1346,7 +1654,7 @@
      "kind": "org"
     }
    ],
-   "rank": 36.77336736391773,
+   "rank": 21.836524203301177,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1374,7 +1682,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 36.351689126716266,
+   "rank": 21.586125947913505,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1402,7 +1710,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 33.51485661288601,
+   "rank": 19.90157633253756,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1430,7 +1738,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 31.861804088643005,
+   "rank": 18.91997132754204,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1464,7 +1772,7 @@
      "kind": "org"
     }
    ],
-   "rank": 31.712943076376153,
+   "rank": 18.831575639838917,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1492,7 +1800,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 31.270466926448183,
+   "rank": 18.568827301845644,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1520,7 +1828,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 31.270466926448183,
+   "rank": 18.568827301845644,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1554,7 +1862,7 @@
      "kind": "org"
     }
    ],
-   "rank": 30.733259021441285,
+   "rank": 18.249825963083328,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1588,7 +1896,7 @@
      "kind": "model"
     }
    ],
-   "rank": 28.745026978929516,
+   "rank": 17.069186814962045,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1620,7 +1928,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 28.21858639390146,
+   "rank": 16.756579256812635,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1652,7 +1960,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 21.010026153414046,
+   "rank": 12.476038434847837,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1686,7 +1994,7 @@
      "kind": "org"
     }
    ],
-   "rank": 20.71120209557817,
+   "rank": 12.298592657122722,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1720,7 +2028,7 @@
      "kind": "model"
     }
    ],
-   "rank": 18.964645247038884,
+   "rank": 11.261463516401397,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1758,7 +2066,7 @@
      "kind": "model"
     }
    ],
-   "rank": 18.964645247038884,
+   "rank": 11.261463516401397,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1790,7 +2098,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.01631923483575,
+   "rank": 10.698334670648402,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -1818,7 +2126,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 15.635233463224091,
+   "rank": 9.28441365092282,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1846,7 +2154,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 15.378758790158848,
+   "rank": 9.132115512150294,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1874,7 +2182,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 14.064786188795669,
+   "rank": 8.351860763429753,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1902,7 +2210,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.53504719698794,
+   "rank": 7.443481006178601,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1930,7 +2238,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.259964317679282,
+   "rank": 5.498692380918977,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1964,7 +2272,7 @@
      "kind": "org"
     }
    ],
-   "rank": 7.7258210623684125,
+   "rank": 4.587697312275961,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1992,7 +2300,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.2329857844240317,
+   "rank": 1.9197907994625054,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2020,7 +2328,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.8654530582632813,
+   "rank": 1.7015448827671174,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2048,7 +2356,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 2.853438596206724,
+   "rank": 1.6944105322766843,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2076,7 +2384,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3819990597859027,
+   "rank": 0.8206497821998551,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2104,7 +2412,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.289425890094079,
+   "rank": 0.7656785787050318,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2121,34 +2429,6 @@
      "date": "2026-12-19T13:00:00.000Z",
      "points": null,
      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks."
-    }
-   ]
-  },
-  {
-   "id": "dune-universe-hates-weapons",
-   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.1225104349500066,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-19T11:00:00.000Z",
-   "latestAt": "2026-12-19T11:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-     "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-19T11:00:00.000Z",
-     "points": null,
-     "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention."
     }
    ]
   }
