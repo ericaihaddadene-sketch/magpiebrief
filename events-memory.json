@@ -1,10 +1,22 @@
 {
- "anthropic-independent-assessment-plausible-worst": {
-  "id": "anthropic-independent-assessment-plausible-worst",
-  "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
+ "anthropic-safety-personal-takes-metr-alignment": {
+  "id": "anthropic-safety-personal-takes-metr-alignment",
+  "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
   "publishers": [
    "Alignment Forum"
+  ],
+  "sourceCount": 2,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "anthropic-anthropic": {
+  "id": "anthropic-anthropic",
+  "title": "llm-anthropic 0.32",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -24,42 +36,6 @@
   "hadPrimary": true,
   "category": "models"
  },
- "openai-update-openai-approach-safety": {
-  "id": "openai-update-openai-approach-safety",
-  "title": "An update on OpenAI's approach to safety cases",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
-  "publishers": [
-   "OpenAI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "tools"
- },
- "copyright-grammarly-settles-lawsuit-from": {
-  "id": "copyright-grammarly-settles-lawsuit-from",
-  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
-  "publishers": [
-   "The Verge"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "policy"
- },
- "claude-claude-opus-sonnet-system": {
-  "id": "claude-claude-opus-sonnet-system",
-  "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "models"
- },
  "anthropic-anthropic-crypto-notes": {
   "id": "anthropic-anthropic-crypto-notes",
   "title": "Anthropic's Crypto-Notes",
@@ -72,10 +48,34 @@
   "hadPrimary": true,
   "category": "general"
  },
- "anthropic-anthropic-speedrunning-trust-problem": {
-  "id": "anthropic-anthropic-speedrunning-trust-problem",
-  "title": "Anthropic is speedrunning the \"trust\" problem",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
+ "agents-bloom-design-language-agentic": {
+  "id": "agents-bloom-design-language-agentic",
+  "title": "Bloom: a (wip) design language for agentic development",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "smallcultfollowing.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "agents-take-wheel-robinhood": {
+  "id": "agents-take-wheel-robinhood",
+  "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "SCMP Tech"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "cloudflare-responsible-page-stops": {
+  "id": "cloudflare-responsible-page-stops",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
   "publishers": [
    "Hacker News"
   ],
@@ -96,27 +96,39 @@
   "hadPrimary": true,
   "category": "general"
  },
- "making-represent-knowledge-more": {
-  "id": "making-represent-knowledge-more",
-  "title": "Making AI represent knowledge more accurately using less space",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
+ "using-opentelemetry-traces-datasette": {
+  "id": "using-opentelemetry-traces-datasette",
+  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
   "publishers": [
-   "arXiv"
+   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": true,
+  "hadPrimary": false,
   "category": "general"
  },
- "worse-climate-than-previously": {
-  "id": "worse-climate-than-previously",
-  "title": "AI is worse for the climate than previously known",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
+ "datasette-export-database": {
+  "id": "datasette-export-database",
+  "title": "datasette-export-database 0.3a3",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
   "publishers": [
-   "skepticalscience.com"
+   "Simon Willison"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "asgi-gzip": {
+  "id": "asgi-gzip",
+  "title": "asgi-gzip 0.4",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
@@ -132,15 +144,51 @@
   "hadPrimary": false,
   "category": "general"
  },
- "consent-governed-corporations": {
-  "id": "consent-governed-corporations",
-  "title": "I do not consent to be governed by AI corporations",
+ "copyright-grammarly-settles-lawsuit-from": {
+  "id": "copyright-grammarly-settles-lawsuit-from",
+  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
   "firstSeen": "2026-12-22T23:47:07.342Z",
   "publishers": [
-   "humanparadox.org"
+   "The Verge"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "policy"
+ },
+ "china-semiconductor-industry-calls": {
+  "id": "china-semiconductor-industry-calls",
+  "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "SCMP Tech"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "claude-claude-opus-sonnet-system": {
+  "id": "claude-claude-opus-sonnet-system",
+  "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+  "firstSeen": "2026-12-22T23:47:07.342Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "models"
+ },
+ "help-understand-scheming-having": {
+  "id": "help-understand-scheming-having",
+  "title": "Help me understand AI scheming. I'm having trouble distinguishing it from paranoia",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
@@ -174,6 +222,18 @@
   "firstSeen": "2026-12-22T23:47:07.342Z",
   "publishers": [
    "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "short-unilateral-training-pauses": {
+  "id": "short-unilateral-training-pauses",
+  "title": "Short unilateral training pauses can make sense purely economically",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -216,10 +276,10 @@
   "hadPrimary": false,
   "category": "research"
  },
- "with-hong-kong-times": {
-  "id": "with-hong-kong-times",
-  "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
+ "hong-kong-sees-cyberattack": {
+  "id": "hong-kong-sees-cyberattack",
+  "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
   "publishers": [
    "SCMP Tech"
   ],
@@ -252,6 +312,18 @@
   "hadPrimary": true,
   "category": "general"
  },
+ "openai-update-openai-approach-safety": {
+  "id": "openai-update-openai-approach-safety",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "firstSeen": "2026-12-22T23:47:07.342Z",
+  "publishers": [
+   "OpenAI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "tools"
+ },
  "community-members-elected-national": {
   "id": "community-members-elected-national",
   "title": "MIT community members elected to the National Academy of Inventors for 2026",
@@ -276,6 +348,18 @@
   "hadPrimary": false,
   "category": "general"
  },
+ "care-about-systems-before": {
+  "id": "care-about-systems-before",
+  "title": "You can care about AI systems before knowing whether they're conscious",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "congress-just-made-harder": {
   "id": "congress-just-made-harder",
   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
@@ -291,18 +375,6 @@
  "safety-gradient-steering-necessary-deep": {
   "id": "safety-gradient-steering-necessary-deep",
   "title": "Gradient steering is necessary for deep alignment",
-  "firstSeen": "2026-12-22T23:47:07.342Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "which-arguments-about-digital": {
-  "id": "which-arguments-about-digital",
-  "title": "Which arguments about digital consciousness convince frontier LLMs?",
   "firstSeen": "2026-12-22T23:47:07.342Z",
   "publishers": [
    "LessWrong"
@@ -396,36 +468,12 @@
   "hadPrimary": false,
   "category": "general"
  },
- "model-populations-have-safety": {
-  "id": "model-populations-have-safety",
-  "title": "Model populations have safety-relevant genealogy",
-  "firstSeen": "2026-12-22T19:05:13.858Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "science-existential-questions-answered": {
   "id": "science-existential-questions-answered",
   "title": "AI in science: 5 existential questions, answered",
   "firstSeen": "2026-12-22T11:17:25.634Z",
   "publishers": [
    "MIT Tech Review"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "safety-shallow-review-technical-safety": {
-  "id": "safety-shallow-review-technical-safety",
-  "title": "Shallow review of technical AI safety, 2026",
-  "firstSeen": "2026-12-22T19:05:13.858Z",
-  "publishers": [
-   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -618,18 +666,6 @@
   "firstSeen": "2026-12-21T22:28:25.998Z",
   "publishers": [
    "Ars Technica AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "datasette-files-datasette-advent": {
-  "id": "datasette-files-datasette-advent",
-  "title": "Datasette Files (Datasette Advent Day 21)",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "Simon Willison"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -924,6 +960,18 @@
   "hadPrimary": true,
   "category": "general"
  },
+ "fetching-streaming-user-provided": {
+  "id": "fetching-streaming-user-provided",
+  "title": "Fetching and streaming user-provided URLs with safehttpx",
+  "firstSeen": "2026-12-23T05:44:30.532Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "chinese-developers-tailor-models": {
   "id": "chinese-developers-tailor-models",
   "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
@@ -1002,18 +1050,6 @@
   "firstSeen": "2026-12-20T14:17:16.503Z",
   "publishers": [
    "Wired AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "flexes-maths-muscles-hong": {
-  "id": "flexes-maths-muscles-hong",
-  "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
-  "firstSeen": "2026-12-20T07:52:20.513Z",
-  "publishers": [
-   "SCMP Tech"
   ],
   "sourceCount": 1,
   "independentCount": 1,
