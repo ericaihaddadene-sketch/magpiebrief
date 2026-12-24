@@ -1,4 +1,16 @@
 {
+ "openai-openai-codex-refuses-compose": {
+  "id": "openai-openai-codex-refuses-compose",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "firstSeen": "2026-12-24T21:13:02.482Z",
+  "publishers": [
+   "GitHub"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
  "anthropic-gpt-claude-popular-things-works-with": {
   "id": "anthropic-gpt-claude-popular-things-works-with",
   "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -12,18 +24,6 @@
   "hadPrimary": false,
   "category": "tools"
  },
- "openai-openai-banned-composing-music": {
-  "id": "openai-openai-banned-composing-music",
-  "title": "OpenAI has banned composing music in Codex",
-  "firstSeen": "2026-12-24T15:36:09.621Z",
-  "publishers": [
-   "reddit.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "policy"
- },
  "nvidia-jensen-huang-says-nvidia": {
   "id": "nvidia-jensen-huang-says-nvidia",
   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -33,6 +33,42 @@
   ],
   "sourceCount": 1,
   "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "doing-anything-about-danger": {
+  "id": "doing-anything-about-danger",
+  "title": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
+  "firstSeen": "2026-12-24T21:13:02.482Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "maven-tracks-your-vitals": {
+  "id": "maven-tracks-your-vitals",
+  "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+  "firstSeen": "2026-12-24T21:13:02.482Z",
+  "publishers": [
+   "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "cop31-progress-beyond-negotiating": {
+  "id": "cop31-progress-beyond-negotiating",
+  "title": "MIT at COP31: Progress beyond the negotiating table",
+  "firstSeen": "2026-12-24T21:13:02.482Z",
+  "publishers": [
+   "MIT News AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
@@ -59,6 +95,18 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
+ },
+ "update-models-verbalised-beliefs": {
+  "id": "update-models-verbalised-beliefs",
+  "title": "RL can update models’ verbalised beliefs about graders: two empirical illustrations",
+  "firstSeen": "2026-12-24T21:13:02.482Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "tools"
  },
  "robotics-unitree-deploys-humanoid-robots": {
   "id": "robotics-unitree-deploys-humanoid-robots",
@@ -132,30 +180,6 @@
   "hadPrimary": false,
   "category": "general"
  },
- "opus-passes-opus-most": {
-  "id": "opus-passes-opus-most",
-  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-  "firstSeen": "2026-12-24T07:15:17.736Z",
-  "publishers": [
-   "micjm.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "general"
- },
- "agents-your-leaks-frontier-agents": {
-  "id": "agents-your-leaks-frontier-agents",
-  "title": "Your Pen Leaks: Frontier AI Agents Recover Hidden Handwriting",
-  "firstSeen": "2026-12-24T15:36:09.621Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "anthropic-agents-inside-anthropic-agents-show": {
   "id": "anthropic-agents-inside-anthropic-agents-show",
   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -189,30 +213,6 @@
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "rate-beginner-understanding-landscape": {
-  "id": "rate-beginner-understanding-landscape",
-  "title": "Rate my beginner's understanding of the landscape of AI risk",
-  "firstSeen": "2026-12-24T07:15:17.736Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "show-tracking-sentiment-labs": {
-  "id": "show-tracking-sentiment-labs",
-  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-  "firstSeen": "2026-12-24T15:36:09.621Z",
-  "publishers": [
-   "adriankrebs.ch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
  },
@@ -840,108 +840,12 @@
   "hadPrimary": false,
   "category": "general"
  },
- "when-outthink-what-still": {
-  "id": "when-outthink-what-still",
-  "title": "When AI can outthink us, what still makes humans special?",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "Ars Technica AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "microsoft-microsoft-blasts-labs-creating": {
-  "id": "microsoft-microsoft-blasts-labs-creating",
-  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "congress-just-took-chip": {
   "id": "congress-just-took-chip",
   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
   "firstSeen": "2026-12-21T22:28:25.998Z",
   "publishers": [
    "Wired AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "robots-build-solar-farms": {
-  "id": "robots-build-solar-farms",
-  "title": "Robots build solar farms as US solar power growth faces labor shortage",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "Ars Technica AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "agents-from-prompt-action-agentic": {
-  "id": "agents-from-prompt-action-agentic",
-  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "Hugging Face"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "faster-lfm3-laptops-phones": {
-  "id": "faster-lfm3-laptops-phones",
-  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "Hugging Face"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "biologists-sense-reckoning-ahead": {
-  "id": "biologists-sense-reckoning-ahead",
-  "title": "Why biologists sense an AI reckoning ahead",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "MIT Tech Review"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "most-helpful-tips-prompts": {
-  "id": "most-helpful-tips-prompts",
-  "title": "70 of our most helpful tips and prompts of 2026",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "Google AI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "tech-policy-stories-2026": {
-  "id": "tech-policy-stories-2026",
-  "title": "The Top 6 Tech Policy Stories of 2026",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "IEEE Spectrum"
   ],
   "sourceCount": 1,
   "independentCount": 1,
