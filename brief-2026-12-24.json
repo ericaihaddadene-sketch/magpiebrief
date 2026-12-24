@@ -1,15 +1,15 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T00:08:18.671Z",
- "headline": "99 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2196 items read · 101 on-topic · 99 distinct developments · 13 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-24T07:15:17.812Z",
+ "headline": "94 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2197 items read · 96 on-topic · 94 distinct developments · 12 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "openai-tell-openai-nerfing-their",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "id": "openai-openai-just-codex-from",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
    "category": {
-    "id": "general",
-    "name": "Other"
+    "id": "policy",
+    "name": "Policy & Regulation"
    },
    "entities": [
     {
@@ -18,56 +18,112 @@
      "kind": "org"
     }
    ],
-   "rank": 141.3310816960624,
+   "rank": 172.06292967470418,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-23T19:26:21.000Z",
-   "latestAt": "2026-12-23T19:26:21.000Z",
+   "publishedAt": "2026-12-24T05:23:39.000Z",
+   "latestAt": "2026-12-24T05:23:39.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-     "link": "https://news.ycombinator.com/item?id=51027707",
-     "publisher": "Hacker News",
-     "publisherDomain": "news.ycombinator.com",
+     "title": "Did OpenAI just ban Codex from composing music through code?",
+     "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+     "publisher": "reddit.com",
+     "publisherDomain": "reddit.com",
      "kind": "discussion",
-     "date": "2026-12-23T19:26:21.000Z",
-     "points": 318,
+     "date": "2026-12-24T05:23:39.000Z",
+     "points": 60,
      "summary": ""
     }
    ]
   },
   {
-   "id": "agents-firecracker-gvisor-agent-sandboxes",
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "id": "anthropic-chinese-podcast-platform-accuses",
+   "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+   "category": {
+    "id": "tools",
+    "name": "Tools & Products"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 140.04995062952167,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-24T07:00:17.000Z",
+   "latestAt": "2026-12-24T07:00:17.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-24T07:00:17.000Z",
+     "points": null,
+     "summary": "A Chinese audio platform has accused US artificial intelligence company Anthropic of aggressively scraping its podcast content and blocked its web crawlers, adding to a growing…"
+    }
+   ]
+  },
+  {
+   "id": "opus-passes-opus-most",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
    "category": {
     "id": "general",
     "name": "Other"
    },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    }
-   ],
-   "rank": 130.06789388335704,
+   "entities": [],
+   "rank": 87.04193027411725,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-23T19:56:25.000Z",
-   "latestAt": "2026-12-23T19:56:25.000Z",
+   "publishedAt": "2026-12-23T23:53:32.000Z",
+   "latestAt": "2026-12-23T23:53:32.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-     "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-     "publisher": "e2b.dev",
-     "publisherDomain": "e2b.dev",
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+     "publisher": "micjm.com",
+     "publisherDomain": "micjm.com",
      "kind": "discussion",
-     "date": "2026-12-23T19:56:25.000Z",
-     "points": 95,
+     "date": "2026-12-23T23:53:32.000Z",
+     "points": 393,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "keeping-track-intent-generated",
+   "title": "Keeping track of intent in AI-generated code",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 81.76682763029339,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-24T05:52:15.000Z",
+   "latestAt": "2026-12-24T05:52:15.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Keeping track of intent in AI-generated code",
+     "link": "https://dlants.me/intents.html",
+     "publisher": "dlants.me",
+     "publisherDomain": "dlants.me",
+     "kind": "discussion",
+     "date": "2026-12-24T05:52:15.000Z",
+     "points": null,
      "summary": ""
     }
    ]
@@ -91,7 +147,7 @@
      "kind": "org"
     }
    ],
-   "rank": 124.78326726648673,
+   "rank": 76.19572794205503,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -112,6 +168,192 @@
    ]
   },
   {
+   "id": "sendai-model",
+   "title": "Ono-Sendai Model 7",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 82.4006087213659,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-23T23:06:06.000Z",
+   "latestAt": "2026-12-23T23:06:06.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Ono-Sendai Model 7",
+     "link": "https://runbeyondreality.com/",
+     "publisher": "runbeyondreality.com",
+     "publisherDomain": "runbeyondreality.com",
+     "kind": "discussion",
+     "date": "2026-12-23T23:06:06.000Z",
+     "points": 56,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "agents-firecracker-gvisor-agent-sandboxes",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    }
+   ],
+   "rank": 79.42265075626908,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-23T19:56:25.000Z",
+   "latestAt": "2026-12-23T19:56:25.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+     "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+     "publisher": "e2b.dev",
+     "publisherDomain": "e2b.dev",
+     "kind": "discussion",
+     "date": "2026-12-23T19:56:25.000Z",
+     "points": 154,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "datasette-edit-datasette-advent",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 72.17769980232227,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-23T23:55:15.000Z",
+   "latestAt": "2026-12-23T23:55:15.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Datasette Edit (Datasette Advent Day 23)",
+     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-23T23:55:15.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "robotics-china-robotics-sector-hunts",
+   "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "robotics",
+     "name": "Robotics",
+     "kind": "topic"
+    }
+   ],
+   "rank": 70.75731438867822,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-24T03:00:16.000Z",
+   "latestAt": "2026-12-24T03:00:16.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-24T03:00:16.000Z",
+     "points": null,
+     "summary": "China’s robotics industry is racing to secure tens of millions of hours of training data to power an upgrade in the “brains” of its humanoid robots…"
+    }
+   ]
+  },
+  {
+   "id": "perplexity-perplexity-engineering",
+   "title": "Perplexity for Engineering",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "perplexity",
+     "name": "Perplexity",
+     "kind": "org"
+    }
+   ],
+   "rank": 69.75486712245726,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-23T20:41:53.000Z",
+   "latestAt": "2026-12-23T20:41:53.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Perplexity for Engineering",
+     "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "publisher": "perplexity.ai",
+     "publisherDomain": "perplexity.ai",
+     "kind": "discussion",
+     "date": "2026-12-23T20:41:53.000Z",
+     "points": 70,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "rate-beginner-understanding-landscape",
+   "title": "Rate my beginner's understanding of the landscape of AI risk",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 67.23033113412102,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-24T06:40:21.000Z",
+   "latestAt": "2026-12-24T06:40:21.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Rate my beginner's understanding of the landscape of AI risk",
+     "link": "https://www.lesswrong.com/posts/mTSwWAQfzgLzuxT7i/rate-my-beginner-s-understanding-of-the-landscape-of-ai-risk",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-24T06:40:21.000Z",
+     "points": null,
+     "summary": "As a non-technical person learning about AI risk, I think the first question I need to answer for myself is this: The main question: Is rogue…"
+    }
+   ]
+  },
+  {
    "id": "safety-altman-proposes-federal-agency",
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "category": {
@@ -125,7 +367,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 88.2013124000954,
+   "rank": 53.85788776805679,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -159,7 +401,7 @@
      "kind": "org"
     }
    ],
-   "rank": 86.05687194541639,
+   "rank": 52.5484397542962,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -180,148 +422,36 @@
    ]
   },
   {
-   "id": "sendai-model",
-   "title": "Ono-Sendai Model 7",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 118.19367510709587,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-23T23:06:06.000Z",
-   "latestAt": "2026-12-23T23:06:06.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Ono-Sendai Model 7",
-     "link": "https://runbeyondreality.com/",
-     "publisher": "runbeyondreality.com",
-     "publisherDomain": "runbeyondreality.com",
-     "kind": "discussion",
-     "date": "2026-12-23T23:06:06.000Z",
-     "points": 10,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "perplexity-perplexity-engineering",
-   "title": "Perplexity for Engineering",
+   "id": "safety-instead-doom-predict-safety",
+   "title": "Instead of P(doom) predict AI Safety Subproblems",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [
     {
-     "id": "perplexity",
-     "name": "Perplexity",
-     "kind": "org"
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
     }
    ],
-   "rank": 111.05230127760943,
+   "rank": 50.0603303323062,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-23T20:41:53.000Z",
-   "latestAt": "2026-12-23T20:41:53.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-24T02:25:05.000Z",
+   "latestAt": "2026-12-24T02:25:05.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Perplexity for Engineering",
-     "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-     "publisher": "perplexity.ai",
-     "publisherDomain": "perplexity.ai",
-     "kind": "discussion",
-     "date": "2026-12-23T20:41:53.000Z",
-     "points": 37,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "show-tracking-sentiment-labs",
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 93.32000316414374,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-23T17:46:50.000Z",
-   "latestAt": "2026-12-23T17:46:50.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-     "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-     "publisher": "adriankrebs.ch",
-     "publisherDomain": "adriankrebs.ch",
-     "kind": "discussion",
-     "date": "2026-12-23T17:46:50.000Z",
-     "points": 307,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "inference-engineering-decision-models",
-   "title": "Inference engineering for decision models",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 89.97645127906635,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-23T17:15:15.000Z",
-   "latestAt": "2026-12-23T17:15:15.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Inference engineering for decision models",
-     "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-     "publisher": "baseten.co",
-     "publisherDomain": "baseten.co",
-     "kind": "discussion",
-     "date": "2026-12-23T17:15:15.000Z",
-     "points": 97,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "beating-optimized-cuda-with",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 85.32802699599499,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-23T16:29:20.000Z",
-   "latestAt": "2026-12-23T16:29:20.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Beating optimized CUDA with ordinary Rust",
-     "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-     "publisher": "vectorware.com",
-     "publisherDomain": "vectorware.com",
-     "kind": "discussion",
-     "date": "2026-12-23T16:29:20.000Z",
-     "points": 277,
-     "summary": ""
+     "title": "Instead of P(doom) predict AI Safety Subproblems",
+     "link": "https://www.lesswrong.com/posts/Mur5whnHkhdhCYyNa/instead-of-p-doom-predict-ai-safety-subproblems",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-24T02:25:05.000Z",
+     "points": null,
+     "summary": "Previous: The Open Problems of the AI Alignment Field and their Cruxes TL;DR: It is possible to estimate the probability that AI safety subproblems get solved…"
     }
    ]
   },
@@ -339,7 +469,7 @@
      "kind": "model"
     }
    ],
-   "rank": 80.8539456729421,
+   "rank": 49.371405177109,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -367,7 +497,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 75.1866718212801,
+   "rank": 45.91082856268068,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -395,7 +525,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 74.46024241517523,
+   "rank": 45.467252924622834,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -416,6 +546,62 @@
    ]
   },
   {
+   "id": "reviewing-2027-insufficient-divergence",
+   "title": "Reviewing AI-2027: Insufficient Divergence",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 43.60271020040889,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-24T00:25:32.000Z",
+   "latestAt": "2026-12-24T00:25:32.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Reviewing AI-2027: Insufficient Divergence",
+     "link": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-24T00:25:32.000Z",
+     "points": null,
+     "summary": "It seems that Anthropic is now in the lead; they are IMO the most likely single company to automate AI R&D first. I'm getting increasingly concerned…"
+    }
+   ]
+  },
+  {
+   "id": "beating-optimized-cuda-with",
+   "title": "Beating optimized CUDA by 18% with ordinary Rust",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 42.82602838646466,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-23T20:32:26.000Z",
+   "latestAt": "2026-12-23T20:32:26.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Beating optimized CUDA by 18% with ordinary Rust",
+     "link": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+     "publisher": "vectorware.com",
+     "publisherDomain": "vectorware.com",
+     "kind": "discussion",
+     "date": "2026-12-23T20:32:26.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "chip-crunch-expected-worsen",
    "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
    "category": {
@@ -423,7 +609,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 68.79632137042326,
+   "rank": 42.008723616446034,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -457,7 +643,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 68.22546314386405,
+   "rank": 41.660143561786164,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -491,7 +677,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 66.82654995437035,
+   "rank": 40.80593280792301,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -512,40 +698,6 @@
    ]
   },
   {
-   "id": "safety-take-basically-naive-alignment",
-   "title": "My take on the basically Naive alignment plan.",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 66.69030050422077,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-23T23:26:23.000Z",
-   "latestAt": "2026-12-23T23:26:23.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "My take on the basically Naive alignment plan.",
-     "link": "https://www.lesswrong.com/posts/9H8smcWTkJzaLZpNC/my-take-on-the-basically-naive-alignment-plan",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-23T23:26:23.000Z",
-     "points": null,
-     "summary": "Here is my take on the Naive alignment plan. The basic idea is to stick together a collection of techniques that seem to work with current…"
-    }
-   ]
-  },
-  {
    "id": "palo-alto-networks-acquire",
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
    "category": {
@@ -553,7 +705,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 66.26998892080358,
+   "rank": 40.466082970474545,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -574,34 +726,6 @@
    ]
   },
   {
-   "id": "ignorance-within-model-versus",
-   "title": "SOA: ignorance within the model versus ignorance between submodels",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 65.67724525721168,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-23T23:13:08.000Z",
-   "latestAt": "2026-12-23T23:13:08.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "SOA: ignorance within the model versus ignorance between submodels",
-     "link": "https://www.lesswrong.com/posts/XMFq5zNS92aHooGzw/soa-ignorance-within-the-model-versus-ignorance-between",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-23T23:13:08.000Z",
-     "points": null,
-     "summary": "SOA (Stream of Observation Assumption) was introduced as an anthropic theory derived from the stream of observations. It used a universal prior derived from a choice…"
-    }
-   ]
-  },
-  {
    "id": "cloudflare-reports-jump-cyberattack",
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "category": {
@@ -609,7 +733,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 59.81677468893495,
+   "rank": 36.52559185548257,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -630,40 +754,6 @@
    ]
   },
   {
-   "id": "safety-pledge-cooperative-alignment",
-   "title": "A Pledge for Cooperative Alignment",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 59.81489255667595,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-23T21:52:12.000Z",
-   "latestAt": "2026-12-23T21:52:12.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "A Pledge for Cooperative Alignment",
-     "link": "https://www.lesswrong.com/posts/BLZZKpMcn6qkahrtx/a-pledge-for-cooperative-alignment",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-23T21:52:12.000Z",
-     "points": null,
-     "summary": "If and when AI systems become more powerful than humans, our relationship with them will be fundamentally changed. Solving the alignment problem in this instance will…"
-    }
-   ]
-  },
-  {
    "id": "friend-pendant-month",
    "title": "Friend’s AI pendant is now $999 per month",
    "category": {
@@ -671,7 +761,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 58.662887837485826,
+   "rank": 35.82100020201057,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -699,7 +789,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 57.69693042625396,
+   "rank": 35.23116288069207,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -727,7 +817,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 54.39053732271424,
+   "rank": 33.21219803944639,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -759,7 +849,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 49.27117871472965,
+   "rank": 30.086191930800652,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -787,7 +877,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 49.182310185121466,
+   "rank": 30.031926623817032,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -815,7 +905,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 49.07995393740268,
+   "rank": 29.9694253848673,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -843,7 +933,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 46.61360832526709,
+   "rank": 28.46341417527113,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -877,7 +967,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 44.0048101783544,
+   "rank": 26.87041794899518,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -905,7 +995,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 43.901546549283665,
+   "rank": 26.80736264070468,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -939,7 +1029,7 @@
      "kind": "org"
     }
    ],
-   "rank": 39.846864584982555,
+   "rank": 24.33147424147201,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -967,7 +1057,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 38.85439776543955,
+   "rank": 23.72544962430986,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1006,7 +1096,7 @@
      "kind": "org"
     }
    ],
-   "rank": 38.05087762191228,
+   "rank": 23.23480048846527,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 1,
@@ -1044,7 +1134,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 34.48095042814181,
+   "rank": 21.054915258752803,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1078,7 +1168,7 @@
      "kind": "org"
     }
    ],
-   "rank": 33.511543581760655,
+   "rank": 20.462971627606496,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1106,7 +1196,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 30.484542620118916,
+   "rank": 18.61461049068395,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1140,7 +1230,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 29.653297545021854,
+   "rank": 18.107031830638086,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -1168,7 +1258,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 28.232594698307174,
+   "rank": 17.239515776874292,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1196,7 +1286,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 24.395068321087358,
+   "rank": 14.896227912928193,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1221,30 +1311,34 @@
    ]
   },
   {
-   "id": "using-opentelemetry-traces-datasette",
-   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "id": "sonnet-another-machine",
+   "title": "A Sonnet for Another Machine",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.478238333166132,
+   "rank": 14.896227912928193,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
-   "publishedAt": "2026-12-22T23:58:27.000Z",
-   "latestAt": "2026-12-22T23:58:27.000Z",
-   "primary": null,
+   "publishedAt": "2026-12-23T00:00:00.000Z",
+   "latestAt": "2026-12-23T00:00:00.000Z",
+   "primary": {
+    "publisher": "OpenAI",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "A Sonnet for Another Machine"
+   },
    "sources": [
     {
-     "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-     "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-22T23:58:27.000Z",
+     "title": "A Sonnet for Another Machine",
+     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "publisher": "OpenAI",
+     "publisherDomain": "openai.com",
+     "kind": "primary",
+     "date": "2026-12-23T00:00:00.000Z",
      "points": null,
-     "summary": ""
+     "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
    ]
   },
@@ -1256,7 +1350,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.44925956372257,
+   "rank": 13.708069292375269,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1284,7 +1378,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 22.24530987362025,
+   "rank": 13.583532602149685,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1312,7 +1406,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 19.60303887309577,
+   "rank": 11.970097029292102,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1346,7 +1440,7 @@
      "kind": "org"
     }
    ],
-   "rank": 18.58623875451834,
+   "rank": 11.349213902060637,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1380,7 +1474,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 17.952635352098813,
+   "rank": 10.96232010186212,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1414,7 +1508,7 @@
      "kind": "model"
     }
    ],
-   "rank": 17.249918237349995,
+   "rank": 10.533223771331851,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1452,7 +1546,7 @@
      "kind": "org"
     }
    ],
-   "rank": 16.300437113054638,
+   "rank": 9.953447275510317,
    "deltas": [],
    "sourceCount": 2,
    "independentCount": 1,
@@ -1490,7 +1584,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 15.523333857054414,
+   "rank": 9.478928940046119,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1524,7 +1618,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 14.683898433291745,
+   "rank": 8.966349051932207,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1562,7 +1656,7 @@
      "kind": "org"
     }
    ],
-   "rank": 14.335069816284776,
+   "rank": 8.753345730396278,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1594,7 +1688,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.74662366491534,
+   "rank": 8.3940260568495,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1628,7 +1722,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 13.57389283688274,
+   "rank": 8.288552370607013,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1656,7 +1750,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.01014444586899,
+   "rank": 7.944313756164265,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1690,7 +1784,7 @@
      "kind": "org"
     }
    ],
-   "rank": 10.748899880057232,
+   "rank": 6.563542283182346,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1733,7 +1827,7 @@
      "kind": "model"
     }
    ],
-   "rank": 9.463553905365284,
+   "rank": 5.778678460135561,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1761,7 +1855,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.382899242465381,
+   "rank": 5.72942874191449,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1789,7 +1883,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.298912408311061,
+   "rank": 5.6781443180800775,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1823,7 +1917,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 9.097726064910528,
+   "rank": 5.555294995224423,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1851,7 +1945,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 8.318748639041045,
+   "rank": 5.079632245604353,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1879,7 +1973,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.621135655029729,
+   "rank": 4.653652622670987,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1907,7 +2001,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 6.856909387491899,
+   "rank": 4.1869972926488375,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -1935,7 +2029,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.755232449164205,
+   "rank": 4.124910856698631,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1956,34 +2050,6 @@
    ]
   },
   {
-   "id": "investigating-pangram-false-positives",
-   "title": "Investigating Pangram's false positives and building my own AI detector",
-   "category": {
-    "id": "business",
-    "name": "Business"
-   },
-   "entities": [],
-   "rank": 6.502037112812348,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-22T10:13:44.000Z",
-   "latestAt": "2026-12-22T10:13:44.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Investigating Pangram's false positives and building my own AI detector",
-     "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-     "publisher": "xda-developers.com",
-     "publisherDomain": "xda-developers.com",
-     "kind": "discussion",
-     "date": "2026-12-22T10:13:44.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "openai-opening-openai-office-canada",
    "title": "Opening an OpenAI Office in Canada",
    "category": {
@@ -1997,7 +2063,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.239701551727991,
+   "rank": 3.8101150281611043,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2040,7 +2106,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.196364790597114,
+   "rank": 3.78365253736924,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2079,7 +2145,7 @@
      "kind": "org"
     }
    ],
-   "rank": 5.8828098870987535,
+   "rank": 3.5921882117009942,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2107,7 +2173,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.264163107633319,
+   "rank": 2.603802730664984,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2135,7 +2201,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.256021426293619,
+   "rank": 2.5988312200615136,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2169,7 +2235,7 @@
      "kind": "org"
     }
    ],
-   "rank": 4.062618365765978,
+   "rank": 2.480734560902447,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2197,7 +2263,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.5263437127270323,
+   "rank": 2.1532720856820244,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2231,7 +2297,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 3.4569660476289883,
+   "rank": 2.110908379306424,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2270,7 +2336,7 @@
      "kind": "model"
     }
    ],
-   "rank": 3.396744343307251,
+   "rank": 2.074135527471198,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2298,7 +2364,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.344750059984916,
+   "rank": 2.0423865409816044,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2326,7 +2392,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.206337263907522,
+   "rank": 1.957868287976664,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2360,7 +2426,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.1198507758639953,
+   "rank": 1.9050575140805521,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2398,7 +2464,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.080161496979359,
+   "rank": 1.8808222655383584,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2426,7 +2492,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.0689139994502552,
+   "rank": 1.873954267284023,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2454,7 +2520,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.068389737716452,
+   "rank": 1.8736341401923526,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2488,7 +2554,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 3.05118299180633,
+   "rank": 1.8631272785044335,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2520,7 +2586,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.7372423805894055,
+   "rank": 1.671427430229409,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2552,7 +2618,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.722378278608203,
+   "rank": 1.6623510444649305,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2580,7 +2646,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.450439284835005,
+   "rank": 1.496298415452355,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2612,7 +2678,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0421113738340404,
+   "rank": 1.2469633635713,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2640,7 +2706,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7618144484757716,
+   "rank": 1.0758071762438572,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2668,7 +2734,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7040010041709723,
+   "rank": 1.0405048671270911,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2702,7 +2768,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.6980353870912708,
+   "rank": 1.036862114809661,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2730,7 +2796,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.6785641061055399,
+   "rank": 1.0249724723826548,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2758,7 +2824,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.5475714246884618,
+   "rank": 0.9449851236434982,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2786,7 +2852,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.471240593869868,
+   "rank": 0.8983756434940178,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2807,40 +2873,6 @@
    ]
   },
   {
-   "id": "openai-openai-halts-experiment-after",
-   "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.4643668348233858,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T04:58:58.000Z",
-   "latestAt": "2026-12-21T04:58:58.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-21T04:58:58.000Z",
-     "points": null,
-     "summary": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a…"
-    }
-   ]
-  },
-  {
    "id": "2026-year-fire",
    "title": "2026 Was the Year of ‘Too Big to Fire’",
    "category": {
@@ -2848,7 +2880,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.443935195993955,
+   "rank": 0.8817022968708725,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2876,7 +2908,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.443935195993955,
+   "rank": 0.8817022968708725,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2910,7 +2942,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.4191292535873328,
+   "rank": 0.866555179149354,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -2927,194 +2959,6 @@
      "date": "2026-12-21T10:45:00.000Z",
      "points": null,
      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies…"
-    }
-   ]
-  },
-  {
-   "id": "gpt-helps-physicists-make-progress",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "gpt",
-     "name": "GPT",
-     "kind": "model"
-    }
-   ],
-   "rank": 1.3273212792856277,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T06:00:00.000Z",
-   "latestAt": "2026-12-21T06:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/gpt-ada-physics",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems"
-   },
-   "sources": [
-    {
-     "title": "GPT-Ada helps physicists make progress on decades-old problems",
-     "link": "https://openai.com/index/gpt-ada-physics",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-21T06:00:00.000Z",
-     "points": null,
-     "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
-    }
-   ]
-  },
-  {
-   "id": "next-generation-game-development",
-   "title": "The next generation of game development",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.3030125252427271,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T05:44:00.000Z",
-   "latestAt": "2026-12-21T05:44:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/next-generation-game-development",
-    "title": "The next generation of game development"
-   },
-   "sources": [
-    {
-     "title": "The next generation of game development",
-     "link": "https://openai.com/index/next-generation-game-development",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-21T05:44:00.000Z",
-     "points": null,
-     "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
-    }
-   ]
-  },
-  {
-   "id": "fetching-streaming-user-provided",
-   "title": "Fetching and streaming user-provided URLs with safehttpx",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.1365861715441672,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T04:55:00.000Z",
-   "latestAt": "2026-12-21T04:55:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Fetching and streaming user-provided URLs with safehttpx",
-     "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-     "publisher": "Simon Willison",
-     "publisherDomain": "simonwillison.net",
-     "kind": "coverage",
-     "date": "2026-12-21T04:55:00.000Z",
-     "points": null,
-     "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider…"
-    }
-   ]
-  },
-  {
-   "id": "chinese-developers-tailor-models",
-   "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.9701523262516192,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T06:00:10.000Z",
-   "latestAt": "2026-12-21T06:00:10.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
-     "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-21T06:00:10.000Z",
-     "points": null,
-     "summary": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the…"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-nvidia-could-reap-higher",
-   "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.9563539210172531,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T05:47:46.000Z",
-   "latestAt": "2026-12-21T05:47:46.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
-     "link": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-21T05:47:46.000Z",
-     "points": null,
-     "summary": "Nvidia could generate substantially higher profits by renting out its artificial intelligence chips rather than selling them outright, according to a Bernstein research note, after CEO…"
-    }
-   ]
-  },
-  {
-   "id": "letting-wild-sowing-seeds",
-   "title": "Letting AI run wild is sowing the seeds of humanity’s destruction",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7101247045668594,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-21T01:30:05.000Z",
-   "latestAt": "2026-12-21T01:30:05.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Letting AI run wild is sowing the seeds of humanity’s destruction",
-     "link": "https://www.scmp.com/opinion/world-opinion/article/3378622/letting-ai-run-wild-sowing-seeds-humanitys-destruction",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-21T01:30:05.000Z",
-     "points": null,
-     "summary": "Chinese regulators have scored a rare victory over the AI slop consuming our lives and digital devices by removing half a million low-quality, AI-generated shows this…"
     }
    ]
   }
