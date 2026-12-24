@@ -1,10 +1,22 @@
 {
- "anthropic-auditors-peek-inside-anthropic": {
-  "id": "anthropic-auditors-peek-inside-anthropic",
-  "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
+ "openai-tell-openai-nerfing-their": {
+  "id": "openai-tell-openai-nerfing-their",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
   "publishers": [
-   "theatlantic.com"
+   "Hacker News"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "agents-firecracker-gvisor-agent-sandboxes": {
+  "id": "agents-firecracker-gvisor-agent-sandboxes",
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
+  "publishers": [
+   "e2b.dev"
   ],
   "sourceCount": 1,
   "independentCount": 0,
@@ -23,15 +35,15 @@
   "hadPrimary": false,
   "category": "general"
  },
- "human-collected-security-bounty": {
-  "id": "human-collected-security-bounty",
-  "title": "No human or AI has collected our security bounty yet",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
+ "safety-altman-proposes-federal-agency": {
+  "id": "safety-altman-proposes-federal-agency",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
   "publishers": [
-   "blog.okturtles.org"
+   "TechCrunch"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
@@ -47,17 +59,29 @@
   "hadPrimary": false,
   "category": "research"
  },
- "claude-claude-refusing-math": {
-  "id": "claude-claude-refusing-math",
-  "title": "Claude is refusing to do a ton of math now",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
+ "sendai-model": {
+  "id": "sendai-model",
+  "title": "Ono-Sendai Model 7",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
   "publishers": [
-   "The Verge"
+   "runbeyondreality.com"
   ],
   "sourceCount": 1,
-  "independentCount": 1,
+  "independentCount": 0,
   "hadPrimary": false,
-  "category": "models"
+  "category": "general"
+ },
+ "perplexity-perplexity-engineering": {
+  "id": "perplexity-perplexity-engineering",
+  "title": "Perplexity for Engineering",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
+  "publishers": [
+   "perplexity.ai"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
  },
  "show-tracking-sentiment-labs": {
   "id": "show-tracking-sentiment-labs",
@@ -73,7 +97,7 @@
  },
  "inference-engineering-decision-models": {
   "id": "inference-engineering-decision-models",
-  "title": "Inference Engineering for Decision Models",
+  "title": "Inference engineering for decision models",
   "firstSeen": "2026-12-23T19:52:27.796Z",
   "publishers": [
    "baseten.co"
@@ -94,6 +118,18 @@
   "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
+ },
+ "claude-claude-refusing-math": {
+  "id": "claude-claude-refusing-math",
+  "title": "Claude is refusing to do a ton of math now",
+  "firstSeen": "2026-12-23T19:52:27.796Z",
+  "publishers": [
+   "The Verge"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "models"
  },
  "regulations-from-principles-lack": {
   "id": "regulations-from-principles-lack",
@@ -119,24 +155,48 @@
   "hadPrimary": false,
   "category": "policy"
  },
- "show-inferrax-rust-metal": {
-  "id": "show-inferrax-rust-metal",
-  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
-  "publishers": [
-   "GitHub"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
  "chip-crunch-expected-worsen": {
   "id": "chip-crunch-expected-worsen",
   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
   "firstSeen": "2026-12-23T19:52:27.796Z",
   "publishers": [
    "Ars Technica AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "regulation-quantitative-analysis-case-studies": {
+  "id": "regulation-quantitative-analysis-case-studies",
+  "title": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "safety-most-safety-donors-recommend": {
+  "id": "safety-most-safety-donors-recommend",
+  "title": "For most US AI safety donors, I recommend political giving",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "safety-take-basically-naive-alignment": {
+  "id": "safety-take-basically-naive-alignment",
+  "title": "My take on the basically Naive alignment plan.",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
+  "publishers": [
+   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -155,15 +215,15 @@
   "hadPrimary": false,
   "category": "business"
  },
- "deepseek-what-your-experience-with": {
-  "id": "deepseek-what-your-experience-with",
-  "title": "Ask HN: What is your experience with DeepSeek harness?",
-  "firstSeen": "2026-12-23T13:31:18.236Z",
+ "ignorance-within-model-versus": {
+  "id": "ignorance-within-model-versus",
+  "title": "SOA: ignorance within the model versus ignorance between submodels",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
   "publishers": [
-   "Hacker News"
+   "LessWrong"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
@@ -179,10 +239,10 @@
   "hadPrimary": false,
   "category": "security"
  },
- "help-help-when-agents": {
-  "id": "help-help-when-agents",
-  "title": "To help, or not to help: when do agents help each other in the AI Village?",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
+ "safety-pledge-cooperative-alignment": {
+  "id": "safety-pledge-cooperative-alignment",
+  "title": "A Pledge for Cooperative Alignment",
+  "firstSeen": "2026-12-24T00:08:18.607Z",
   "publishers": [
    "LessWrong"
   ],
@@ -257,30 +317,6 @@
   "firstSeen": "2026-12-23T13:31:18.236Z",
   "publishers": [
    "MIT Tech Review"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "everyone-asking-guardrails-most": {
-  "id": "everyone-asking-guardrails-most",
-  "title": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "safety-help-with-your-safety": {
-  "id": "safety-help-with-your-safety",
-  "title": "I can help you with your AI safety writing",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
-  "publishers": [
-   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
@@ -382,18 +418,6 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "gpt-othello-already-kinda-clean": {
-  "id": "gpt-othello-already-kinda-clean",
-  "title": "Othello-GPT is already (kinda) clean",
-  "firstSeen": "2026-12-23T19:52:27.796Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "models"
  },
  "meet-russia-hawk-wants": {
   "id": "meet-russia-hawk-wants",
@@ -923,18 +947,6 @@
   "hadPrimary": true,
   "category": "general"
  },
- "google-search-google-blames-editorial-lapse": {
-  "id": "google-search-google-blames-editorial-lapse",
-  "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "faster-lfm3-laptops-phones": {
   "id": "faster-lfm3-laptops-phones",
   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1162,30 +1174,6 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "gpt-introducing-cyber-cyber-critical": {
-  "id": "gpt-introducing-cyber-cyber-critical",
-  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-  "firstSeen": "2026-12-21T22:28:25.998Z",
-  "publishers": [
-   "OpenAI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "models"
- },
- "gpt-hebbia-gets-right-answer": {
-  "id": "gpt-hebbia-gets-right-answer",
-  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-  "firstSeen": "2026-12-22T03:46:16.584Z",
-  "publishers": [
-   "OpenAI"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "models"
  },
  "letting-wild-sowing-seeds": {
   "id": "letting-wild-sowing-seeds",
