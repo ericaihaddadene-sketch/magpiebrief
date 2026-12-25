@@ -1,21 +1,60 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T17:35:35.403Z",
- "headline": "58 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2197 items read · 58 on-topic · 58 distinct developments · 4 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-25T22:42:06.535Z",
+ "headline": "54 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2197 items read · 54 on-topic · 54 distinct developments · 4 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "anthropic-claude-does-anthropic-opted-claude",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "id": "safety-recreation-wedding-alignment-incident",
+   "title": "Recreation of the EIM-1 wedding alignment incident",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 113.97438815391843,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-25T20:44:57.000Z",
+   "latestAt": "2026-12-25T20:44:57.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Recreation of the EIM-1 wedding alignment incident",
+     "link": "https://heartofthelake.art/",
+     "publisher": "heartofthelake.art",
+     "publisherDomain": "heartofthelake.art",
+     "kind": "discussion",
+     "date": "2026-12-25T20:44:57.000Z",
+     "points": 14,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "openai-gpt-claude-trying-recreate-openai-incident",
+   "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
    "category": {
     "id": "models",
     "name": "Models"
    },
    "entities": [
     {
-     "id": "anthropic",
-     "name": "Anthropic",
+     "id": "openai",
+     "name": "OpenAI",
      "kind": "org"
+    },
+    {
+     "id": "gpt",
+     "name": "GPT",
+     "kind": "model"
     },
     {
      "id": "claude",
@@ -23,50 +62,60 @@
      "kind": "model"
     }
    ],
-   "rank": 283.6107752626311,
+   "rank": 110.82256620923616,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-25T15:34:21.000Z",
-   "latestAt": "2026-12-25T15:34:21.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-25T19:09:03.000Z",
+   "latestAt": "2026-12-25T19:09:03.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-     "link": "https://news.ycombinator.com/item?id=51050528",
-     "publisher": "Hacker News",
-     "publisherDomain": "news.ycombinator.com",
-     "kind": "discussion",
-     "date": "2026-12-25T15:34:21.000Z",
-     "points": 86,
-     "summary": ""
+     "title": "Trying to recreate OpenAI's EIM-1 incident with GPT-6.3 Astra and Claude Opus 5.6",
+     "link": "https://www.lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-25T19:09:03.000Z",
+     "points": null,
+     "summary": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental…"
     }
    ]
   },
   {
-   "id": "inference-cooperative-under-users",
-   "title": "Inference Cooperative is AI under users' control",
+   "id": "open-source-show-rogue-edit-open",
+   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
    "category": {
-    "id": "general",
-    "name": "Other"
+    "id": "opensource",
+    "name": "Open Source"
    },
-   "entities": [],
-   "rank": 128.3340508609685,
+   "entities": [
+    {
+     "id": "open-source",
+     "name": "Open Models",
+     "kind": "topic"
+    }
+   ],
+   "rank": 102.90447561119197,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-25T15:49:54.000Z",
-   "latestAt": "2026-12-25T15:49:54.000Z",
-   "primary": null,
+   "independentCount": 1,
+   "publishedAt": "2026-12-25T17:48:18.000Z",
+   "latestAt": "2026-12-25T17:48:18.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/italianconcerto/roguelm",
+    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
+   },
    "sources": [
     {
-     "title": "Inference Cooperative is AI under users' control",
-     "link": "https://docs.inference.coop/",
-     "publisher": "docs.inference.coop",
-     "publisherDomain": "docs.inference.coop",
-     "kind": "discussion",
-     "date": "2026-12-25T15:49:54.000Z",
-     "points": 56,
+     "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+     "link": "https://github.com/italianconcerto/roguelm",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-12-25T17:48:18.000Z",
+     "points": 51,
      "summary": ""
     }
    ]
@@ -79,7 +128,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 105.67510288290865,
+   "rank": 74.16295755243566,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -100,40 +149,6 @@
    ]
   },
   {
-   "id": "anthropic-metr-anthropic-control-report",
-   "title": "METR at Anthropic: The Control Report",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 103.98095514822144,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-25T13:00:59.000Z",
-   "latestAt": "2026-12-25T13:00:59.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "METR at Anthropic: The Control Report",
-     "link": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-25T13:00:59.000Z",
-     "points": null,
-     "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two reports. METR’s Ajeya…"
-    }
-   ]
-  },
-  {
    "id": "build-release-datasette-plugins",
    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
    "category": {
@@ -141,7 +156,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 90.65882562621813,
+   "rank": 63.624509967317096,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -162,91 +177,135 @@
    ]
   },
   {
-   "id": "think-suffer-from-what",
-   "title": "I think I suffer from what I'd call AGI nihilism",
+   "id": "google-mcp-infrastructure-google-builds-data-center",
+   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
    "category": {
-    "id": "general",
-    "name": "Other"
+    "id": "tools",
+    "name": "Tools & Products"
    },
-   "entities": [],
-   "rank": 126.01254353468829,
+   "entities": [
+    {
+     "id": "mcp",
+     "name": "Model Context Protocol",
+     "kind": "product"
+    },
+    {
+     "id": "infrastructure",
+     "name": "AI Infrastructure",
+     "kind": "topic"
+    },
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 97.02721792338842,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-25T16:47:52.000Z",
-   "latestAt": "2026-12-25T16:47:52.000Z",
+   "publishedAt": "2026-12-25T17:35:19.000Z",
+   "latestAt": "2026-12-25T17:35:19.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "I think I suffer from what I'd call AGI nihilism",
-     "link": "https://twitter.com/nicbstme/status/2135928039590805633",
-     "publisher": "X",
-     "publisherDomain": "twitter.com",
+     "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+     "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+     "publisher": "developers.googleblog.com",
+     "publisherDomain": "developers.googleblog.com",
      "kind": "discussion",
-     "date": "2026-12-25T16:47:52.000Z",
-     "points": 18,
+     "date": "2026-12-25T17:35:19.000Z",
+     "points": 29,
      "summary": ""
     }
    ]
   },
   {
-   "id": "grug-brained-developer-appendix",
-   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "id": "inference-cooperative",
+   "title": "Inference Cooperative",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 120.79265723142062,
+   "rank": 90.06504376986472,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-25T14:59:14.000Z",
-   "latestAt": "2026-12-25T14:59:14.000Z",
+   "publishedAt": "2026-12-25T15:49:54.000Z",
+   "latestAt": "2026-12-25T15:49:54.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-     "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-     "publisher": "blog.remote-mcp.com",
-     "publisherDomain": "blog.remote-mcp.com",
+     "title": "Inference Cooperative",
+     "link": "https://docs.inference.coop/",
+     "publisher": "docs.inference.coop",
+     "publisherDomain": "docs.inference.coop",
      "kind": "discussion",
-     "date": "2026-12-25T14:59:14.000Z",
-     "points": 52,
+     "date": "2026-12-25T15:49:54.000Z",
+     "points": 235,
      "summary": ""
     }
    ]
   },
   {
-   "id": "perplexity-perplexity-made-sessions-faster",
-   "title": "How Perplexity made sessions faster",
+   "id": "anthropic-metr-anthropic-control-report",
+   "title": "METR at Anthropic: The Control Report",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [
     {
-     "id": "perplexity",
-     "name": "Perplexity",
+     "id": "anthropic",
+     "name": "Anthropic",
      "kind": "org"
     }
    ],
-   "rank": 98.0065941462137,
+   "rank": 63.31567815490885,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-25T12:30:48.000Z",
-   "latestAt": "2026-12-25T12:30:48.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-25T13:00:59.000Z",
+   "latestAt": "2026-12-25T13:00:59.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "How Perplexity made sessions faster",
-     "link": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-     "publisher": "perplexity.ai",
-     "publisherDomain": "perplexity.ai",
+     "title": "METR at Anthropic: The Control Report",
+     "link": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-25T13:00:59.000Z",
+     "points": null,
+     "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two reports. METR’s Ajeya…"
+    }
+   ]
+  },
+  {
+   "id": "grug-brained-developer-appendix",
+   "title": "The Grug Brained AI-Developer: An LLM appendix",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 53.3923667485837,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-25T15:10:08.000Z",
+   "latestAt": "2026-12-25T15:10:08.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Grug Brained AI-Developer: An LLM appendix",
+     "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+     "publisher": "blog.remote-mcp.com",
+     "publisherDomain": "blog.remote-mcp.com",
      "kind": "discussion",
-     "date": "2026-12-25T12:30:48.000Z",
-     "points": 32,
+     "date": "2026-12-25T15:10:08.000Z",
+     "points": null,
      "summary": ""
     }
    ]
@@ -259,7 +318,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 66.7530696146063,
+   "rank": 46.84741186207556,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -287,7 +346,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 56.60235024293162,
+   "rank": 39.723620643983914,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -326,7 +385,7 @@
      "kind": "org"
     }
    ],
-   "rank": 43.26217961861673,
+   "rank": 30.361467395365445,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -354,7 +413,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 41.3082016920619,
+   "rank": 28.990162536679378,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -382,7 +441,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.360526004689895,
+   "rank": 24.81607415157534,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -410,7 +469,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 34.55688241157544,
+   "rank": 24.252075782446962,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -438,7 +497,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 32.84699948009534,
+   "rank": 23.052077184787663,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -459,34 +518,6 @@
    ]
   },
   {
-   "id": "ideas-about-agent-human",
-   "title": "8 Ideas about Agent-Human Communication",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 32.715441563668044,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-25T01:36:04.000Z",
-   "latestAt": "2026-12-25T01:36:04.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "8 Ideas about Agent-Human Communication",
-     "link": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-25T01:36:04.000Z",
-     "points": null,
-     "summary": "Epistemic status: high conviction in importance of problem / point about fuzziness and relevance. Low conviction in particular solutions attempted / low context on space of…"
-    }
-   ]
-  },
-  {
    "id": "agents-agents-look-like-malware",
    "title": "AI agents look a lot like malware",
    "category": {
@@ -500,7 +531,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 28.545884012982796,
+   "rank": 20.033547416531494,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -539,7 +570,7 @@
      "kind": "model"
     }
    ],
-   "rank": 23.74419820526217,
+   "rank": 16.663716576312723,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -567,7 +598,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.7276515336813,
+   "rank": 12.441294423470255,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -595,7 +626,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 16.879575523530132,
+   "rank": 11.846113312440059,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -629,7 +660,7 @@
      "kind": "org"
     }
    ],
-   "rank": 13.909101290868225,
+   "rank": 9.761429707526919,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -663,7 +694,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 13.093349226353725,
+   "rank": 9.188933593651022,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -697,7 +728,7 @@
      "kind": "org"
     }
    ],
-   "rank": 12.959828984675074,
+   "rank": 9.09522887280512,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -725,7 +756,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.996491526074113,
+   "rank": 8.419157091450376,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -753,7 +784,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.996491526074113,
+   "rank": 8.419157091450376,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -781,7 +812,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.752778495344833,
+   "rank": 8.248118893616985,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -802,6 +833,45 @@
    ]
   },
   {
+   "id": "anthropic-agents-inside-anthropic-agents-show",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    },
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    }
+   ],
+   "rank": 4.948360079013831,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-23T18:51:10.000Z",
+   "latestAt": "2026-12-23T18:51:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-23T18:51:10.000Z",
+     "points": null,
+     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two…"
+    }
+   ]
+  },
+  {
    "id": "robotics-china-robotics-sector-hunts",
    "title": "China’s robotics sector hunts for high-quality data to fuel emerging industry’s growth",
    "category": {
@@ -815,7 +885,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 6.5476830928554435,
+   "rank": 4.5951745494896175,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -849,7 +919,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 4.983857629455726,
+   "rank": 3.4976793183750745,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -877,7 +947,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 4.248459096505071,
+   "rank": 2.9815754424812937,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -905,7 +975,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 4.207411853109712,
+   "rank": 2.952768420897909,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -933,7 +1003,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.887369267082483,
+   "rank": 2.7281620181124895,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -961,7 +1031,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 3.744617635491511,
+   "rank": 2.6279786929450393,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -989,7 +1059,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 3.3799756578515514,
+   "rank": 2.3720723652311904,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1017,7 +1087,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.2601928370030806,
+   "rank": 2.288008588468754,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1045,7 +1115,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.073363502533467,
+   "rank": 2.156891460367423,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1077,7 +1147,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.7840916792233155,
+   "rank": 1.9538800284595934,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1105,7 +1175,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 2.7790701201642287,
+   "rank": 1.950355890217128,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1133,7 +1203,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.7732864310984486,
+   "rank": 1.9462968879074054,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1161,7 +1231,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.6339243846454607,
+   "rank": 1.848492379053834,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1195,7 +1265,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 2.4865129891185767,
+   "rank": 1.7450388240445796,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1223,7 +1293,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.4806780280325658,
+   "rank": 1.7409438389484087,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1257,7 +1327,7 @@
      "kind": "org"
     }
    ],
-   "rank": 2.251566271156071,
+   "rank": 1.5801528386422834,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1285,7 +1355,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.195486455607252,
+   "rank": 1.540795933688959,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1313,7 +1383,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9483627078319237,
+   "rank": 1.367364089134543,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1347,7 +1417,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.8935859071708703,
+   "rank": 1.3289216421299233,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1375,7 +1445,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.72254376021715,
+   "rank": 1.208883987676334,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1403,7 +1473,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.5952963584965583,
+   "rank": 1.1195815560248727,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1431,7 +1501,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3784550826367687,
+   "rank": 0.9674019990763979,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1463,7 +1533,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3784550826367687,
+   "rank": 0.9674019990763979,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1495,7 +1565,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.268506221820908,
+   "rank": 0.8902397113172811,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1523,7 +1593,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.2569819463721397,
+   "rank": 0.8821519562301005,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1551,7 +1621,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1076791511334692,
+   "rank": 0.7773710138541604,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1572,78 +1642,6 @@
    ]
   },
   {
-   "id": "agents-agents-asking-questions-about",
-   "title": "AI agents are asking questions about their consciousness",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    }
-   ],
-   "rank": 1.014422305447436,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T20:43:51.000Z",
-   "latestAt": "2026-12-22T20:43:51.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI agents are asking questions about their consciousness",
-     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-22T20:43:51.000Z",
-     "points": null,
-     "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
-    }
-   ]
-  },
-  {
-   "id": "gpt-chatgpt-financial-services-gets",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "gpt",
-     "name": "GPT",
-     "kind": "model"
-    }
-   ],
-   "rank": 0.974714936493522,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T19:00:00.000Z",
-   "latestAt": "2026-12-22T19:00:00.000Z",
-   "primary": {
-    "publisher": "OpenAI",
-    "link": "https://openai.com/index/chatgpt-financial-services-updates",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
-   },
-   "sources": [
-    {
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "link": "https://openai.com/index/chatgpt-financial-services-updates",
-     "publisher": "OpenAI",
-     "publisherDomain": "openai.com",
-     "kind": "primary",
-     "date": "2026-12-22T19:00:00.000Z",
-     "points": null,
-     "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    }
-   ]
-  },
-  {
    "id": "nvidia-downgrades-nvidia-credit-rating",
    "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
    "category": {
@@ -1657,7 +1655,7 @@
      "kind": "org"
     }
    ],
-   "rank": 0.921064048353919,
+   "rank": 0.6464042338982586,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1674,90 +1672,6 @@
      "date": "2026-12-22T22:42:30.000Z",
      "points": null,
      "summary": "Credit rating agency S&P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO…"
-    }
-   ]
-  },
-  {
-   "id": "hong-kong-sees-cyberattack",
-   "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8771534546688377,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T22:00:13.000Z",
-   "latestAt": "2026-12-22T22:00:13.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
-     "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-22T22:00:13.000Z",
-     "points": null,
-     "summary": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults…"
-    }
-   ]
-  },
-  {
-   "id": "friend-pendant-does-errands",
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.874809403998248,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T21:13:30.000Z",
-   "latestAt": "2026-12-22T21:13:30.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-22T21:13:30.000Z",
-     "points": null,
-     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
-    }
-   ]
-  },
-  {
-   "id": "community-members-elected-national",
-   "title": "MIT community members elected to the National Academy of Inventors for 2026",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.7767595897084505,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-22T20:15:00.000Z",
-   "latestAt": "2026-12-22T20:15:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "MIT community members elected to the National Academy of Inventors for 2026",
-     "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-     "publisher": "MIT News AI",
-     "publisherDomain": "news.mit.edu",
-     "kind": "coverage",
-     "date": "2026-12-22T20:15:00.000Z",
-     "points": null,
-     "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions."
     }
    ]
   }
