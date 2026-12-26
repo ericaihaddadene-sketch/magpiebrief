@@ -1,74 +1,214 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-26T02:51:50.611Z",
- "headline": "52 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2197 items read · 52 on-topic · 52 distinct developments · 2 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-26T09:40:31.061Z",
+ "headline": "48 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2197 items read · 48 on-topic · 48 distinct developments · 1 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "claude-claude-opus-takes-spot",
-   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "id": "anthropic-quoting-sholto-douglas-anthropic",
+   "title": "Quoting Sholto Douglas, Anthropic",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "general",
+    "name": "Other"
    },
    "entities": [
     {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
     }
    ],
-   "rank": 168.8743892816123,
+   "rank": 131.80825866848355,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-26T01:55:21.000Z",
-   "latestAt": "2026-12-26T01:55:21.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-26T05:10:47.000Z",
+   "latestAt": "2026-12-26T05:10:47.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-     "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-     "publisher": "artificialanalysis.ai",
-     "publisherDomain": "artificialanalysis.ai",
+     "title": "Quoting Sholto Douglas, Anthropic",
+     "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-26T05:10:47.000Z",
+     "points": null,
+     "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single…"
+    }
+   ]
+  },
+  {
+   "id": "abandonment-safe-medical-advice",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 109.54431575360343,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-26T06:21:09.000Z",
+   "latestAt": "2026-12-26T06:21:09.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+     "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+     "publisher": "Science",
+     "publisherDomain": "science.org",
      "kind": "discussion",
-     "date": "2026-12-26T01:55:21.000Z",
-     "points": 5,
+     "date": "2026-12-26T06:21:09.000Z",
+     "points": 28,
      "summary": ""
     }
    ]
   },
   {
-   "id": "coding-agents-bash-only-tool-coding",
-   "title": "Bash is the only tool a coding agent needs",
+   "id": "anthropic-anthropic-employee-confirms-opus",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
    "category": {
-    "id": "tools",
-    "name": "Tools & Products"
+    "id": "general",
+    "name": "Other"
    },
    "entities": [
     {
-     "id": "coding-agents",
-     "name": "Coding Agents",
-     "kind": "topic"
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
     }
    ],
-   "rank": 146.8788781758994,
+   "rank": 84.1488124994785,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-26T00:25:10.000Z",
-   "latestAt": "2026-12-26T00:25:10.000Z",
+   "publishedAt": "2026-12-25T19:58:31.000Z",
+   "latestAt": "2026-12-25T19:58:31.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Bash is the only tool a coding agent needs",
-     "link": "https://ytimesy.com/blog/bash-only",
-     "publisher": "ytimesy.com",
-     "publisherDomain": "ytimesy.com",
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "publisher": "X",
+     "publisherDomain": "twitter.com",
      "kind": "discussion",
-     "date": "2026-12-26T00:25:10.000Z",
-     "points": 66,
+     "date": "2026-12-25T19:58:31.000Z",
+     "points": 368,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "huawei-partner-seres-both",
+   "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 76.95326215403416,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-26T06:38:09.000Z",
+   "latestAt": "2026-12-26T06:38:09.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "At Huawei EV partner Seres, AI is both a selling point and a barrier to going global",
+     "link": "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-26T06:38:09.000Z",
+     "points": null,
+     "summary": "China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of…"
+    }
+   ]
+  },
+  {
+   "id": "transformer-mlps-black-boxes",
+   "title": "Transformer MLPs Are Not Black Boxes",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 66.3439748174545,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-26T08:54:05.000Z",
+   "latestAt": "2026-12-26T08:54:05.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Transformer MLPs Are Not Black Boxes",
+     "link": "https://www.lesswrong.com/posts/AfHCfMxL42q9JxxSm/transformer-mlps-are-not-black-boxes",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-26T08:54:05.000Z",
+     "points": null,
+     "summary": "Intuition for how standard and gated MLPs store information in LLMs When trying to understand how transformer LLMs work, it’s easy to gloss over the MLPs…"
+    }
+   ]
+  },
+  {
+   "id": "evil-attractor-states-llms",
+   "title": "Evil Attractor States in LLMs",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 70.56635109396058,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-25T23:17:07.000Z",
+   "latestAt": "2026-12-25T23:17:07.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Evil Attractor States in LLMs",
+     "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "discussion",
+     "date": "2026-12-25T23:17:07.000Z",
+     "points": 191,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "from-trump-putin-trilateral",
+   "title": "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 61.219127587490796,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-26T03:20:09.000Z",
+   "latestAt": "2026-12-26T03:20:09.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
+     "link": "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-26T03:20:09.000Z",
+     "points": null,
+     "summary": "Catch up on SCMP’s Open Questions and Open Dialogue interviews, featuring leading thinkers, economists and strategists on the biggest geopolitical and economic shifts of 2026. If…"
     }
    ]
   },
@@ -96,7 +236,7 @@
      "kind": "model"
     }
    ],
-   "rank": 83.04857178252672,
+   "rank": 51.79568096242195,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -124,7 +264,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 78.78907030635752,
+   "rank": 49.13911776352243,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -141,162 +281,6 @@
      "date": "2026-12-25T23:25:29.000Z",
      "points": null,
      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward…"
-    }
-   ]
-  },
-  {
-   "id": "will-read-forum-post",
-   "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 67.26161641750818,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T02:17:18.000Z",
-   "latestAt": "2026-12-26T02:17:18.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI",
-     "link": "https://www.lesswrong.com/posts/576HfqzmdEfssgz8C/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-26T02:17:18.000Z",
-     "points": null,
-     "summary": "Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the…"
-    }
-   ]
-  },
-  {
-   "id": "anthropic-anthropic-employee-confirms-opus",
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 134.92319369924826,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-25T19:58:31.000Z",
-   "latestAt": "2026-12-25T19:58:31.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-     "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-     "publisher": "X",
-     "publisherDomain": "twitter.com",
-     "kind": "discussion",
-     "date": "2026-12-25T19:58:31.000Z",
-     "points": 233,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "evil-attractor-states-llms",
-   "title": "Evil Attractor States in LLMs",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 113.1452384709363,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-25T23:17:07.000Z",
-   "latestAt": "2026-12-25T23:17:07.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Evil Attractor States in LLMs",
-     "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "discussion",
-     "date": "2026-12-25T23:17:07.000Z",
-     "points": 78,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "hardening-neural-networks-space",
-   "title": "Hardening Neural Networks for Space",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 109.49147766068566,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-26T00:19:57.000Z",
-   "latestAt": "2026-12-26T00:19:57.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Hardening Neural Networks for Space",
-     "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-     "publisher": "bair.berkeley.edu",
-     "publisherDomain": "bair.berkeley.edu",
-     "kind": "discussion",
-     "date": "2026-12-26T00:19:57.000Z",
-     "points": 14,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "open-source-show-rogue-edit-open",
-   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-   "category": {
-    "id": "opensource",
-    "name": "Open Source"
-   },
-   "entities": [
-    {
-     "id": "open-source",
-     "name": "Open Models",
-     "kind": "topic"
-    }
-   ],
-   "rank": 77.38619307148727,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-25T17:48:18.000Z",
-   "latestAt": "2026-12-25T17:48:18.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/italianconcerto/roguelm",
-    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
-   },
-   "sources": [
-    {
-     "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-     "link": "https://github.com/italianconcerto/roguelm",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-12-25T17:48:18.000Z",
-     "points": 69,
-     "summary": ""
     }
    ]
   },
@@ -324,7 +308,7 @@
      "kind": "org"
     }
    ],
-   "rank": 76.07964383462769,
+   "rank": 47.545662907085735,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -339,7 +323,69 @@
      "publisherDomain": "developers.googleblog.com",
      "kind": "discussion",
      "date": "2026-12-25T17:35:19.000Z",
-     "points": 52,
+     "points": 69,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "safety-will-read-forum-post",
+   "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 43.63354445760745,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-26T02:51:22.000Z",
+   "latestAt": "2026-12-26T02:51:22.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "I Will Pay You Up To $100 To Read My EA Forum Post on AI Safety",
+     "link": "https://www.lesswrong.com/posts/fbDZnxhTy9pWGv3Au/i-will-pay-you-up-to-usd100-to-read-my-ea-forum-post-on-ai-1",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-26T02:51:22.000Z",
+     "points": null,
+     "summary": "Why Am I Doing This? I posted a lengthy article I spent ~10 hours writing on Christmas Eve. Perhaps due to the dense nature and the…"
+    }
+   ]
+  },
+  {
+   "id": "inference-cooperative",
+   "title": "Inference Cooperative",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 42.09413689413098,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-25T15:49:54.000Z",
+   "latestAt": "2026-12-25T15:49:54.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Inference Cooperative",
+     "link": "https://docs.inference.coop/",
+     "publisher": "docs.inference.coop",
+     "publisherDomain": "docs.inference.coop",
+     "kind": "discussion",
+     "date": "2026-12-25T15:49:54.000Z",
+     "points": 368,
      "summary": ""
     }
    ]
@@ -352,7 +398,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 55.576476114705066,
+   "rank": 34.66190163258876,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -380,7 +426,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 47.6791403040841,
+   "rank": 29.73649620633799,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -414,7 +460,7 @@
      "kind": "org"
     }
    ],
-   "rank": 47.44770692531639,
+   "rank": 25.078098290150233,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -442,7 +488,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 40.011343846585596,
+   "rank": 24.954249739325977,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -470,7 +516,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 35.106664463152676,
+   "rank": 21.895302389424533,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -498,7 +544,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 29.76821484430501,
+   "rank": 18.565821492198875,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -537,7 +583,7 @@
      "kind": "org"
     }
    ],
-   "rank": 22.7523742740827,
+   "rank": 14.190186462495593,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -558,34 +604,6 @@
    ]
   },
   {
-   "id": "good-luck-proving-frontier",
-   "title": "Good Luck Proving a Frontier Model Has Seen an Eval",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 21.724741420162864,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-25T09:59:02.000Z",
-   "latestAt": "2026-12-25T09:59:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Good Luck Proving a Frontier Model Has Seen an Eval",
-     "link": "https://www.lesswrong.com/posts/8qKC3JrkPXSN8cemz/good-luck-proving-a-frontier-model-has-seen-an-eval",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-25T09:59:02.000Z",
-     "points": null,
-     "summary": "Last couple months at NASK AI Safety Group we were working on efficient data contamination auditing method for models for which we only have black-box-level access…"
-    }
-   ]
-  },
-  {
    "id": "china-quest-close-tech",
    "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
    "category": {
@@ -593,7 +611,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.59674961547541,
+   "rank": 11.59840909177284,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -621,7 +639,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 18.174098700179396,
+   "rank": 11.334810435019618,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -638,68 +656,6 @@
      "date": "2026-12-25T03:00:13.000Z",
      "points": null,
      "summary": "Tencent Holdings has “restructured” its Hunyuan artificial intelligence team to better compete in the intensifying global and domestic AI race, though it has not conducted mass…"
-    }
-   ]
-  },
-  {
-   "id": "normal-technology-when-does",
-   "title": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 17.27483988416821,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-25T06:40:38.000Z",
-   "latestAt": "2026-12-25T06:40:38.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
-     "link": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-25T06:40:38.000Z",
-     "points": null,
-     "summary": "The much-discussed “AI as Normal Technology” essay (Narayanan and Kapoor, April 2025) lays out numerous predictions and recommendations about advanced AI, with many differences from what…"
-    }
-   ]
-  },
-  {
-   "id": "agents-agents-look-like-malware",
-   "title": "AI agents look a lot like malware",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    }
-   ],
-   "rank": 15.012804319467273,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-24T22:23:47.000Z",
-   "latestAt": "2026-12-24T22:23:47.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI agents look a lot like malware",
-     "link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-     "publisher": "YouTube",
-     "publisherDomain": "youtube.com",
-     "kind": "discussion",
-     "date": "2026-12-24T22:23:47.000Z",
-     "points": null,
-     "summary": ""
     }
    ]
   },
@@ -722,7 +678,7 @@
      "kind": "model"
     }
    ],
-   "rank": 12.487509625420055,
+   "rank": 7.788202141117564,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -750,7 +706,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.323297306113162,
+   "rank": 5.8147481939821635,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -778,7 +734,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.877278567206938,
+   "rank": 5.536575507711965,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -812,7 +768,7 @@
      "kind": "org"
     }
    ],
-   "rank": 7.31505164963483,
+   "rank": 4.562246807329702,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -846,7 +802,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 6.88603266699664,
+   "rank": 4.294676518345806,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -880,7 +836,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.815811921333342,
+   "rank": 4.2508812879011,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -908,7 +864,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.309175071235742,
+   "rank": 3.9349023362078808,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -936,7 +892,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.309175071235742,
+   "rank": 3.9349023362078808,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -964,7 +920,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.181001915386763,
+   "rank": 3.8549633830650727,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1003,7 +959,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.7082180216967418,
+   "rank": 2.3127390810990325,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1037,7 +993,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 3.443546711470424,
+   "rank": 2.1476690449726212,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1071,7 +1027,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 2.6211021985892478,
+   "rank": 1.6347273689852357,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1099,7 +1055,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 2.234342612969469,
+   "rank": 1.3935133941275082,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1127,7 +1083,7 @@
     "name": "Policy & Regulation"
    },
    "entities": [],
-   "rank": 2.212755114307041,
+   "rank": 1.3800497165530905,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1155,7 +1111,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0444388444119537,
+   "rank": 1.275074331315881,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1183,7 +1139,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 1.9693631413654051,
+   "rank": 1.2282511641070408,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1211,7 +1167,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 1.777591232866003,
+   "rank": 1.1086469809526271,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1239,7 +1195,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7145952489471286,
+   "rank": 1.0693576853640143,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1267,7 +1223,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.6163382729763391,
+   "rank": 1.00807683645258,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1299,7 +1255,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.4642049119455276,
+   "rank": 0.9131943976271748,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1327,7 +1283,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 1.4615639818731405,
+   "rank": 0.9115473040223425,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1355,7 +1311,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.4585222336424786,
+   "rank": 0.9096502284009105,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1383,7 +1339,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3852291756307633,
+   "rank": 0.8639388601250534,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1417,7 +1373,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 1.3077028172073144,
+   "rank": 0.8155872697136672,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1445,7 +1401,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3046341040801923,
+   "rank": 0.8136733766425874,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1479,7 +1435,7 @@
      "kind": "org"
     }
    ],
-   "rank": 1.1841400261349493,
+   "rank": 0.7385237059720784,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1507,7 +1463,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1546466218766216,
+   "rank": 0.7201292781731231,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1524,90 +1480,6 @@
      "date": "2026-12-23T10:30:00.000Z",
      "points": null,
      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating."
-    }
-   ]
-  },
-  {
-   "id": "minimax-teams-with-chinese",
-   "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0246797073345093,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-23T09:31:02.000Z",
-   "latestAt": "2026-12-23T09:31:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
-     "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-23T09:31:02.000Z",
-     "points": null,
-     "summary": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised electronic…"
-    }
-   ]
-  },
-  {
-   "id": "meet-russia-hawk-wants",
-   "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.9059173782145999,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-23T07:00:00.000Z",
-   "latestAt": "2026-12-23T07:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-     "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-23T07:00:00.000Z",
-     "points": null,
-     "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking…"
-    }
-   ]
-  },
-  {
-   "id": "agents-take-wheel-robinhood",
-   "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.838995634213851,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-23T04:00:09.000Z",
-   "latestAt": "2026-12-23T04:00:09.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-     "link": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-23T04:00:09.000Z",
-     "points": null,
-     "summary": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper…"
     }
    ]
   }
