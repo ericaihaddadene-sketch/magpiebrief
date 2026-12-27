@@ -1,43 +1,72 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T19:34:04.232Z",
- "headline": "36 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2197 items read · 36 on-topic · 36 distinct developments · 1 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-27T23:39:28.987Z",
+ "headline": "37 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2197 items read · 37 on-topic · 37 distinct developments · 1 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "gemini-dedicated-cryptanalysis-safeguards-gemini",
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "id": "anthropic-claude-anthropic-engineer-argues-claude",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
    "category": {
     "id": "models",
     "name": "Models"
    },
    "entities": [
     {
-     "id": "gemini",
-     "name": "Gemini",
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    },
+    {
+     "id": "claude",
+     "name": "Claude",
      "kind": "model"
     }
    ],
-   "rank": 137.52011027747594,
+   "rank": 284.0150252157302,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-27T15:01:07.000Z",
-   "latestAt": "2026-12-27T15:01:07.000Z",
-   "primary": {
-    "publisher": "Google DeepMind",
-    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "title": "Dedicated Cryptanalysis Safeguards for Gemini"
-   },
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T23:05:55.000Z",
+   "latestAt": "2026-12-27T23:05:55.000Z",
+   "primary": null,
    "sources": [
     {
-     "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "publisher": "Google DeepMind",
-     "publisherDomain": "deepmind.google",
-     "kind": "primary",
-     "date": "2026-12-27T15:01:07.000Z",
-     "points": 134,
+     "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+     "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+     "publisher": "X",
+     "publisherDomain": "x.com",
+     "kind": "discussion",
+     "date": "2026-12-27T23:05:55.000Z",
+     "points": 15,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "framework-free-game",
+   "title": "My framework for AI-free game dev",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 123.5533523104586,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T22:34:42.000Z",
+   "latestAt": "2026-12-27T22:34:42.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "My framework for AI-free game dev",
+     "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+     "publisher": "joelotter.com",
+     "publisherDomain": "joelotter.com",
+     "kind": "discussion",
+     "date": "2026-12-27T22:34:42.000Z",
+     "points": 18,
      "summary": ""
     }
    ]
@@ -61,7 +90,7 @@
      "kind": "model"
     }
    ],
-   "rank": 129.7444691835788,
+   "rank": 97.71498734185948,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -82,29 +111,39 @@
    ]
   },
   {
-   "id": "model-citizens-40th-chaos",
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "id": "gemini-dedicated-cryptanalysis-safeguards-gemini",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
    "category": {
-    "id": "general",
-    "name": "Other"
+    "id": "models",
+    "name": "Models"
    },
-   "entities": [],
-   "rank": 125.45239952316284,
+   "entities": [
+    {
+     "id": "gemini",
+     "name": "Gemini",
+     "kind": "model"
+    }
+   ],
+   "rank": 91.72668363688135,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-27T15:05:27.000Z",
-   "latestAt": "2026-12-27T15:05:27.000Z",
-   "primary": null,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T14:50:31.000Z",
+   "latestAt": "2026-12-27T14:50:31.000Z",
+   "primary": {
+    "publisher": "Google DeepMind",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "title": "Dedicated cryptanalysis safeguards for Gemini"
+   },
    "sources": [
     {
-     "title": "Model_Citizens: 40th Chaos Communication Congress",
-     "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-     "publisher": "events.ccc.de",
-     "publisherDomain": "events.ccc.de",
-     "kind": "discussion",
-     "date": "2026-12-27T15:05:27.000Z",
-     "points": 120,
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "publisher": "Google DeepMind",
+     "publisherDomain": "deepmind.google",
+     "kind": "primary",
+     "date": "2026-12-27T14:50:31.000Z",
+     "points": null,
      "summary": ""
     }
    ]
@@ -128,7 +167,7 @@
      "kind": "model"
     }
    ],
-   "rank": 102.66517919602464,
+   "rank": 77.32064995691533,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -149,6 +188,152 @@
    ]
   },
   {
+   "id": "compute-more-than-quintuple",
+   "title": "US AI Compute to More Than Quintuple by 2028",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 120.60229828174153,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T21:24:28.000Z",
+   "latestAt": "2026-12-27T21:24:28.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "US AI Compute to More Than Quintuple by 2028",
+     "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+     "publisher": "apollo.com",
+     "publisherDomain": "apollo.com",
+     "kind": "discussion",
+     "date": "2026-12-27T21:24:28.000Z",
+     "points": 37,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "debt-insurance-cost-surges",
+   "title": "AI debt insurance cost surges to record level",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 108.54372857064338,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T19:28:49.000Z",
+   "latestAt": "2026-12-27T19:28:49.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI debt insurance cost surges to record level",
+     "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "publisher": "Financial Times",
+     "publisherDomain": "ft.com",
+     "kind": "discussion",
+     "date": "2026-12-27T19:28:49.000Z",
+     "points": 140,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "model-citizens-40th-chaos",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 94.48248321141749,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T15:05:27.000Z",
+   "latestAt": "2026-12-27T15:05:27.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Model_Citizens: 40th Chaos Communication Congress",
+     "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+     "publisher": "events.ccc.de",
+     "publisherDomain": "events.ccc.de",
+     "kind": "discussion",
+     "date": "2026-12-27T15:05:27.000Z",
+     "points": 202,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "nvidia-nvidia-chips-world-capacity",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 71.66042945728202,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T13:29:24.000Z",
+   "latestAt": "2026-12-27T13:29:24.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "publisher": "epoch.ai",
+     "publisherDomain": "epoch.ai",
+     "kind": "discussion",
+     "date": "2026-12-27T13:29:24.000Z",
+     "points": 329,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "investigating-loras-make-better",
+   "title": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
+   "category": {
+    "id": "business",
+    "name": "Business"
+   },
+   "entities": [],
+   "rank": 66.76694131156798,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T22:58:33.000Z",
+   "latestAt": "2026-12-27T22:58:33.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Investigating how LoRAs make an LLM better at arithmetic + how numbers are represented",
+     "link": "https://www.lesswrong.com/posts/5GziPfX7iNyipodsk/investigating-how-loras-make-an-llm-better-at-arithmetic-how",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-27T22:58:33.000Z",
+     "points": null,
+     "summary": "Attribution: Nesiacel analysed all experiments and gave research directions. The author (nesiacel) thanks Anthropic for developing and serving Fable 5.2 and Opus 5.6, which designed and…"
+    }
+   ]
+  },
+  {
    "id": "publishing-repos-with-static",
    "title": "Publishing Git repos with a static site generator",
    "category": {
@@ -156,7 +341,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 73.13391447806892,
+   "rank": 55.07964672755094,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -177,68 +362,6 @@
    ]
   },
   {
-   "id": "what-with-psychosis-psyop",
-   "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 115.96976462089268,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-27T19:03:14.000Z",
-   "latestAt": "2026-12-27T19:03:14.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
-     "link": "https://news.ycombinator.com/item?id=51076993",
-     "publisher": "Hacker News",
-     "publisherDomain": "news.ycombinator.com",
-     "kind": "discussion",
-     "date": "2026-12-27T19:03:14.000Z",
-     "points": 5,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "nvidia-nvidia-chips-world-capacity",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "nvidia",
-     "name": "NVIDIA",
-     "kind": "org"
-    }
-   ],
-   "rank": 95.14962478452303,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-27T13:29:24.000Z",
-   "latestAt": "2026-12-27T13:29:24.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-     "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-     "publisher": "epoch.ai",
-     "publisherDomain": "epoch.ai",
-     "kind": "discussion",
-     "date": "2026-12-27T13:29:24.000Z",
-     "points": 243,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "japan-word-year-gyurareru",
    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "category": {
@@ -246,7 +369,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 71.05558091036127,
+   "rank": 53.51438279346089,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -261,7 +384,7 @@
      "publisherDomain": "nippon.com",
      "kind": "discussion",
      "date": "2026-12-27T09:16:39.000Z",
-     "points": 421,
+     "points": 483,
      "summary": ""
     }
    ]
@@ -274,7 +397,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 70.53261770675272,
+   "rank": 53.12052135842305,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -302,7 +425,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 63.9058290203788,
+   "rank": 48.12966065599118,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -330,7 +453,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 63.75431400397074,
+   "rank": 48.015549526602946,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -358,7 +481,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 62.24976374785756,
+   "rank": 46.8824213851384,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -386,7 +509,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 55.21824620919218,
+   "rank": 41.586745572456344,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -414,7 +537,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 53.33731003297536,
+   "rank": 40.17014835019007,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -435,34 +558,6 @@
    ]
   },
   {
-   "id": "intel-d270-software-ready",
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 51.9766853724007,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-27T04:46:00.000Z",
-   "latestAt": "2026-12-27T04:46:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-     "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-     "publisher": "intel.com",
-     "publisherDomain": "intel.com",
-     "kind": "discussion",
-     "date": "2026-12-27T04:46:00.000Z",
-     "points": 126,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "hacks-target-chinese-corporate",
    "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
    "category": {
@@ -470,7 +565,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 51.254272227681696,
+   "rank": 38.60134149423934,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -504,7 +599,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 44.45169897576927,
+   "rank": 33.47809143675771,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -532,7 +627,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 41.26264828668553,
+   "rank": 31.076308534740896,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -553,34 +648,6 @@
    ]
   },
   {
-   "id": "task-plan",
-   "title": "A task AGI RSI plan",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 35.85728705495336,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-27T09:55:01.000Z",
-   "latestAt": "2026-12-27T09:55:01.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "A task AGI RSI plan",
-     "link": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-27T09:55:01.000Z",
-     "points": null,
-     "summary": "1. Introduction In this essay, I describe what I currently consider to be the best known practical-ish plan for technical AI alignment. [1] I challenge you…"
-    }
-   ]
-  },
-  {
    "id": "north-korean-crypto-hacks",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "category": {
@@ -588,7 +655,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 21.675029485323314,
+   "rank": 16.324204377421452,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -616,7 +683,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 17.497454628732743,
+   "rank": 13.17793019093702,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -644,7 +711,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.805093151028917,
+   "rank": 10.3970867582594,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -683,7 +750,7 @@
      "kind": "model"
     }
    ],
-   "rank": 13.137189719888326,
+   "rank": 9.894065891704056,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -717,7 +784,7 @@
      "kind": "org"
     }
    ],
-   "rank": 12.579845431043491,
+   "rank": 9.474310888101757,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -745,7 +812,7 @@
     "name": "Tools & Products"
    },
    "entities": [],
-   "rank": 9.76129908493704,
+   "rank": 7.351567450440881,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -773,7 +840,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.344457419372542,
+   "rank": 5.531361516084152,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -801,7 +868,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.842783830495351,
+   "rank": 4.400399890882862,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -829,7 +896,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.6898617152489805,
+   "rank": 3.532094901804316,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -857,7 +924,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.3081490438372803,
+   "rank": 2.4914799372770298,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -885,7 +952,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.8380659126785717,
+   "rank": 2.1374442893620405,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -913,7 +980,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0896984946723807,
+   "rank": 1.5738232484214332,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -941,7 +1008,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.0645932309305546,
+   "rank": 1.5549156175668521,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -969,7 +1036,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.7719311902877903,
+   "rank": 1.3345018475094397,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -990,45 +1057,6 @@
    ]
   },
   {
-   "id": "openai-agents-defense-openai-anti-capitalist",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "agents",
-     "name": "AI Agents",
-     "kind": "topic"
-    },
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.3543184178228114,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-24T22:32:42.000Z",
-   "latestAt": "2026-12-24T22:32:42.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-24T22:32:42.000Z",
-     "points": null,
-     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their…"
-    }
-   ]
-  },
-  {
    "id": "china-quest-close-tech",
    "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
    "category": {
@@ -1036,7 +1064,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.1069579030513306,
+   "rank": 0.8336877723210283,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1064,7 +1092,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.0817999168121941,
+   "rank": 0.81474043435454,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
