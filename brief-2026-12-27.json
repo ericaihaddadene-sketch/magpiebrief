@@ -1,62 +1,415 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T06:59:00.792Z",
- "headline": "35 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2197 items read · 35 on-topic · 35 distinct developments · 0 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-27T14:22:10.431Z",
+ "headline": "39 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2197 items read · 39 on-topic · 39 distinct developments · 0 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "osai-defense-control-that",
-   "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+   "id": "anthropic-claude-some-chinese-developers-adopt",
+   "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    },
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 147.1997249402064,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T08:59:17.000Z",
+   "latestAt": "2026-12-27T08:59:17.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-27T08:59:17.000Z",
+     "points": null,
+     "summary": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI…"
+    }
+   ]
+  },
+  {
+   "id": "publishing-repos-with-static",
+   "title": "Publishing Git repos with a static site generator",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 120.18478220341099,
+   "rank": 104.85826040801548,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-27T04:16:32.000Z",
-   "latestAt": "2026-12-27T04:16:32.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T12:25:25.000Z",
+   "latestAt": "2026-12-27T12:25:25.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-     "link": "https://osaidefense.org/",
-     "publisher": "osaidefense.org",
-     "publisherDomain": "osaidefense.org",
-     "kind": "discussion",
-     "date": "2026-12-27T04:16:32.000Z",
-     "points": 58,
+     "title": "Publishing Git repos with a static site generator",
+     "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-27T12:25:25.000Z",
+     "points": null,
      "summary": ""
     }
    ]
   },
   {
-   "id": "model-decay",
-   "title": "New Model Decay",
+   "id": "japan-word-year-gyurareru",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 117.54951134287883,
+   "rank": 101.8783783107327,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-27T04:25:33.000Z",
-   "latestAt": "2026-12-27T04:25:33.000Z",
+   "publishedAt": "2026-12-27T09:16:39.000Z",
+   "latestAt": "2026-12-27T09:16:39.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "New Model Decay",
-     "link": "https://jeremycai.com/writing/new-model-decay",
-     "publisher": "jeremycai.com",
-     "publisherDomain": "jeremycai.com",
+     "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+     "link": "https://www.nippon.com/en/articles/-/58275",
+     "publisher": "nippon.com",
+     "publisherDomain": "nippon.com",
      "kind": "discussion",
-     "date": "2026-12-27T04:25:33.000Z",
-     "points": 35,
+     "date": "2026-12-27T09:16:39.000Z",
+     "points": 234,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "confinement-problem-agents",
+   "title": "The Confinement Problem in the Age of Agents",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 101.39740682779565,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T13:27:34.000Z",
+   "latestAt": "2026-12-27T13:27:34.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Confinement Problem in the Age of Agents",
+     "link": "https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-12-18-confinement-problem-part-1/",
+     "publisher": "GitHub Pages",
+     "publisherDomain": "nvidia.github.io",
+     "kind": "discussion",
+     "date": "2026-12-27T13:27:34.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "endings-beginnings",
+   "title": "Endings and Beginnings",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 101.128561865392,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T11:54:04.000Z",
+   "latestAt": "2026-12-27T11:54:04.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Endings and Beginnings",
+     "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-27T11:54:04.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "force-people-things-interview",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 89.25273566981974,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T10:05:56.000Z",
+   "latestAt": "2026-12-27T10:05:56.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-27T10:05:56.000Z",
+     "points": null,
+     "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents…"
+    }
+   ]
+  },
+  {
+   "id": "40c3-model-citizens-streaming",
+   "title": "40C3: Model Citizens Streaming",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 79.69854215958286,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T12:36:57.000Z",
+   "latestAt": "2026-12-27T12:36:57.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "40C3: Model Citizens Streaming",
+     "link": "https://streaming.media.ccc.de/40c3",
+     "publisher": "streaming.media.ccc.de",
+     "publisherDomain": "streaming.media.ccc.de",
+     "kind": "discussion",
+     "date": "2026-12-27T12:36:57.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "vibe-printing-future-manufacturing",
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 79.17105602235598,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "latestAt": "2026-12-27T11:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Vibe Printing Is the Future of Manufacturing",
+     "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-27T11:00:00.000Z",
+     "points": null,
+     "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home."
+    }
+   ]
+  },
+  {
+   "id": "official-widget",
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 76.47419921133785,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T10:30:00.000Z",
+   "latestAt": "2026-12-27T10:30:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "It’s Official. I’m a Widget Guy Now",
+     "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-27T10:30:00.000Z",
+     "points": null,
+     "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space."
+    }
+   ]
+  },
+  {
+   "id": "intel-d270-software-ready",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 74.52335689701198,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T04:46:00.000Z",
+   "latestAt": "2026-12-27T04:46:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+     "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+     "publisher": "intel.com",
+     "publisherDomain": "intel.com",
+     "kind": "discussion",
+     "date": "2026-12-27T04:46:00.000Z",
+     "points": 81,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "hacks-target-chinese-corporate",
+   "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [],
+   "rank": 73.48757225193005,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T10:39:55.000Z",
+   "latestAt": "2026-12-27T10:39:55.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-27T10:39:55.000Z",
+     "points": null,
+     "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan…"
+    }
+   ]
+  },
+  {
+   "id": "safety-irony-interpretability",
+   "title": "The Irony of Interpretability",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 63.73414933474794,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T13:01:00.000Z",
+   "latestAt": "2026-12-27T13:01:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Irony of Interpretability",
+     "link": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-27T13:01:00.000Z",
+     "points": null,
+     "summary": "As has been remarked by Ezra Klein and Elon Musk , one of the most underrated forces in the development of AI appears to be tragic…"
+    }
+   ]
+  },
+  {
+   "id": "rust-policy-doesn-work",
+   "title": "Rust’s LLM policy doesn’t work",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 59.16173843623681,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-27T08:19:01.000Z",
+   "latestAt": "2026-12-27T08:19:01.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Rust’s LLM policy doesn’t work",
+     "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+     "publisher": "txt.ltdk.xyz",
+     "publisherDomain": "txt.ltdk.xyz",
+     "kind": "discussion",
+     "date": "2026-12-27T08:19:01.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "task-plan",
+   "title": "A task AGI RSI plan",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 51.41161621617798,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-27T09:55:01.000Z",
+   "latestAt": "2026-12-27T09:55:01.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "A task AGI RSI plan",
+     "link": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-27T09:55:01.000Z",
+     "points": null,
+     "summary": "1. Introduction In this essay, I describe what I currently consider to be the best known practical-ish plan for technical AI alignment. [1] I challenge you…"
     }
    ]
   },
@@ -74,7 +427,7 @@
      "kind": "model"
     }
    ],
-   "rank": 67.78617090424555,
+   "rank": 40.625630417627676,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -95,36 +448,30 @@
    ]
   },
   {
-   "id": "claude-virtues-claude-constitution",
-   "title": "The virtues in Claude’s new Constitution",
+   "id": "frontier-arrives-laptop-sized",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "category": {
-    "id": "models",
-    "name": "Models"
+    "id": "general",
+    "name": "Other"
    },
-   "entities": [
-    {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
-    }
-   ],
-   "rank": 58.65785484019564,
+   "entities": [],
+   "rank": 31.453497320623946,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T22:35:01.000Z",
-   "latestAt": "2026-12-26T22:35:01.000Z",
+   "independentCount": 0,
+   "publishedAt": "2026-12-26T16:19:19.000Z",
+   "latestAt": "2026-12-26T16:19:19.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "The virtues in Claude’s new Constitution",
-     "link": "https://www.lesswrong.com/posts/WdLXWnPEPEzbs4Cfa/the-virtues-in-claude-s-new-constitution",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-26T22:35:01.000Z",
-     "points": null,
-     "summary": "Claude’s Constitution is Anthropic’s description of the character, values, and behavior it wants its Claude models to internalize . This Constitution describes the target that model…"
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "publisher": "epoch.ai",
+     "publisherDomain": "epoch.ai",
+     "kind": "discussion",
+     "date": "2026-12-26T16:19:19.000Z",
+     "points": 1098,
+     "summary": ""
     }
    ]
   },
@@ -136,7 +483,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 51.8542688220736,
+   "rank": 31.077317580272627,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -157,92 +504,30 @@
    ]
   },
   {
-   "id": "would-smell",
-   "title": "Ask HN: How Would AI Smell?",
+   "id": "neural-nets-fluids-splats",
+   "title": "Neural nets, fluids and splats on a 1988 console [video]",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 108.55460291986273,
+   "rank": 28.452166453037595,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-27T02:48:26.000Z",
-   "latestAt": "2026-12-27T02:48:26.000Z",
+   "publishedAt": "2026-12-26T16:54:35.000Z",
+   "latestAt": "2026-12-26T16:54:35.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Ask HN: How Would AI Smell?",
-     "link": "https://news.ycombinator.com/item?id=51069669",
-     "publisher": "Hacker News",
-     "publisherDomain": "news.ycombinator.com",
+     "title": "Neural nets, fluids and splats on a 1988 console [video]",
+     "link": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+     "publisher": "X",
+     "publisherDomain": "twitter.com",
      "kind": "discussion",
-     "date": "2026-12-27T02:48:26.000Z",
-     "points": 55,
+     "date": "2026-12-26T16:54:35.000Z",
+     "points": 9,
      "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "frontier-arrives-laptop-sized",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 52.4819460767533,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-26T16:19:19.000Z",
-   "latestAt": "2026-12-26T16:19:19.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-     "publisher": "epoch.ai",
-     "publisherDomain": "epoch.ai",
-     "kind": "discussion",
-     "date": "2026-12-26T16:19:19.000Z",
-     "points": 945,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "safety-safety-poland-2026-updates",
-   "title": "AI Safety Poland End of 2026 Updates",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "safety",
-     "name": "AI Safety",
-     "kind": "topic"
-    }
-   ],
-   "rank": 49.572103480264154,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-27T02:00:19.000Z",
-   "latestAt": "2026-12-27T02:00:19.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI Safety Poland End of 2026 Updates",
-     "link": "https://www.lesswrong.com/posts/MGD6SKSjjCqNxiSWx/ai-safety-poland-end-of-2026-updates",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-27T02:00:19.000Z",
-     "points": null,
-     "summary": "This is a crosspost for Our last update went out in April and back then we were a group of volunteers fiscally sponsored by EA Poland…"
     }
    ]
   },
@@ -254,7 +539,7 @@
     "name": "Research"
    },
    "entities": [],
-   "rank": 41.86004529473467,
+   "rank": 25.087576222756297,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -275,34 +560,6 @@
    ]
   },
   {
-   "id": "model-denied-knowing-answer",
-   "title": "A model denied knowing the answer, but its activations seem to disagree.",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 37.6700348114442,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T22:02:39.000Z",
-   "latestAt": "2026-12-26T22:02:39.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "A model denied knowing the answer, but its activations seem to disagree.",
-     "link": "https://www.lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-26T22:02:39.000Z",
-     "points": null,
-     "summary": "TL;DR: I gave Llama-3.3-70B a set of trivia questions with an incentive to lie, and found that for answers it knew, when asked \"did you know?\"…"
-    }
-   ]
-  },
-  {
    "id": "power-hungry-data-centers",
    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
    "category": {
@@ -310,7 +567,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 33.02662226374095,
+   "rank": 19.793526203518,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -349,7 +606,7 @@
      "kind": "model"
     }
    ],
-   "rank": 31.42876311946617,
+   "rank": 18.835896731476694,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -383,7 +640,7 @@
      "kind": "org"
     }
    ],
-   "rank": 30.09540020063936,
+   "rank": 18.036785224952073,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -411,7 +668,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 24.014934777272938,
+   "rank": 14.392638671729713,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -439,7 +696,7 @@
     "name": "Tools & Products"
    },
    "entities": [],
-   "rank": 23.35244928481978,
+   "rank": 13.995597646776995,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -467,7 +724,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.570516784500498,
+   "rank": 10.530367943959698,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -495,7 +752,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 13.977987140498305,
+   "rank": 8.377291886783212,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -523,7 +780,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.219793278045652,
+   "rank": 6.724250226789516,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -551,7 +808,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.914252201538136,
+   "rank": 4.743172253021405,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -579,7 +836,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 6.7896485617446505,
+   "rank": 4.06917442681129,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -607,7 +864,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.697731994932182,
+   "rank": 3.4147666280160065,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -635,7 +892,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.99929135382248,
+   "rank": 2.996176951451215,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -656,6 +913,34 @@
    ]
   },
   {
+   "id": "datasette-sparklines",
+   "title": "datasette-sparklines 0.1",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 2.9601814177533456,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-25T08:57:27.000Z",
+   "latestAt": "2026-12-25T08:57:27.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "datasette-sparklines 0.1",
+     "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+     "publisher": "Simon Willison",
+     "publisherDomain": "simonwillison.net",
+     "kind": "coverage",
+     "date": "2026-12-25T08:57:27.000Z",
+     "points": null,
+     "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette"
+    }
+   ]
+  },
+  {
    "id": "bytedance-former-chief-yonghui",
    "title": "ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source",
    "category": {
@@ -663,7 +948,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.239080566769959,
+   "rank": 2.540567170543009,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -702,7 +987,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.2400044187262553,
+   "rank": 1.9418005223010664,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -730,7 +1015,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.6482313538908824,
+   "rank": 1.587138892909593,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -758,7 +1043,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.588044631545264,
+   "rank": 1.5510677665213595,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -797,7 +1082,7 @@
      "kind": "model"
     }
    ],
-   "rank": 1.7782577711608436,
+   "rank": 1.0657460369092782,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -825,7 +1110,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.3276647133620125,
+   "rank": 0.7956964561364906,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -853,7 +1138,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.2641503448181985,
+   "rank": 0.7576310037256306,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -870,192 +1155,6 @@
      "date": "2026-12-24T16:40:00.000Z",
      "points": null,
      "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress."
-    }
-   ]
-  },
-  {
-   "id": "meta-ai-meta-employees-knew-answers",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "meta-ai",
-     "name": "Meta AI",
-     "kind": "org"
-    }
-   ],
-   "rank": 1.041684677938218,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-24T13:08:03.000Z",
-   "latestAt": "2026-12-24T13:08:03.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-24T13:08:03.000Z",
-     "points": null,
-     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites…"
-    }
-   ]
-  },
-  {
-   "id": "robotics-unitree-deploys-humanoid-robots",
-   "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "robotics",
-     "name": "Robotics",
-     "kind": "topic"
-    }
-   ],
-   "rank": 0.9805911242404594,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-24T13:00:08.000Z",
-   "latestAt": "2026-12-24T13:00:08.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
-     "link": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-24T13:00:08.000Z",
-     "points": null,
-     "summary": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being…"
-    }
-   ]
-  },
-  {
-   "id": "anthropic-chinese-podcast-platform-accuses",
-   "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-   "category": {
-    "id": "tools",
-    "name": "Tools & Products"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 0.9705914853678475,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-24T07:00:17.000Z",
-   "latestAt": "2026-12-24T07:00:17.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-     "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-24T07:00:17.000Z",
-     "points": null,
-     "summary": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing…"
-    }
-   ]
-  },
-  {
-   "id": "year-internet-learned-stop",
-   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8984449210914488,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-24T11:00:00.000Z",
-   "latestAt": "2026-12-24T11:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-     "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-24T11:00:00.000Z",
-     "points": null,
-     "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?"
-    }
-   ]
-  },
-  {
-   "id": "silicon-valley-having-spiritual",
-   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8984449210914488,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-24T11:00:00.000Z",
-   "latestAt": "2026-12-24T11:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-     "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-24T11:00:00.000Z",
-     "points": null,
-     "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros…"
-    }
-   ]
-  },
-  {
-   "id": "giving-people-extreme-case",
-   "title": "AI is giving people an extreme case of future shock",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.8801926900798558,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-24T10:00:00.000Z",
-   "latestAt": "2026-12-24T10:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI is giving people an extreme case of future shock",
-     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-     "publisher": "MIT Tech Review",
-     "publisherDomain": "technologyreview.com",
-     "kind": "coverage",
-     "date": "2026-12-24T10:00:00.000Z",
-     "points": null,
-     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman…"
     }
    ]
   }
