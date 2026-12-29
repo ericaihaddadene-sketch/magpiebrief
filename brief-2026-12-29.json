@@ -1,12 +1,61 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T08:01:59.763Z",
- "headline": "47 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2197 items read · 47 on-topic · 47 distinct developments · 4 with a primary source · 0 independently corroborated",
+ "generated": "2026-12-29T16:23:44.348Z",
+ "headline": "46 developments across 22 sources, newest and most-read first.",
+ "stats": "22 sources monitored · 2197 items read · 47 on-topic · 46 distinct developments · 5 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "claude-removing-fraud-prevention-test",
-   "title": "Removing a fraud prevention test from Claude",
+   "id": "anthropic-claude-anthropic-removes-claude-feature",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "category": {
+    "id": "tools",
+    "name": "Tools & Products"
+   },
+   "entities": [
+    {
+     "id": "anthropic",
+     "name": "Anthropic",
+     "kind": "org"
+    },
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 227.81870550525127,
+   "deltas": [],
+   "sourceCount": 2,
+   "independentCount": 0,
+   "publishedAt": "2026-12-29T01:18:53.000Z",
+   "latestAt": "2026-12-29T11:12:53.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "discussion",
+     "date": "2026-12-29T11:12:53.000Z",
+     "points": 371,
+     "summary": ""
+    },
+    {
+     "title": "Removing a fraud prevention test from Claude",
+     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "publisher": "support.claude.com",
+     "publisherDomain": "support.claude.com",
+     "kind": "discussion",
+     "date": "2026-12-29T01:18:53.000Z",
+     "points": 975,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-what-glistening-summit-evidence",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
    "category": {
     "id": "models",
     "name": "Models"
@@ -18,51 +67,626 @@
      "kind": "model"
     }
    ],
-   "rank": 136.52469452159656,
+   "rank": 194.86557291950317,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-29T01:18:53.000Z",
-   "latestAt": "2026-12-29T01:18:53.000Z",
+   "publishedAt": "2026-12-29T15:18:47.000Z",
+   "latestAt": "2026-12-29T15:18:47.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "Removing a fraud prevention test from Claude",
-     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-     "publisher": "support.claude.com",
-     "publisherDomain": "support.claude.com",
+     "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+     "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+     "publisher": "reddit.com",
+     "publisherDomain": "reddit.com",
      "kind": "discussion",
-     "date": "2026-12-29T01:18:53.000Z",
-     "points": 442,
+     "date": "2026-12-29T15:18:47.000Z",
+     "points": 34,
      "summary": ""
     }
    ]
   },
   {
-   "id": "making-everything-sound-same",
-   "title": "AI Is Making Everything Sound the Same",
+   "id": "claude-claude-office-suite-logical",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 118.54202305399593,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T13:00:00.000Z",
+   "latestAt": "2026-12-29T13:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Claude’s office suite is a logical step toward workplace slopification",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-29T13:00:00.000Z",
+     "points": null,
+     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then…"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-nvidia-biggest-startup-bets",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "nvidia",
+     "name": "NVIDIA",
+     "kind": "org"
+    }
+   ],
+   "rank": 97.85852323938714,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T16:05:00.000Z",
+   "latestAt": "2026-12-29T16:05:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-29T16:05:00.000Z",
+     "points": null,
+     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    }
+   ]
+  },
+  {
+   "id": "will-cheaper-pricier-build",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
    "category": {
     "id": "general",
     "name": "Other"
    },
    "entities": [],
-   "rank": 124.17425530338332,
+   "rank": 95.62343147962147,
    "deltas": [],
    "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-29T05:47:47.000Z",
-   "latestAt": "2026-12-29T05:47:47.000Z",
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T15:45:00.000Z",
+   "latestAt": "2026-12-29T15:45:00.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "AI Is Making Everything Sound the Same",
-     "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-     "publisher": "thereader.mitpress.mit.edu",
-     "publisherDomain": "thereader.mitpress.mit.edu",
+     "title": "AI will get cheaper to use, and pricier to build, in 2027",
+     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-29T15:45:00.000Z",
+     "points": null,
+     "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors…"
+    }
+   ]
+  },
+  {
+   "id": "claude-starting-feel-like-need",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 190.03759019476274,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-29T14:26:54.000Z",
+   "latestAt": "2026-12-29T14:26:54.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "publisher": "X",
+     "publisherDomain": "twitter.com",
      "kind": "discussion",
-     "date": "2026-12-29T05:47:47.000Z",
-     "points": 105,
+     "date": "2026-12-29T14:26:54.000Z",
+     "points": 193,
      "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "google-gemini-google-says-attacker-copied",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    },
+    {
+     "id": "gemini",
+     "name": "Gemini",
+     "kind": "model"
+    }
+   ],
+   "rank": 162.74796405989477,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T14:16:35.000Z",
+   "latestAt": "2026-12-29T14:16:35.000Z",
+   "primary": {
+    "publisher": "Google",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code"
+   },
+   "sources": [
+    {
+     "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+     "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "publisher": "Google",
+     "publisherDomain": "blog.google",
+     "kind": "primary",
+     "date": "2026-12-29T14:16:35.000Z",
+     "points": 528,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "mistral-marlin-model-beating-mistral",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "mistral",
+     "name": "Mistral",
+     "kind": "org"
+    }
+   ],
+   "rank": 127.90170478511223,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T15:45:09.000Z",
+   "latestAt": "2026-12-29T15:45:09.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/simeronAI/marlin",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
+   },
+   "sources": [
+    {
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "link": "https://github.com/simeronAI/marlin",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-12-29T15:45:09.000Z",
+     "points": 19,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "show-kanti-254kb-only",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "category": {
+    "id": "opensource",
+    "name": "Open Source"
+   },
+   "entities": [],
+   "rank": 127.87295835466945,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-29T14:34:56.000Z",
+   "latestAt": "2026-12-29T14:34:56.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+     "link": "https://kantiai.com/",
+     "publisher": "kantiai.com",
+     "publisherDomain": "kantiai.com",
+     "kind": "discussion",
+     "date": "2026-12-29T14:34:56.000Z",
+     "points": 72,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "with-cheap-cracked-llms",
+   "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 118.81205064754137,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-29T14:28:09.000Z",
+   "latestAt": "2026-12-29T14:28:09.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+     "link": "https://news.ycombinator.com/item?id=51104172",
+     "publisher": "Hacker News",
+     "publisherDomain": "news.ycombinator.com",
+     "kind": "discussion",
+     "date": "2026-12-29T14:28:09.000Z",
+     "points": 23,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "sony-updates-playstation-privacy",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 104.20564463880156,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-29T11:37:46.000Z",
+   "latestAt": "2026-12-29T11:37:46.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+     "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+     "publisher": "notebookcheck.net",
+     "publisherDomain": "notebookcheck.net",
+     "kind": "discussion",
+     "date": "2026-12-29T11:37:46.000Z",
+     "points": 432,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "stories-2026",
+   "title": "The Top 5 AI Stories of 2026",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 84.70502228240117,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T14:00:03.000Z",
+   "latestAt": "2026-12-29T14:00:03.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Top 5 AI Stories of 2026",
+     "link": "https://spectrum.ieee.org/top-ai-news-2026",
+     "publisher": "IEEE Spectrum",
+     "publisherDomain": "spectrum.ieee.org",
+     "kind": "coverage",
+     "date": "2026-12-29T14:00:03.000Z",
+     "points": null,
+     "summary": "The year’s most popular AI stories in Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of…"
+    }
+   ]
+  },
+  {
+   "id": "playstation-been-training-your",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 84.4298450913021,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T13:57:14.000Z",
+   "latestAt": "2026-12-29T13:57:14.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "PlayStation has been training AI on your personal data for months",
+     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "publisher": "The Verge",
+     "publisherDomain": "theverge.com",
+     "kind": "coverage",
+     "date": "2026-12-29T13:57:14.000Z",
+     "points": null,
+     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users…"
+    }
+   ]
+  },
+  {
+   "id": "minimax-overhauls-cybersecurity-after",
+   "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [],
+   "rank": 77.73915222120222,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T13:30:10.000Z",
+   "latestAt": "2026-12-29T13:30:10.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-29T13:30:10.000Z",
+     "points": null,
+     "summary": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company…"
+    }
+   ]
+  },
+  {
+   "id": "open-source-chip-bill-targets-china",
+   "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+   "category": {
+    "id": "opensource",
+    "name": "Open Source"
+   },
+   "entities": [
+    {
+     "id": "open-source",
+     "name": "Open Models",
+     "kind": "topic"
+    }
+   ],
+   "rank": 72.5345903304492,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T12:30:11.000Z",
+   "latestAt": "2026-12-29T12:30:11.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-29T12:30:11.000Z",
+     "points": null,
+     "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap…"
+    }
+   ]
+  },
+  {
+   "id": "ready-your-brain",
+   "title": "Get Ready for AI in Your Brain",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 68.79788329594554,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T11:00:00.000Z",
+   "latestAt": "2026-12-29T11:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Get Ready for AI in Your Brain",
+     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-29T11:00:00.000Z",
+     "points": null,
+     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs."
+    }
+   ]
+  },
+  {
+   "id": "moore-threads-targets-china",
+   "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 67.69541113470035,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T11:30:25.000Z",
+   "latestAt": "2026-12-29T11:30:25.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-29T11:30:25.000Z",
+     "points": null,
+     "summary": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in…"
+    }
+   ]
+  },
+  {
+   "id": "worst-hacks-2026",
+   "title": "The Worst Hacks of 2026",
+   "category": {
+    "id": "security",
+    "name": "Security"
+   },
+   "entities": [],
+   "rank": 64.1906948630162,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T10:00:00.000Z",
+   "latestAt": "2026-12-29T10:00:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Worst Hacks of 2026",
+     "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+     "publisher": "Wired AI",
+     "publisherDomain": "wired.com",
+     "kind": "coverage",
+     "date": "2026-12-29T10:00:00.000Z",
+     "points": null,
+     "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year."
+    }
+   ]
+  },
+  {
+   "id": "safety-list-safety-people-still",
+   "title": "List of AI safety people still at AI companies, and those who quit.",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "safety",
+     "name": "AI Safety",
+     "kind": "topic"
+    }
+   ],
+   "rank": 62.970664620537946,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T14:52:08.000Z",
+   "latestAt": "2026-12-29T14:52:08.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "List of AI safety people still at AI companies, and those who quit.",
+     "link": "https://www.lesswrong.com/posts/bw6mMtrKfKZGG8fD2/list-of-ai-safety-people-still-at-ai-companies-and-those-who",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-29T14:52:08.000Z",
+     "points": null,
+     "summary": "Many critics of AI safety picture the movement as a key driver of AGI development, despite warning about the risks. I wrote , for instance, about…"
+    }
+   ]
+  },
+  {
+   "id": "claude-check-claude-desktop-hidden",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 55.210211764137235,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-28T20:36:56.000Z",
+   "latestAt": "2026-12-28T20:36:56.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/LayoutXML/Umber-Finch-check",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer"
+   },
+   "sources": [
+    {
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
+     "link": "https://github.com/LayoutXML/Umber-Finch-check",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-12-28T20:36:56.000Z",
+     "points": 1081,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "regulation-seven-deadly-sins-policy",
+   "title": "The Seven Deadly Sins of AI Policy",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "regulation",
+     "name": "AI Regulation",
+     "kind": "topic"
+    }
+   ],
+   "rank": 53.95109033760021,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T12:38:19.000Z",
+   "latestAt": "2026-12-29T12:38:19.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The Seven Deadly Sins of AI Policy",
+     "link": "https://www.lesswrong.com/posts/LNkg7BtuwLkhbJqwi/the-seven-deadly-sins-of-ai-policy",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-29T12:38:19.000Z",
+     "points": null,
+     "summary": "\"I have greatly sinned... in what I have done and in what I have failed to do.\" (Confiteor) I recently spent half a day at a…"
     }
    ]
   },
@@ -74,7 +698,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 94.79220881644852,
+   "rank": 53.093316518966056,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -108,7 +732,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 92.50994375287183,
+   "rank": 51.81501503286726,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -129,6 +753,40 @@
    ]
   },
   {
+   "id": "openrouter-openrouter-uncensored-models",
+   "title": "OpenRouter for Uncensored Models",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "openrouter",
+     "name": "OpenRouter",
+     "kind": "product"
+    }
+   ],
+   "rank": 51.64140275222031,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-29T01:30:04.000Z",
+   "latestAt": "2026-12-29T01:30:04.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "OpenRouter for Uncensored Models",
+     "link": "https://openuncensored.com",
+     "publisher": "openuncensored.com",
+     "publisherDomain": "openuncensored.com",
+     "kind": "discussion",
+     "date": "2026-12-29T01:30:04.000Z",
+     "points": 564,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "openai-when-openai-ships-your",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "category": {
@@ -142,7 +800,7 @@
      "kind": "org"
     }
    ],
-   "rank": 60.90622066452613,
+   "rank": 34.11370293076827,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -163,200 +821,6 @@
    ]
   },
   {
-   "id": "every-rogue-incident-prompted",
-   "title": "Every \"rogue AI\" incident was prompted to go rogue",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 111.34040265973631,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-29T04:13:21.000Z",
-   "latestAt": "2026-12-29T04:13:21.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Every \"rogue AI\" incident was prompted to go rogue",
-     "link": "https://emeraldbook.org/news/dec-2526-2/",
-     "publisher": "emeraldbook.org",
-     "publisherDomain": "emeraldbook.org",
-     "kind": "discussion",
-     "date": "2026-12-29T04:13:21.000Z",
-     "points": 275,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "claude-check-claude-desktop-hidden",
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
-    }
-   ],
-   "rank": 98.57168972439163,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T20:36:56.000Z",
-   "latestAt": "2026-12-28T20:36:56.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/LayoutXML/Umber-Finch-check",
-    "title": "Check if Claude Desktop's hidden device check ran on your computer"
-   },
-   "sources": [
-    {
-     "title": "Check if Claude Desktop's hidden device check ran on your computer",
-     "link": "https://github.com/LayoutXML/Umber-Finch-check",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-12-28T20:36:56.000Z",
-     "points": 909,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "openrouter-openrouter-uncensored-models",
-   "title": "OpenRouter for Uncensored Models",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "openrouter",
-     "name": "OpenRouter",
-     "kind": "product"
-    }
-   ],
-   "rank": 92.1999783440561,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-29T01:30:04.000Z",
-   "latestAt": "2026-12-29T01:30:04.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "OpenRouter for Uncensored Models",
-     "link": "https://openuncensored.com",
-     "publisher": "openuncensored.com",
-     "publisherDomain": "openuncensored.com",
-     "kind": "discussion",
-     "date": "2026-12-29T01:30:04.000Z",
-     "points": 169,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "inference-cooperative",
-   "title": "Inference Cooperative",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 84.90991795274826,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-29T00:18:46.000Z",
-   "latestAt": "2026-12-29T00:18:46.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Inference Cooperative",
-     "link": "https://inference.coop/",
-     "publisher": "inference.coop",
-     "publisherDomain": "inference.coop",
-     "kind": "discussion",
-     "date": "2026-12-29T00:18:46.000Z",
-     "points": 75,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "show-stem-fission-music",
-   "title": "Show HN: Stem Fission, a new music source separation model",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 69.77100055812362,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T21:28:47.000Z",
-   "latestAt": "2026-12-28T21:28:47.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/facebookresearch/stem-fission",
-    "title": "Show HN: Stem Fission, a new music source separation model"
-   },
-   "sources": [
-    {
-     "title": "Show HN: Stem Fission, a new music source separation model",
-     "link": "https://github.com/facebookresearch/stem-fission",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-12-28T21:28:47.000Z",
-     "points": 105,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "deepseek-mind-deepseek-engineer",
-   "title": "The Mind of a DeepSeek Engineer",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "deepseek",
-     "name": "DeepSeek",
-     "kind": "org"
-    }
-   ],
-   "rank": 62.389108291218136,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-28T19:51:59.000Z",
-   "latestAt": "2026-12-28T19:51:59.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The Mind of a DeepSeek Engineer",
-     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-     "publisher": "fredgao.com",
-     "publisherDomain": "fredgao.com",
-     "kind": "discussion",
-     "date": "2026-12-28T19:51:59.000Z",
-     "points": 510,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "effective-revisited-2011",
    "title": "Effective ML Revisited (2011)",
    "category": {
@@ -364,7 +828,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 58.04543620489509,
+   "rank": 32.51137150813162,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -392,7 +856,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 54.92858035203337,
+   "rank": 30.765613956892192,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -413,40 +877,6 @@
    ]
   },
   {
-   "id": "claude-claude-onic-representation-hypothesis",
-   "title": "The Claude-onic Representation Hypothesis",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
-    }
-   ],
-   "rank": 53.66228156047042,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T22:20:57.000Z",
-   "latestAt": "2026-12-28T22:20:57.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The Claude-onic Representation Hypothesis",
-     "link": "https://www.lesswrong.com/posts/pNyF8sp4mp3mhjzkY/the-claude-onic-representation-hypothesis",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-28T22:20:57.000Z",
-     "points": null,
-     "summary": "I would like to propose a sister to the Platonic Representation Hypothesis. [1] The Claude-onic Representation Hypothesis: As humans increase their productivity by offloading more and…"
-    }
-   ]
-  },
-  {
    "id": "gift-workers-2027-could",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "category": {
@@ -454,7 +884,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 51.67190877172651,
+   "rank": 28.941545321184332,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -475,34 +905,6 @@
    ]
   },
   {
-   "id": "thoughts-supercontrol",
-   "title": "Thoughts on AI supercontrol",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 49.695408420628816,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-29T03:05:27.000Z",
-   "latestAt": "2026-12-29T03:05:27.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Thoughts on AI supercontrol",
-     "link": "https://www.lesswrong.com/posts/AaMEB3gPKWREpWjDA/thoughts-on-ai-supercontrol",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-29T03:05:27.000Z",
-     "points": null,
-     "summary": "(These are just some early random thoughts I had; I haven’t fully thought through everything yet. These thoughts are about theoretical alignment mechanisms; I’m not proposing…"
-    }
-   ]
-  },
-  {
    "id": "word-guessing-game-keep",
    "title": "Can a word-guessing game keep AI under control?",
    "category": {
@@ -510,7 +912,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 48.01890150592439,
+   "rank": 26.895488230301783,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -531,102 +933,6 @@
    ]
   },
   {
-   "id": "should-believe-what-language",
-   "title": "Should we believe what language models say about their wants?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 43.22156914839411,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-29T01:04:38.000Z",
-   "latestAt": "2026-12-29T01:04:38.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Should we believe what language models say about their wants?",
-     "link": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-about-their-wants",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-29T01:04:38.000Z",
-     "points": null,
-     "summary": "work in progress; done in a personal capacity tldr: We currently don't know whether to trust model self-reports in welfare interviews and evals. I found evidence…"
-    }
-   ]
-  },
-  {
-   "id": "anthropic-takeaways-from-metr-embedded",
-   "title": "My takeaways from the METR embedded assessments of Anthropic",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 42.968204893834525,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T19:08:34.000Z",
-   "latestAt": "2026-12-28T19:08:34.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "My takeaways from the METR embedded assessments of Anthropic",
-     "link": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-28T19:08:34.000Z",
-     "points": null,
-     "summary": "RSI is clearly underway at Anthropic, in most reasonable senses of the term. This is a crazy and terrifying fact about the world. It’s pretty clear…"
-    }
-   ]
-  },
-  {
-   "id": "anthropic-thoughts-anthropic-waiting-period",
-   "title": "Thoughts on Anthropic's Waiting Period Pilot",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "anthropic",
-     "name": "Anthropic",
-     "kind": "org"
-    }
-   ],
-   "rank": 42.86491503904037,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T19:06:29.000Z",
-   "latestAt": "2026-12-28T19:06:29.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Thoughts on Anthropic's Waiting Period Pilot",
-     "link": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-28T19:06:29.000Z",
-     "points": null,
-     "summary": "Deployment lags (aka waiting periods) are a good pacing mechanism, and I’m quite glad that Anthropic is practicing them. However, their initial pilot deployment lag falls…"
-    }
-   ]
-  },
-  {
    "id": "hinge-courting-wary",
    "title": "How Hinge is courting an AI-wary Gen Z",
    "category": {
@@ -634,7 +940,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 40.9063445780906,
+   "rank": 22.91173006131693,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -662,7 +968,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 39.494090699001084,
+   "rank": 22.120723678579004,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -694,7 +1000,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 36.567115928222556,
+   "rank": 20.481318922763172,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -715,68 +1021,6 @@
    ]
   },
   {
-   "id": "deepseek-deepseek-employee-year-review",
-   "title": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [
-    {
-     "id": "deepseek",
-     "name": "DeepSeek",
-     "kind": "org"
-    }
-   ],
-   "rank": 33.346358575345356,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T21:20:06.000Z",
-   "latestAt": "2026-12-28T21:20:06.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
-     "link": "https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-28T21:20:06.000Z",
-     "points": null,
-     "summary": "The piece is a year-end essay by an engineer at DeepSeek who signs himself * intlsy* . It was published on the WeChat Official Account 「intlsy…"
-    }
-   ]
-  },
-  {
-   "id": "trump-refuses-sign-tougher",
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 31.178398931726363,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T15:13:10.000Z",
-   "latestAt": "2026-12-28T15:13:10.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-28T15:13:10.000Z",
-     "points": null,
-     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as…"
-    }
-   ]
-  },
-  {
    "id": "brain-like-computing-coming",
    "title": "Brain-Like Computing Is Coming to Consumers in 2027",
    "category": {
@@ -784,7 +1028,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 30.709515127351555,
+   "rank": 17.20046433307217,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -812,7 +1056,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 29.427428522269818,
+   "rank": 16.482364915638623,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -833,90 +1077,6 @@
    ]
   },
   {
-   "id": "ready-hand-inbox-over",
-   "title": "I’m ready to hand my inbox over to AI",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 26.732641510145122,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T13:00:00.000Z",
-   "latestAt": "2026-12-28T13:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "I’m ready to hand my inbox over to AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-28T13:00:00.000Z",
-     "points": null,
-     "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe…"
-    }
-   ]
-  },
-  {
-   "id": "year-broke-faith-written",
-   "title": "The year AI broke our faith in the written world",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 25.822029602773515,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T12:30:00.000Z",
-   "latestAt": "2026-12-28T12:30:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The year AI broke our faith in the written world",
-     "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-28T12:30:00.000Z",
-     "points": null,
-     "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have…"
-    }
-   ]
-  },
-  {
-   "id": "race-where",
-   "title": "The AI race to where?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 24.942436479891743,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T12:00:00.000Z",
-   "latestAt": "2026-12-28T12:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The AI race to where?",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-28T12:00:00.000Z",
-     "points": null,
-     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI…"
-    }
-   ]
-  },
-  {
    "id": "math-drama-officially-sexiest",
    "title": "Math Drama Is Officially the Sexiest Drama",
    "category": {
@@ -924,7 +1084,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 23.272116125050186,
+   "rank": 13.034761431564204,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -952,7 +1112,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 21.713652127547547,
+   "rank": 12.16186245246095,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -980,7 +1140,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 11.848797962056969,
+   "rank": 6.636536783175047,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1019,7 +1179,7 @@
      "kind": "model"
     }
    ],
-   "rank": 10.360247497123863,
+   "rank": 5.8027965214391735,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1053,7 +1213,7 @@
      "kind": "model"
     }
    ],
-   "rank": 9.725336618463382,
+   "rank": 5.4471815962998145,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1096,7 +1256,7 @@
      "kind": "model"
     }
    ],
-   "rank": 8.197934543956706,
+   "rank": 4.591680465921718,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1124,7 +1284,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.839828542935543,
+   "rank": 3.2709003104563967,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1152,7 +1312,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.632111955601304,
+   "rank": 3.154557810843049,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1180,7 +1340,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.970716386783122,
+   "rank": 2.784108754766068,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1208,7 +1368,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.4092414935615425,
+   "rank": 2.469625480291581,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1236,7 +1396,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 4.25904654163394,
+   "rank": 2.385500970252109,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1264,7 +1424,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 4.092713538427671,
+   "rank": 2.2923375035806974,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1281,157 +1441,6 @@
      "date": "2026-12-27T10:39:55.000Z",
      "points": null,
      "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan…"
-    }
-   ]
-  },
-  {
-   "id": "north-korean-crypto-hacks",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [],
-   "rank": 1.7307764360858648,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T21:30:32.000Z",
-   "latestAt": "2026-12-26T21:30:32.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-26T21:30:32.000Z",
-     "points": null,
-     "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at…"
-    }
-   ]
-  },
-  {
-   "id": "study-finds-chatbots-abandon",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "category": {
-    "id": "research",
-    "name": "Research"
-   },
-   "entities": [],
-   "rank": 1.3971922014407556,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T18:25:12.000Z",
-   "latestAt": "2026-12-26T18:25:12.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-26T18:25:12.000Z",
-     "points": null,
-     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a…"
-    }
-   ]
-  },
-  {
-   "id": "power-hungry-data-centers",
-   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.1023528221703267,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T15:00:02.000Z",
-   "latestAt": "2026-12-26T15:00:02.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-     "link": "https://spectrum.ieee.org/analog-ai-chips",
-     "publisher": "IEEE Spectrum",
-     "publisherDomain": "spectrum.ieee.org",
-     "kind": "coverage",
-     "date": "2026-12-26T15:00:02.000Z",
-     "points": null,
-     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware…"
-    }
-   ]
-  },
-  {
-   "id": "google-gemini-google-gemini-gems-becoming",
-   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "google",
-     "name": "Google",
-     "kind": "org"
-    },
-    {
-     "id": "gemini",
-     "name": "Gemini",
-     "kind": "model"
-    }
-   ],
-   "rank": 1.049019952612674,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T10:30:00.000Z",
-   "latestAt": "2026-12-26T10:30:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-     "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-26T10:30:00.000Z",
-     "points": null,
-     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
-    }
-   ]
-  },
-  {
-   "id": "need-update-your-phone",
-   "title": "You’ll Need to Update Your Phone More Often Now",
-   "category": {
-    "id": "tools",
-    "name": "Tools & Products"
-   },
-   "entities": [],
-   "rank": 0.779451139996617,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-26T10:00:00.000Z",
-   "latestAt": "2026-12-26T10:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "You’ll Need to Update Your Phone More Often Now",
-     "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-     "publisher": "Wired AI",
-     "publisherDomain": "wired.com",
-     "kind": "coverage",
-     "date": "2026-12-26T10:00:00.000Z",
-     "points": null,
-     "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning…"
     }
    ]
   }
