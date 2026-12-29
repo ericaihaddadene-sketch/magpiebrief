@@ -1,28 +1,88 @@
 {
+ "google-gemini-google-says-attacker-copied": {
+  "id": "google-gemini-google-says-attacker-copied",
+  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "firstSeen": "2026-12-29T16:23:44.301Z",
+  "publishers": [
+   "Google",
+   "SCMP Tech"
+  ],
+  "sourceCount": 2,
+  "independentCount": 2,
+  "hadPrimary": true,
+  "category": "models"
+ },
+ "datasette-video-advent-calendar": {
+  "id": "datasette-video-advent-calendar",
+  "title": "Datasette video advent calendar retrospective",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
  "anthropic-claude-anthropic-removes-claude-feature": {
   "id": "anthropic-claude-anthropic-removes-claude-feature",
   "title": "Anthropic removes Claude feature that silently scanned your devices",
   "firstSeen": "2026-12-29T16:23:44.301Z",
   "publishers": [
-   "The Verge",
-   "support.claude.com"
+   "The Verge"
   ],
-  "sourceCount": 2,
-  "independentCount": 0,
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "tools"
  },
- "claude-what-glistening-summit-evidence": {
-  "id": "claude-what-glistening-summit-evidence",
-  "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
+ "small-quirky-needy-building": {
+  "id": "small-quirky-needy-building",
+  "title": "Small, quirky, needy: building language models from scratch [video]",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
   "publishers": [
-   "reddit.com"
+   "media.ccc.de"
   ],
   "sourceCount": 1,
   "independentCount": 0,
   "hadPrimary": false,
-  "category": "models"
+  "category": "general"
+ },
+ "muddled-middle-chip-dilemma": {
+  "id": "muddled-middle-chip-dilemma",
+  "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "SCMP Tech"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "mistral-marlin-model-beating-mistral": {
+  "id": "mistral-marlin-model-beating-mistral",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "firstSeen": "2026-12-29T16:23:44.301Z",
+  "publishers": [
+   "GitHub"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
+ "robotics-xpeng-says-humanoid-robots": {
+  "id": "robotics-xpeng-says-humanoid-robots",
+  "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
  },
  "claude-claude-office-suite-logical": {
   "id": "claude-claude-office-suite-logical",
@@ -35,6 +95,66 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "models"
+ },
+ "biggest-announcements-2026": {
+  "id": "biggest-announcements-2026",
+  "title": "60 of our biggest announcements in 2026",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "Google AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
+ "latest-news-announced-december": {
+  "id": "latest-news-announced-december",
+  "title": "The latest AI news we announced in December 2026",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "Google AI"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
+ },
+ "open-source-safety-open-weights-game-theory": {
+  "id": "open-source-safety-open-weights-game-theory",
+  "title": "Open Weights Game Theory as Stepping Stone for Alignment Theory",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "opensource"
+ },
+ "linkpost-bengio-prioritize-safety": {
+  "id": "linkpost-bengio-prioritize-safety",
+  "title": "[Linkpost] Bengio: ‘If you prioritize safety, leave frontier AI companies’",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "google-when-google-overview-sends": {
+  "id": "google-when-google-overview-sends",
+  "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
+  "publishers": [
+   "mjcachon.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
  },
  "nvidia-nvidia-biggest-startup-bets": {
   "id": "nvidia-nvidia-biggest-startup-bets",
@@ -60,75 +180,15 @@
   "hadPrimary": false,
   "category": "general"
  },
- "claude-starting-feel-like-need": {
-  "id": "claude-starting-feel-like-need",
-  "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
+ "tips-using-matchmakers": {
+  "id": "tips-using-matchmakers",
+  "title": "Tips for Using AI Matchmakers",
+  "firstSeen": "2026-12-29T22:39:07.726Z",
   "publishers": [
-   "X"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "models"
- },
- "google-gemini-google-says-attacker-copied": {
-  "id": "google-gemini-google-says-attacker-copied",
-  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
-  "publishers": [
-   "Google"
+   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
-  "hadPrimary": true,
-  "category": "models"
- },
- "mistral-marlin-model-beating-mistral": {
-  "id": "mistral-marlin-model-beating-mistral",
-  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
-  "publishers": [
-   "GitHub"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "general"
- },
- "show-kanti-254kb-only": {
-  "id": "show-kanti-254kb-only",
-  "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
-  "publishers": [
-   "kantiai.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "opensource"
- },
- "with-cheap-cracked-llms": {
-  "id": "with-cheap-cracked-llms",
-  "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
-  "publishers": [
-   "Hacker News"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "general"
- },
- "sony-updates-playstation-privacy": {
-  "id": "sony-updates-playstation-privacy",
-  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
-  "publishers": [
-   "notebookcheck.net"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
  },
@@ -216,42 +276,6 @@
   "hadPrimary": false,
   "category": "security"
  },
- "safety-list-safety-people-still": {
-  "id": "safety-list-safety-people-still",
-  "title": "List of AI safety people still at AI companies, and those who quit.",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "claude-check-claude-desktop-hidden": {
-  "id": "claude-check-claude-desktop-hidden",
-  "title": "Check if Claude Desktop's hidden device check ran on your computer",
-  "firstSeen": "2026-12-29T08:01:59.725Z",
-  "publishers": [
-   "GitHub"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": true,
-  "category": "models"
- },
- "regulation-seven-deadly-sins-policy": {
-  "id": "regulation-seven-deadly-sins-policy",
-  "title": "The Seven Deadly Sins of AI Policy",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
  "scmp-plus-year-review": {
   "id": "scmp-plus-year-review",
   "title": "SCMP Plus’ year in review 2026: artificial intelligence",
@@ -276,48 +300,12 @@
   "hadPrimary": false,
   "category": "business"
  },
- "openrouter-openrouter-uncensored-models": {
-  "id": "openrouter-openrouter-uncensored-models",
-  "title": "OpenRouter for Uncensored Models",
-  "firstSeen": "2026-12-29T08:01:59.725Z",
-  "publishers": [
-   "openuncensored.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "general"
- },
  "openai-when-openai-ships-your": {
   "id": "openai-when-openai-ships-your",
   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
   "firstSeen": "2026-12-29T00:55:18.467Z",
   "publishers": [
    "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "effective-revisited-2011": {
-  "id": "effective-revisited-2011",
-  "title": "Effective ML Revisited (2011)",
-  "firstSeen": "2026-12-29T08:01:59.725Z",
-  "publishers": [
-   "blog.janestreet.com"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "general"
- },
- "optimal-amount-intelligence": {
-  "id": "optimal-amount-intelligence",
-  "title": "The Optimal Amount of AI Intelligence",
-  "firstSeen": "2026-12-29T08:01:59.725Z",
-  "publishers": [
-   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
