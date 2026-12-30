@@ -1,16 +1,87 @@
 {
- "google-gemini-google-says-attacker-copied": {
-  "id": "google-gemini-google-says-attacker-copied",
-  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
+ "gpt-chatgpt-your-friend": {
+  "id": "gpt-chatgpt-your-friend",
+  "title": "ChatGPT is not your friend",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
   "publishers": [
-   "Google",
+   "schwitzsplinters.blogspot.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "models"
+ },
+ "artist-crash-spotify-biggest": {
+  "id": "artist-crash-spotify-biggest",
+  "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
+   "soullessmusic.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "jarvis": {
+  "id": "jarvis",
+  "title": "Jarvis",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "quoting-amos-wenger": {
+  "id": "quoting-amos-wenger",
+  "title": "Quoting Amos Wenger",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
+   "Simon Willison"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "meta-ai-meta-been-selling-sunny": {
+  "id": "meta-ai-meta-been-selling-sunny",
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
+   "TechCrunch"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "google-gemini-google-says-hacker-stole": {
+  "id": "google-gemini-google-says-hacker-stole",
+  "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
    "SCMP Tech"
   ],
-  "sourceCount": 2,
-  "independentCount": 2,
-  "hadPrimary": true,
-  "category": "models"
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "security"
+ },
+ "speeds-investigations-engineers-still": {
+  "id": "speeds-investigations-engineers-still",
+  "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
+   "IEEE Spectrum"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
+  "category": "business"
  },
  "datasette-video-advent-calendar": {
   "id": "datasette-video-advent-calendar",
@@ -24,17 +95,17 @@
   "hadPrimary": false,
   "category": "general"
  },
- "anthropic-claude-anthropic-removes-claude-feature": {
-  "id": "anthropic-claude-anthropic-removes-claude-feature",
-  "title": "Anthropic removes Claude feature that silently scanned your devices",
-  "firstSeen": "2026-12-29T16:23:44.301Z",
+ "meta-ai-meta-chief-called-humans": {
+  "id": "meta-ai-meta-chief-called-humans",
+  "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
   "publishers": [
    "The Verge"
   ],
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": false,
-  "category": "tools"
+  "category": "general"
  },
  "small-quirky-needy-building": {
   "id": "small-quirky-needy-building",
@@ -45,6 +116,18 @@
   ],
   "sourceCount": 1,
   "independentCount": 0,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "catching-schemers-training-online": {
+  "id": "catching-schemers-training-online",
+  "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
  },
@@ -70,6 +153,18 @@
   "sourceCount": 1,
   "independentCount": 1,
   "hadPrimary": true,
+  "category": "general"
+ },
+ "could-chinese-theft-destroy": {
+  "id": "could-chinese-theft-destroy",
+  "title": "Could Chinese IP theft destroy the US AI lead?",
+  "firstSeen": "2026-12-30T03:24:08.592Z",
+  "publishers": [
+   "LessWrong"
+  ],
+  "sourceCount": 1,
+  "independentCount": 1,
+  "hadPrimary": false,
   "category": "general"
  },
  "robotics-xpeng-says-humanoid-robots": {
@@ -431,18 +526,6 @@
   "independentCount": 1,
   "hadPrimary": false,
   "category": "general"
- },
- "google-gemini-google-says-adding-guardrails": {
-  "id": "google-gemini-google-says-adding-guardrails",
-  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-  "firstSeen": "2026-12-27T19:34:04.189Z",
-  "publishers": [
-   "TechCrunch"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "models"
  },
  "gemini-dedicated-cryptanalysis-safeguards-gemini": {
   "id": "gemini-dedicated-cryptanalysis-safeguards-gemini",
