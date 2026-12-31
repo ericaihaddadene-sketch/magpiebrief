@@ -1,12 +1,12 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T16:13:42.599Z",
+ "generated": "2026-12-31T22:34:57.963Z",
  "headline": "58 developments across 22 sources, newest and most-read first.",
- "stats": "22 sources monitored · 2197 items read · 58 on-topic · 58 distinct developments · 4 with a primary source · 0 independently corroborated",
+ "stats": "22 sources monitored · 2197 items read · 59 on-topic · 58 distinct developments · 4 with a primary source · 0 independently corroborated",
  "events": [
   {
-   "id": "anthropic-openai-openai-lost-more-money",
-   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "id": "anthropic-opus-refuses-engage-jokes",
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
    "category": {
     "id": "general",
     "name": "Other"
@@ -16,29 +16,196 @@
      "id": "anthropic",
      "name": "Anthropic",
      "kind": "org"
-    },
-    {
-     "id": "openai",
-     "name": "OpenAI",
-     "kind": "org"
     }
    ],
-   "rank": 264.44125636552116,
+   "rank": 197.75471535623876,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
-   "publishedAt": "2026-12-31T15:09:24.000Z",
-   "latestAt": "2026-12-31T15:09:24.000Z",
+   "publishedAt": "2026-12-31T21:12:35.000Z",
+   "latestAt": "2026-12-31T21:12:35.000Z",
    "primary": null,
    "sources": [
     {
-     "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-     "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-     "publisher": "247wallst.com",
-     "publisherDomain": "247wallst.com",
+     "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "link": "https://twitter.com/thdxr/status/2138493207973376212",
+     "publisher": "X",
+     "publisherDomain": "twitter.com",
      "kind": "discussion",
-     "date": "2026-12-31T15:09:24.000Z",
-     "points": 36,
+     "date": "2026-12-31T21:12:35.000Z",
+     "points": 110,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "claude-claude-sift-beacon-evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "category": {
+    "id": "models",
+    "name": "Models"
+   },
+   "entities": [
+    {
+     "id": "claude",
+     "name": "Claude",
+     "kind": "model"
+    }
+   ],
+   "rank": 141.42853254781804,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-31T16:22:24.000Z",
+   "latestAt": "2026-12-31T16:22:24.000Z",
+   "primary": {
+    "publisher": "GitHub",
+    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "title": "Claude Sift Beacon Evidence"
+   },
+   "sources": [
+    {
+     "title": "Claude Sift Beacon Evidence",
+     "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "publisher": "GitHub",
+     "publisherDomain": "github.com",
+     "kind": "primary",
+     "date": "2026-12-31T16:22:24.000Z",
+     "points": 481,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "open-source-river-base-parameter-open",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "category": {
+    "id": "opensource",
+    "name": "Open Source"
+   },
+   "entities": [
+    {
+     "id": "open-source",
+     "name": "Open Models",
+     "kind": "topic"
+    }
+   ],
+   "rank": 109.98275817741158,
+   "deltas": [],
+   "sourceCount": 2,
+   "independentCount": 1,
+   "publishedAt": "2026-12-29T12:30:11.000Z",
+   "latestAt": "2026-12-31T18:35:42.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+     "publisher": "SCMP Tech",
+     "publisherDomain": "scmp.com",
+     "kind": "coverage",
+     "date": "2026-12-29T12:30:11.000Z",
+     "points": null,
+     "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap…"
+    },
+    {
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "link": "https://river.ai/river-1-base",
+     "publisher": "river.ai",
+     "publisherDomain": "river.ai",
+     "kind": "discussion",
+     "date": "2026-12-31T18:35:42.000Z",
+     "points": 334,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "coming-with-math-that",
+   "title": "AI is coming up with math that even experts find strange",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 80.57116847535124,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-31T19:27:58.000Z",
+   "latestAt": "2026-12-31T19:27:58.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI is coming up with math that even experts find strange",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-31T19:27:58.000Z",
+     "points": null,
+     "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    }
+   ]
+  },
+  {
+   "id": "graveyard-running-list-projects",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 75.35235321308559,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-31T18:30:00.000Z",
+   "latestAt": "2026-12-31T18:30:00.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "publisher": "TechCrunch",
+     "publisherDomain": "techcrunch.com",
+     "kind": "coverage",
+     "date": "2026-12-31T18:30:00.000Z",
+     "points": null,
+     "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    }
+   ]
+  },
+  {
+   "id": "google-google-treated-consent-speed",
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "google",
+     "name": "Google",
+     "kind": "org"
+    }
+   ],
+   "rank": 116.74724321452348,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-31T19:27:22.000Z",
+   "latestAt": "2026-12-31T19:27:22.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+     "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+     "publisher": "theguardian.com",
+     "publisherDomain": "theguardian.com",
+     "kind": "discussion",
+     "date": "2026-12-31T19:27:22.000Z",
+     "points": 83,
      "summary": ""
     }
    ]
@@ -57,7 +224,7 @@
      "kind": "model"
     }
    ],
-   "rank": 133.382135805281,
+   "rank": 85.86478536590049,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -72,7 +239,97 @@
      "publisherDomain": "mooth.ai",
      "kind": "discussion",
      "date": "2026-12-31T15:01:25.000Z",
-     "points": 283,
+     "points": 1209,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "good-enough-local-inference",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 80.40984416734355,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-31T14:04:36.000Z",
+   "latestAt": "2026-12-31T14:04:36.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "\"Good Enough\" Local Inference on Mac",
+     "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+     "publisher": "wwws.nightwatchcybersecurity.com",
+     "publisherDomain": "wwws.nightwatchcybersecurity.com",
+     "kind": "discussion",
+     "date": "2026-12-31T14:04:36.000Z",
+     "points": 228,
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "2026-foreword-interactive-progress",
+   "title": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 68.14759423964871,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-31T22:11:45.000Z",
+   "latestAt": "2026-12-31T22:11:45.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI 2026: Foreword and an Interactive AI Progress Infographic",
+     "link": "https://www.lesswrong.com/posts/skwgZuzBDndpctb7G/ai-2026-foreword-and-an-interactive-ai-progress-infographic",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-31T22:11:45.000Z",
+     "points": null,
+     "summary": "I am currently in the process of writing AI 2026, a retrospective timeline of AI progress as it actually occurred in the last two years, written…"
+    }
+   ]
+  },
+  {
+   "id": "copyright-fossy-2026-copyright-actually",
+   "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+   "category": {
+    "id": "policy",
+    "name": "Policy & Regulation"
+   },
+   "entities": [
+    {
+     "id": "copyright",
+     "name": "AI & Copyright",
+     "kind": "topic"
+    }
+   ],
+   "rank": 61.05669394682972,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 0,
+   "publishedAt": "2026-12-31T16:59:06.000Z",
+   "latestAt": "2026-12-31T16:59:06.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+     "link": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+     "publisher": "YouTube",
+     "publisherDomain": "youtube.com",
+     "kind": "discussion",
+     "date": "2026-12-31T16:59:06.000Z",
+     "points": null,
      "summary": ""
     }
    ]
@@ -85,7 +342,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 93.50729734664365,
+   "rank": 60.19534751292462,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -119,7 +376,7 @@
      "kind": "org"
     }
    ],
-   "rank": 88.64710674185793,
+   "rank": 57.06659851968222,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -140,6 +397,34 @@
    ]
   },
   {
+   "id": "governance-short-timelines-survey",
+   "title": "AI Governance on Short Timelines: A Survey of our Options",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [],
+   "rank": 55.87129159984143,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-31T19:19:49.000Z",
+   "latestAt": "2026-12-31T19:19:49.000Z",
+   "primary": null,
+   "sources": [
+    {
+     "title": "AI Governance on Short Timelines: A Survey of our Options",
+     "link": "https://www.lesswrong.com/posts/o7WxD5kmHEYwpxrqL/ai-governance-on-short-timelines-a-survey-of-our-options",
+     "publisher": "LessWrong",
+     "publisherDomain": "lesswrong.com",
+     "kind": "coverage",
+     "date": "2026-12-31T19:19:49.000Z",
+     "points": null,
+     "summary": "TL;DR: Our best bet seems to be supporting state bills, especially in California, and especially SB 27 and AB 1 . See here (and here …"
+    }
+   ]
+  },
+  {
    "id": "here-year-innovating-interestingly",
    "title": "Here’s to a Year of Innovating Interestingly",
    "category": {
@@ -147,7 +432,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 85.69213950008914,
+   "rank": 55.164337572622934,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -168,100 +453,6 @@
    ]
   },
   {
-   "id": "claude-claude-sift-beacon-evidence",
-   "title": "Claude Sift Beacon Evidence",
-   "category": {
-    "id": "models",
-    "name": "Models"
-   },
-   "entities": [
-    {
-     "id": "claude",
-     "name": "Claude",
-     "kind": "model"
-    }
-   ],
-   "rank": 130.38500458004992,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-31T08:50:46.000Z",
-   "latestAt": "2026-12-31T08:50:46.000Z",
-   "primary": {
-    "publisher": "GitHub",
-    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "title": "Claude Sift Beacon Evidence"
-   },
-   "sources": [
-    {
-     "title": "Claude Sift Beacon Evidence",
-     "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-     "publisher": "GitHub",
-     "publisherDomain": "github.com",
-     "kind": "primary",
-     "date": "2026-12-31T08:50:46.000Z",
-     "points": 977,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "good-enough-local-inference",
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 124.90844423713443,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-31T14:04:36.000Z",
-   "latestAt": "2026-12-31T14:04:36.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "\"Good Enough\" Local Inference on Mac",
-     "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-     "publisher": "wwws.nightwatchcybersecurity.com",
-     "publisherDomain": "wwws.nightwatchcybersecurity.com",
-     "kind": "discussion",
-     "date": "2026-12-31T14:04:36.000Z",
-     "points": 74,
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "id": "lankan-academy-trains-hundreds",
-   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 89.55138672733415,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 0,
-   "publishedAt": "2026-12-31T09:16:33.000Z",
-   "latestAt": "2026-12-31T09:16:33.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-     "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-     "publisher": "tamilguardian.com",
-     "publisherDomain": "tamilguardian.com",
-     "kind": "discussion",
-     "date": "2026-12-31T09:16:33.000Z",
-     "points": 381,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "claude-newer-claude-seems-more",
    "title": "Newer Claude seems more willing to implement user tracking",
    "category": {
@@ -275,7 +466,7 @@
      "kind": "model"
     }
    ],
-   "rank": 81.32769046618232,
+   "rank": 52.354722347358376,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -303,7 +494,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 78.89083765892708,
+   "rank": 50.78599770518648,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -331,7 +522,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 78.6435778517213,
+   "rank": 50.62682413859785,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -359,7 +550,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 69.59962530972484,
+   "rank": 44.80477728659976,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -387,7 +578,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 68.46321099843856,
+   "rank": 44.07321027175017,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -408,38 +599,6 @@
    ]
   },
   {
-   "id": "alpha-memory-model-atomic",
-   "title": "The Alpha AXP: The memory model and atomic memory operations (2017)",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 67.87900111327855,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-31T12:09:32.000Z",
-   "latestAt": "2026-12-31T12:09:32.000Z",
-   "primary": {
-    "publisher": "Microsoft",
-    "link": "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/",
-    "title": "The Alpha AXP: The memory model and atomic memory operations (2017)"
-   },
-   "sources": [
-    {
-     "title": "The Alpha AXP: The memory model and atomic memory operations (2017)",
-     "link": "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/",
-     "publisher": "Microsoft",
-     "publisherDomain": "devblogs.microsoft.com",
-     "kind": "primary",
-     "date": "2026-12-31T12:09:32.000Z",
-     "points": null,
-     "summary": ""
-    }
-   ]
-  },
-  {
    "id": "nurse-this-what-wish",
    "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
    "category": {
@@ -447,7 +606,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 67.22880656622038,
+   "rank": 43.278562090513475,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -475,7 +634,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 52.94300447510349,
+   "rank": 34.082073198446146,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -503,7 +662,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 50.11993395077279,
+   "rank": 32.26472079828417,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -524,34 +683,6 @@
    ]
   },
   {
-   "id": "user-message-fine-tuning",
-   "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 49.35040492057035,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-31T11:11:08.000Z",
-   "latestAt": "2026-12-31T11:11:08.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
-     "link": "https://www.lesswrong.com/posts/4HGmPMSKEX6xzig8g/user-message-fine-tuning-implanting-beliefs-preferences-and",
-     "publisher": "LessWrong",
-     "publisherDomain": "lesswrong.com",
-     "kind": "coverage",
-     "date": "2026-12-31T11:11:08.000Z",
-     "points": null,
-     "summary": "This post gives a summary of our newly-released paper . We exclude some details and experiments for brevity. This research spun out of a SPAR stream…"
-    }
-   ]
-  },
-  {
    "id": "please-install-code-generated",
    "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
    "category": {
@@ -559,7 +690,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 48.566628397855375,
+   "rank": 31.264779935861473,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 0,
@@ -587,7 +718,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 43.64201901589223,
+   "rank": 28.094561337694273,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -615,7 +746,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 42.31511340732506,
+   "rank": 27.24036549960424,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -654,7 +785,7 @@
      "kind": "model"
     }
    ],
-   "rank": 25.746034575747363,
+   "rank": 16.574016599170942,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -688,7 +819,7 @@
      "kind": "org"
     }
    ],
-   "rank": 17.951190679430063,
+   "rank": 11.55608376973214,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -716,7 +847,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 17.85166191789642,
+   "rank": 11.492012103048854,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -744,7 +875,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 16.794388597747265,
+   "rank": 10.811392122272494,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -772,7 +903,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 16.234686653143367,
+   "rank": 10.451083846714146,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -800,7 +931,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 16.07759664256039,
+   "rank": 10.349957110660634,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -834,7 +965,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 15.82399576572995,
+   "rank": 10.186701478816207,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -868,7 +999,7 @@
      "kind": "org"
     }
    ],
-   "rank": 15.14749825464504,
+   "rank": 9.751206026301704,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -889,34 +1020,6 @@
    ]
   },
   {
-   "id": "year-hacked",
-   "title": "The year AI hacked it all",
-   "category": {
-    "id": "security",
-    "name": "Security"
-   },
-   "entities": [],
-   "rank": 14.133115610830027,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-30T12:00:00.000Z",
-   "latestAt": "2026-12-30T12:00:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "The year AI hacked it all",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-     "publisher": "The Verge",
-     "publisherDomain": "theverge.com",
-     "kind": "coverage",
-     "date": "2026-12-30T12:00:00.000Z",
-     "points": null,
-     "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters …"
-    }
-   ]
-  },
-  {
    "id": "titles-future-neural-implant",
    "title": "Job titles of the future: Neural implant trainer",
    "category": {
@@ -924,7 +1027,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 12.918771343944192,
+   "rank": 8.31646248533827,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -952,7 +1055,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 10.907564144807607,
+   "rank": 7.021747316491955,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -980,7 +1083,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.495403283357065,
+   "rank": 6.112668386704904,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1008,7 +1111,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 9.495220459783397,
+   "rank": 6.112550693980776,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1029,6 +1132,44 @@
    ]
   },
   {
+   "id": "agents-agentic-resource-discovery-banyan",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "category": {
+    "id": "general",
+    "name": "Other"
+   },
+   "entities": [
+    {
+     "id": "agents",
+     "name": "AI Agents",
+     "kind": "topic"
+    }
+   ],
+   "rank": 5.4651039189365775,
+   "deltas": [],
+   "sourceCount": 1,
+   "independentCount": 1,
+   "publishedAt": "2026-12-30T00:00:00.000Z",
+   "latestAt": "2026-12-30T00:00:00.000Z",
+   "primary": {
+    "publisher": "Hugging Face",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
+   },
+   "sources": [
+    {
+     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+     "link": "https://huggingface.co/blog/agentic-resource-discovery",
+     "publisher": "Hugging Face",
+     "publisherDomain": "huggingface.co",
+     "kind": "primary",
+     "date": "2026-12-30T00:00:00.000Z",
+     "points": null,
+     "summary": ""
+    }
+   ]
+  },
+  {
    "id": "jarvis",
    "title": "Jarvis",
    "category": {
@@ -1036,7 +1177,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.17384146673334,
+   "rank": 5.261912616098379,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1064,7 +1205,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 8.091165856350786,
+   "rank": 5.2086901699466965,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1098,7 +1239,7 @@
      "kind": "org"
     }
    ],
-   "rank": 7.5037832931538215,
+   "rank": 4.8305624888139835,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1126,7 +1267,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 7.451950875816865,
+   "rank": 4.797195356380818,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1160,7 +1301,7 @@
      "kind": "org"
     }
    ],
-   "rank": 6.169113501739458,
+   "rank": 3.9713684559530407,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1188,7 +1329,7 @@
     "name": "Business"
    },
    "entities": [],
-   "rank": 5.803839543070385,
+   "rank": 3.7362232480021045,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1216,7 +1357,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.755791220684236,
+   "rank": 3.705292127698997,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1244,7 +1385,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 5.089832443861008,
+   "rank": 3.276580988165722,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1278,7 +1419,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 4.7436830994287185,
+   "rank": 3.0537472557113596,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1306,7 +1447,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.9559989414324876,
+   "rank": 2.546675369704052,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1338,7 +1479,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.9559989414324876,
+   "rank": 2.546675369704052,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1376,7 +1517,7 @@
      "kind": "org"
     }
    ],
-   "rank": 3.5537469791671814,
+   "rank": 2.2877255621125374,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1404,7 +1545,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.472579285986298,
+   "rank": 2.2354738380601042,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1432,7 +1573,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 3.0760756149977753,
+   "rank": 1.9802244945054095,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1460,7 +1601,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 2.8231089967840517,
+   "rank": 1.8173771668140268,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1481,40 +1622,6 @@
    ]
   },
   {
-   "id": "open-source-chip-bill-targets-china",
-   "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
-   "category": {
-    "id": "opensource",
-    "name": "Open Source"
-   },
-   "entities": [
-    {
-     "id": "open-source",
-     "name": "Open Models",
-     "kind": "topic"
-    }
-   ],
-   "rank": 2.6341045494973607,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-29T12:30:11.000Z",
-   "latestAt": "2026-12-29T12:30:11.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
-     "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
-     "publisher": "SCMP Tech",
-     "publisherDomain": "scmp.com",
-     "kind": "coverage",
-     "date": "2026-12-29T12:30:11.000Z",
-     "points": null,
-     "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap…"
-    }
-   ]
-  },
-  {
    "id": "ready-your-brain",
    "title": "Get Ready for AI in Your Brain",
    "category": {
@@ -1522,7 +1629,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.4984054719278412,
+   "rank": 1.6083491864101775,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1550,7 +1657,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 2.458369029695245,
+   "rank": 1.5825757160847747,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1578,7 +1685,7 @@
     "name": "Security"
    },
    "entities": [],
-   "rank": 2.331094731544763,
+   "rank": 1.5006428528320777,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1606,7 +1713,7 @@
     "name": "Other"
    },
    "entities": [],
-   "rank": 1.9280917690907953,
+   "rank": 1.2412095886695618,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1640,7 +1747,7 @@
      "kind": "topic"
     }
    ],
-   "rank": 1.8816700584997228,
+   "rank": 1.2113256001417483,
    "deltas": [],
    "sourceCount": 1,
    "independentCount": 1,
@@ -1657,90 +1764,6 @@
      "date": "2026-12-29T05:01:11.000Z",
      "points": null,
      "summary": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising…"
-    }
-   ]
-  },
-  {
-   "id": "gift-workers-2027-could",
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 1.0510165681326404,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T22:30:28.000Z",
-   "latestAt": "2026-12-28T22:30:28.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-28T22:30:28.000Z",
-     "points": null,
-     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber…"
-    }
-   ]
-  },
-  {
-   "id": "word-guessing-game-keep",
-   "title": "Can a word-guessing game keep AI under control?",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.976713697363373,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T21:27:00.000Z",
-   "latestAt": "2026-12-28T21:27:00.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Can a word-guessing game keep AI under control?",
-     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-     "publisher": "TechCrunch",
-     "publisherDomain": "techcrunch.com",
-     "kind": "coverage",
-     "date": "2026-12-28T21:27:00.000Z",
-     "points": null,
-     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-    }
-   ]
-  },
-  {
-   "id": "meeting-moment-building-future",
-   "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
-   "category": {
-    "id": "general",
-    "name": "Other"
-   },
-   "entities": [],
-   "rank": 0.743782174937153,
-   "deltas": [],
-   "sourceCount": 1,
-   "independentCount": 1,
-   "publishedAt": "2026-12-28T17:31:10.000Z",
-   "latestAt": "2026-12-28T17:31:10.000Z",
-   "primary": null,
-   "sources": [
-    {
-     "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
-     "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
-     "publisher": "EFF",
-     "publisherDomain": "eff.org",
-     "kind": "coverage",
-     "date": "2026-12-28T17:31:10.000Z",
-     "points": null,
-     "summary": "We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who…"
     }
    ]
   }
