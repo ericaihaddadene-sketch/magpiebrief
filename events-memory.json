@@ -1,8 +1,8 @@
 {
- "anthropic-grok-spacex-covertly-used-anthropic": {
-  "id": "anthropic-grok-spacex-covertly-used-anthropic",
-  "title": "SpaceX covertly used Anthropic AI to train Grok",
-  "firstSeen": "2026-12-30T19:20:40.100Z",
+ "anthropic-grok-spacex-used-anthropic-train": {
+  "id": "anthropic-grok-spacex-used-anthropic-train",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "firstSeen": "2026-12-31T00:58:05.898Z",
   "publishers": [
    "The New York Times"
   ],
@@ -11,17 +11,17 @@
   "hadPrimary": false,
   "category": "models"
  },
- "claude-claude-bans-genealogical-research": {
-  "id": "claude-claude-bans-genealogical-research",
-  "title": "Claude 5.6 now bans genealogical research",
-  "firstSeen": "2026-12-30T19:20:40.100Z",
+ "when-models-prefer-what": {
+  "id": "when-models-prefer-what",
+  "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+  "firstSeen": "2026-12-31T00:58:05.898Z",
   "publishers": [
-   "Hacker News"
+   "arXiv"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "policy"
+  "independentCount": 1,
+  "hadPrimary": true,
+  "category": "general"
  },
  "google-gemini-google-gemini-code-breach": {
   "id": "google-gemini-google-gemini-code-breach",
@@ -35,10 +35,10 @@
   "hadPrimary": false,
   "category": "business"
  },
- "anthropic-safety-anthropic-alignment": {
-  "id": "anthropic-safety-anthropic-alignment",
-  "title": "Anthropic and Alignment",
-  "firstSeen": "2026-12-30T19:20:40.100Z",
+ "cuba-strikes-military-silicon": {
+  "id": "cuba-strikes-military-silicon",
+  "title": "Cuba Strikes, Military AI, and Silicon Valley",
+  "firstSeen": "2026-12-31T00:58:05.898Z",
   "publishers": [
    "LessWrong"
   ],
@@ -47,15 +47,27 @@
   "hadPrimary": false,
   "category": "general"
  },
- "google-your-google-docs-away": {
-  "id": "google-your-google-docs-away",
-  "title": "How to get the AI pop-ups in your Google Docs to go away",
-  "firstSeen": "2026-12-30T19:20:40.100Z",
+ "safety-solving-alignment-problem-with": {
+  "id": "safety-solving-alignment-problem-with",
+  "title": "Solving the alignment problem with Scott Alexander's weird 14-year-old reading of 'Moby-Dick'",
+  "firstSeen": "2026-12-31T00:58:05.898Z",
   "publishers": [
-   "TechCrunch"
+   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
+  "hadPrimary": false,
+  "category": "general"
+ },
+ "most-important-question-post": {
+  "id": "most-important-question-post",
+  "title": "The Most Important Question of the Post-AI Era",
+  "firstSeen": "2026-12-31T00:58:05.898Z",
+  "publishers": [
+   "fredgao.com"
+  ],
+  "sourceCount": 1,
+  "independentCount": 0,
   "hadPrimary": false,
   "category": "general"
  },
@@ -83,17 +95,17 @@
   "hadPrimary": false,
   "category": "general"
  },
- "claude-claude-opus-silently-sabotaged": {
-  "id": "claude-claude-opus-silently-sabotaged",
-  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-  "firstSeen": "2026-12-30T11:43:09.206Z",
+ "google-your-google-docs-away": {
+  "id": "google-your-google-docs-away",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "firstSeen": "2026-12-30T19:20:40.100Z",
   "publishers": [
-   "X"
+   "TechCrunch"
   ],
   "sourceCount": 1,
-  "independentCount": 0,
+  "independentCount": 1,
   "hadPrimary": false,
-  "category": "models"
+  "category": "general"
  },
  "quoting-helen-toner": {
   "id": "quoting-helen-toner",
@@ -191,30 +203,6 @@
   "hadPrimary": false,
   "category": "security"
  },
- "safety-collective-theory-change-safety": {
-  "id": "safety-collective-theory-change-safety",
-  "title": "The Collective Theory of Change of AI Safety",
-  "firstSeen": "2026-12-30T19:20:40.100Z",
-  "publishers": [
-   "LessWrong"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "beating-neural-nets-with": {
-  "id": "beating-neural-nets-with",
-  "title": "Beating Neural Nets with Code",
-  "firstSeen": "2026-12-30T11:43:09.206Z",
-  "publishers": [
-   "GitHub Pages"
-  ],
-  "sourceCount": 1,
-  "independentCount": 0,
-  "hadPrimary": false,
-  "category": "general"
- },
  "google-google-pulls-another-pixel": {
   "id": "google-google-pulls-another-pixel",
   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -305,18 +293,6 @@
   "firstSeen": "2026-12-30T03:24:08.592Z",
   "publishers": [
    "Simon Willison"
-  ],
-  "sourceCount": 1,
-  "independentCount": 1,
-  "hadPrimary": false,
-  "category": "general"
- },
- "safety-someone-should-make-safety": {
-  "id": "safety-someone-should-make-safety",
-  "title": "Someone should make: AI safety talent map",
-  "firstSeen": "2026-12-30T11:43:09.206Z",
-  "publishers": [
-   "LessWrong"
   ],
   "sourceCount": 1,
   "independentCount": 1,
